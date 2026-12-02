@@ -260,6 +260,30 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
 .steps3 b { font: 600 1rem var(--font-display); color: #8fd0ff; }
 .steps3 span { font-size: .88rem; color: #fff; }
 @media (max-width: 700px) { .steps3 { grid-template-columns: minmax(0, 1fr); } }
+/* Cabecera en móvil (pantalla estrecha o táctil): imagen y vídeo a todo el ancho arriba (16:9),
+   el logo encima de la imagen y, debajo, el lema, los botones a ancho completo, las etiquetas y las fases.
+   En PC no cambia nada. */
+@media (max-width: 700px), (pointer: coarse) and (max-width: 900px) {
+  .hero-cine { display: block; min-height: 0; padding: 0 0 22px; background: var(--void); }
+  .hero-media { position: relative; inset: auto; width: 100%; aspect-ratio: 16 / 9; }
+  .hero-shot { opacity: 1; }
+  .hero-media::after { background: linear-gradient(180deg, rgba(10,13,21,.25) 0%, rgba(10,13,21,0) 40%, rgba(10,13,21,.55) 100%); }
+  .hero-cine .hero-content { position: static; padding-block: 16px 0; align-items: stretch; }
+  .hero-cine .logo-fx { position: absolute; top: 5%; left: 0; right: 0; width: min(52%, 240px); margin: 0 auto; transition: opacity .5s; }
+  .hero-cine.playing .logo-fx { opacity: 0; }
+  .hero-hint { display: none; }
+  .hero-skip { top: 8px; right: 8px; width: 34px; height: 34px; }
+  .hero-lede { white-space: nowrap; font-size: clamp(.95rem, 4.6vw, 1.2rem); text-align: center; margin: 0; }
+  .hero-cine .hero-content .hero-lede br { display: inline; }
+  .hero-cine .cta-row { flex-direction: column; align-items: stretch; gap: 10px; margin-top: 2px; width: 100%; }
+  .hero-cine .cta-row .btn { justify-content: center; text-align: center; width: 100%; padding: 15px 16px; font-size: 1rem; }
+  .chips { justify-content: center; }
+  .steps3 { margin-top: 4px; }
+}
+/* Texto del botón amarillo: en móvil se pide jugar desde PC */
+.hero-cine .hero-lede br { display: none; }
+.t-mob { display: none; }
+@media (max-width: 700px), (pointer: coarse) and (max-width: 900px) { .t-pc { display: none; } .t-mob { display: inline; } }
 /* Next event banner (text read from evento.md on GitHub; see the script at the end) */
 .event-banner { margin: 18px auto 4px; max-width: min(900px, 100%); padding: 16px 22px; text-align: center; border: 2px solid var(--ember); border-radius: 8px; background: linear-gradient(180deg, rgba(255,140,40,.20), rgba(255,140,40,.07)); box-shadow: 0 0 28px rgba(255,140,40,.28); }
 .event-banner[hidden] { display: none; }
@@ -535,7 +559,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <h1 class="hero-h1 sr-only" data-i18n="hero.h1">Nobody waits for their turn.</h1>
       <p class="hero-lede" data-i18n="hero.pitch">Everyone gives orders at once; nobody waits.</p>
       <div class="cta-row">
-        <a class="btn btn-play" id="play-web" href="https://www.raseconline.es/axiom-wars/" target="_blank" rel="noopener">&#9654; <span data-i18n="hero.play2">Play now, no install</span></a>
+        <a class="btn btn-play" id="play-web" href="https://www.raseconline.es/axiom-wars/" target="_blank" rel="noopener">&#9654; <span class="t-pc" data-i18n="hero.play2">Play now, no install</span><span class="t-mob" data-i18n="hero.play2m">Play now from a PC</span></a>
         <a class="btn btn-download" href="#descargas" data-i18n="hero.download">Download</a>
       </div>
       <ul class="chips">
@@ -722,7 +746,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p class="eyebrow" data-i18n="dmg.eyebrow">Balance</p>
       <h2 data-i18n="dmg.title">Damage balance</h2>
       <p class="section-intro" data-i18n="dmg.intro">Every weapon deals full damage only to the armor it was made for, and every troop takes maximum damage from three units and, once the Ground Tower is upgraded, from one tower as well, so none of them rules. Click a unit to see who it beats and who beats it, and pick a Government level to see only the attacks available at it.</p>
-      <iframe id="dmg-frame" class="dmg-frame" src="docs/balance/damage-graph.html?embed&amp;theme=dark" data-i18n-src="dmg.src" title="Damage balance graph" data-i18n-title="dmg.frame" loading="lazy"></iframe>
+      <iframe id="dmg-frame" class="dmg-frame" src="docs/balance/damage-graph.html?embed&amp;theme=dark&amp;v=20261202a" data-i18n-src="dmg.src" title="Damage balance graph" data-i18n-title="dmg.frame" loading="lazy"></iframe>
       <p class="more-links"><a href="docs/balance/damage-graph.html" data-i18n="dmg.open" data-i18n-href="dmg.open.href">Open the graph on its own page</a></p>
       </div>
     </div>
@@ -1094,7 +1118,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="helpers">
         <span class="role" data-i18n="cred.helpers">Contributing analysts</span>
         <ul>
-          <li>Gameover</li><li>Kattaros</li><li>Kiwi</li>
+          <li>Gameover</li><li>Kiwi</li>
         </ul>
       </div>
       <div class="helpers">
@@ -1129,7 +1153,26 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
   </div>
 </div>
-<script src="assets/js/i18n.js?v=20261114a"></script>
+<script>
+// En móvil el lema se parte en dos líneas tras el punto y coma («Todos ordenan a la vez;» / «nadie espera su turno.»).
+// Se rehace cada vez que i18n cambia el texto; en PC el salto está oculto por CSS.
+(function () {
+  var el = document.querySelector('.hero-lede');
+  if (!el) return;
+  function split() {
+    if (el.querySelector('br')) return;
+    var t = el.textContent, m = t.match(/^([^;；]+[;；])\s*(.+)$/);
+    if (!m) return;
+    el.textContent = '';
+    el.appendChild(document.createTextNode(m[1] + ' '));
+    el.appendChild(document.createElement('br'));
+    el.appendChild(document.createTextNode(m[2]));
+  }
+  new MutationObserver(split).observe(el, { childList: true, characterData: true, subtree: true });
+  split();
+})();
+</script>
+<script src="assets/js/i18n.js?v=20261202a"></script>
 <script>
 // Cielo de fondo: una banda diagonal de Vía Láctea (nubes violeta/cian con un toque ámbar y una
 // franja de polvo oscuro) y estrellas más densas cerca de la banda. Todo muy tenue para no

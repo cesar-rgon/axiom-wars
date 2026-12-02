@@ -14,6 +14,7 @@
   "hero.h1": "Personne n'attend son tour.",
   "hero.pitch": "Tous ordonnent en même temps ; nul n'attend.",
   "hero.play2": "Jouer maintenant, sans installer",
+  "hero.play2m": "Jouer maintenant depuis un PC",
   "hero.c1": "Gratuit",
   "hero.c2": "2 à 8 joueurs",
   "hero.c3": "Entre amis ou contre des bots",

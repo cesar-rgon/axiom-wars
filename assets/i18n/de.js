@@ -14,6 +14,7 @@
   "hero.h1": "Niemand wartet auf seinen Zug.",
   "hero.pitch": "Alle befehlen gleichzeitig; niemand wartet.",
   "hero.play2": "Jetzt spielen, ohne Installation",
+  "hero.play2m": "Jetzt am PC spielen",
   "hero.c1": "Kostenlos",
   "hero.c2": "2-8 Spieler",
   "hero.c3": "Mit Freunden oder gegen Bots",

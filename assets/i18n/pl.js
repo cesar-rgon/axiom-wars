@@ -15,6 +15,7 @@
   "hero.h1": "Nikt nie czeka na swoją turę.",
   "hero.pitch": "Wszyscy rozkazują naraz; nikt nie czeka.",
   "hero.play2": "Graj teraz, bez instalacji",
+  "hero.play2m": "Graj teraz na PC",
   "hero.c1": "Za darmo",
   "hero.c2": "2-8 graczy",
   "hero.c3": "Z przyjaciółmi lub z botami",

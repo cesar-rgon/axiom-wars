@@ -15,6 +15,7 @@
   "hero.h1": "Kimse sırasını beklemiyor.",
   "hero.pitch": "Herkes aynı anda emir verir; kimse beklemez.",
   "hero.play2": "Hemen oyna, kurulum yok",
+  "hero.play2m": "Hemen PC'den oyna",
   "hero.c1": "Ücretsiz",
   "hero.c2": "2-8 oyuncu",
   "hero.c3": "Arkadaşlarla veya botlara karşı",

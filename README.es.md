@@ -843,7 +843,7 @@ La última versión es **v2026.11.24 alpha**.
   </tr>
 </table>
 
-**Analistas colaboradores:** Gameover · Kattaros · Kiwi
+**Analistas colaboradores:** Gameover · Kiwi
 
 **Testeadores:** Calheb · Chara · Fr4nk50 · Gameover · Kattaros · Kiwi · Miky · Navajita · Nightlane · Njeggen4you · RaseC · Tweeto
 
