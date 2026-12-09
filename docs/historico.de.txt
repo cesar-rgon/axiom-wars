@@ -1,6 +1,22 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.09 alpha
+    Foránea (in Entwicklung): Neugestaltung des Schleiers; Truppen laufen auch außerhalb der Abdeckung frei, die Savia hängt vom Gelände ab und die Fraktion erhält die Verteidigungen Dornen und Laub
+    Foránea: Das Rhizom durchstreift die ganze Karte und kann zu einem Saftknoten mutieren, um die Abdeckung zu erweitern; seine Flussleine reißt außerhalb der Reichweite und außerhalb der Abdeckung läuft eine Isolationsuhr von 8 Runden (im Schleier läuft sie nicht)
+    Foránea: Extraktionswurzeln sind ein Befehl (keine automatische Extraktion): Sie werden von der Basis des Gebäudes aus gelegt, laufen unter jedem Wasser hindurch und fördern aus den Minen, die sie berühren; das Rhizom hat nur eine Wurzel, die es eingräbt, und es kann sich wieder ausgraben; die Wurzel eines stillstehenden Rhizoms heilt die Gebäude, die sie berührt
+    Foránea: Waffen, Kosten, Verbesserungen und Fähigkeiten ihrer zehn Einheiten neu abgestimmt, mit den Waffentexten in den 13 Sprachen
+    Foránea-KI: erweitert ihr Netz mit Rhizomen, die zu Knoten mutieren, kauft Freischaltungen mit der angesparten Savia, pflanzt Bienenstöcke vorausschauend, legt Wurzeln neu, wenn ihr eine Ressource fehlt, und sammelt die Armee an der Grenze vor dem Angriff
+    KI: Jede Truppe schießt zuerst auf die feindlichen Einheiten in Reichweite, nach dem Schadensanteil ihrer besten Waffe (Terránea und Foránea)
+    Themenkarten: 7 Bodenthemen (gemäßigt, Wüstenküste, verschneites Gebirge, Tundra, vulkanisch, Sumpf und Trockenland), im Lobby wählbar oder zufällig, mit Schneebiom und Regeln für das Zusammenleben; die Kartenvorschau im Lobby zeigt das Thema
+    Karten: Bodenzonen (Wüste, trocken, Sumpf und Vulkan mit Lava), Rampen, Brücken und ein größerer Dekorationskatalog
+    Lobby: zufällige Rasse (wird beim Spielstart bestimmt), Themenauswahl über die gesamte Breite des Kartenfelds und Startbildschirme mit Höchstbreite auf 21:9- und 32:9-Monitoren
+    Oberfläche: neues Spiel-HUD mit Glaspanels je Thema, neuer Startbildschirm (Kopfzeile, Spieler und Räume mit dem Avatar des Gastgebers), Endfenster mit Statistiken und eine Oberflächenskala von 0,75 bis 1,80
+    Partien: Partie aufgeben (mit Statistiken und Erfahrung, nicht fortsetzbar) getrennt von Zum Menü verlassen, und ein Erfahrungsbericht mit Statistiken
+    Zwischensequenz: Intro „PLANETA AXIOM“ mit Meteoriten, Sternschnuppe und dem zerstörten Raptor; der Server wartet, bis alle sie beenden oder überspringen (höchstens 45 s)
+    Kreaturen: zahme neutrale lassen jede Truppe passieren
+    Download: Die Client-Pakete enthalten die Spieldateien (assets) nicht mehr; sie werden beim Öffnen des Spiels von selbst geladen und bei jeder Version nur das, was sich ändert
+
 v2026.11.24 alpha
     Gebäude: Bodentruppen laufen auf dem 1 Feld breiten Außenstreifen jedes Gebäudes (an allen vier Seiten); das Innere, das Dach, ist ein Hindernis; ein Ziel oder eine Position auf dem Dach rückt kostenlos auf das nächste freie Feld, und Meca und APC passen zwischen zwei aneinandergrenzende Gebäude
     Truppen: Sie dürfen auf dem Streifen eines Gebäudes anhalten (ein Meca blieb stehen, wenn sein Ziel am Fuß eines Gebäudes lag)

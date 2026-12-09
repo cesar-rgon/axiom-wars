@@ -1,6 +1,22 @@
 CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 (La versione è la data dell'ultima modifica del server o del client.)
 
+v2026.12.09 alpha
+    Foránea (in sviluppo): ridisegno del velo; le truppe camminano libere anche fuori dalla copertura, la Linfa dipende dal terreno e la fazione ottiene le difese Rovi e Fogliame
+    Foránea: il Rizoma percorre tutta la mappa e può mutare in Nodo di linfa per ampliare la copertura; la sua corda di flusso si spezza uscendo dalla portata e, fuori dalla copertura, scorre un orologio di isolamento di 8 round (dentro il velo non scorre)
+    Foránea: le radici di estrazione sono un ordine (nessuna estrazione automatica): si stendono dalla base dell’edificio, passano sotto qualsiasi acqua ed estraggono dalle miniere che toccano; il Rizoma ha una sola radice che lo seppellisce e può dissotterrarsi, e la radice di un Rizoma fermo cura gli edifici che tocca
+    Foránea: armi, costi, potenziamenti e abilità delle sue dieci unità riequilibrati, con i testi delle armi nelle 13 lingue
+    IA Foránea: espande la sua rete con Rizomi che mutano in Nodi, compra gli sblocchi con la Linfa accumulata, pianta Alveari in modo proattivo, ridisegna le radici quando le manca una risorsa e riunisce l’esercito alla frontiera prima di assaltare
+    IA: ogni truppa spara prima alle unità nemiche a tiro in base alla percentuale di danno della sua arma migliore (Terránea e Foránea)
+    Mappe a tema: 7 temi di terreno (temperato, costa del deserto, montagne innevate, tundra, vulcanico, palude e terre aride), selezionabili nella lobby o casuali, con bioma di neve e regole di convivenza; l’anteprima della mappa nella lobby mostra il tema
+    Mappe: zone di terreno (deserto, arido, palude e vulcanico con lava), rampe, ponti e un catalogo di decorazioni ampliato
+    Lobby: razza Casuale (si risolve all’inizio della partita), selettore del tema a tutta larghezza del pannello della mappa e schermate iniziali con larghezza massima sui monitor 21:9 e 32:9
+    Interfaccia: nuovo HUD di partita con pannelli di vetro per tema, nuova schermata iniziale (intestazione, giocatori e sale con l’avatar dell’ospite), finestra di fine partita con statistiche e scala dell’interfaccia da 0,75 a 1,80
+    Partite: Abbandona partita (con statistiche ed esperienza, non riprendibile) separato da Esci al menu, e rapporto di esperienza con statistiche
+    Cinematica: intro «PLANETA AXIOM» con meteoriti, stella cadente e il Raptor distrutto; il server aspetta che tutti la finiscano o la saltino (45 s al massimo)
+    Creature: quelle neutrali docili lasciano passare qualsiasi truppa
+    Download: i pacchetti del client non contengono più i file del gioco (assets); si scaricano da soli all’apertura del gioco e, a ogni versione, solo ciò che cambia
+
 v2026.11.24 alpha
     Edifici: le truppe di terra camminano sulla fascia esterna di 1 casella di ogni edificio (su tutti e quattro i lati) e l'interno, il tetto, è un ostacolo; una destinazione o una posizione sul tetto passa gratis alla casella libera più vicina, e il Meca e l'APC passano tra due edifici adiacenti
     Truppe: possono fermarsi sulla fascia di un edificio (un Meca restava fermo se la sua destinazione era alla base di un edificio)

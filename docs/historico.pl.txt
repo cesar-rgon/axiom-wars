@@ -1,6 +1,22 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.09 alpha
+    Foránea (w rozwoju): przeprojektowanie zasłony; wojska chodzą swobodnie także poza zasięgiem osłony, Sok zależy od terenu, a frakcja zyskuje obronę Cierni i Listowia
+    Foránea: Kłącze przemierza całą mapę i może zmutować w Węzeł soku, by powiększyć osłonę; jego lina przepływu rwie się po wyjściu poza zasięg, a poza osłoną biegnie zegar izolacji na 8 rund (w zasłonie nie biegnie)
+    Foránea: korzenie wydobywcze to rozkaz (bez automatycznego wydobycia): układa się je od podstawy budynku, przechodzą pod każdą wodą i wydobywają z kopalń, których dotykają; Kłącze ma jeden korzeń, który je zakopuje, i może się odkopać, a korzeń nieruchomego Kłącza leczy budynki, których dotyka
+    Foránea: przebalansowane bronie, koszty, ulepszenia i zdolności jej dziesięciu jednostek, z opisami broni w 13 językach
+    SI Foránea: rozbudowuje sieć Kłączami mutującymi w Węzły, kupuje odblokowania za zgromadzony Sok, proaktywnie sadzi Ule, przerysowuje korzenie, gdy brakuje jej zasobu, i zbiera armię na granicy przed szturmem
+    SI: każdy oddział strzela najpierw do wrogich jednostek w zasięgu według procentu obrażeń swojej najlepszej broni (Terránea i Foránea)
+    Mapy tematyczne: 7 motywów podłoża (umiarkowany, wybrzeże pustyni, ośnieżone góry, tundra, wulkaniczny, bagno i ziemie suche), do wyboru w lobby lub losowe, z biomem śniegu i zasadami współistnienia; podgląd mapy w lobby pokazuje motyw
+    Mapy: strefy podłoża (pustynia, sucha, bagno i wulkaniczna z lawą), rampy, mosty i większy katalog dekoracji
+    Lobby: rasa Losowa (rozstrzygana na początku partii), wybór motywu na całą szerokość panelu mapy i ekrany startowe z maksymalną szerokością na monitorach 21:9 i 32:9
+    Interfejs: nowy HUD partii z szklanymi panelami według motywu, nowy ekran startowy (nagłówek, gracze i sale z awatarem gospodarza), okno końca partii ze statystykami i skala interfejsu od 0,75 do 1,80
+    Partie: Opuść partię (ze statystykami i doświadczeniem, bez wznowienia) oddzielone od Wyjdź do menu oraz raport doświadczenia ze statystykami
+    Przerywnik: intro „PLANETA AXIOM” z meteorytami, spadającą gwiazdą i zniszczonym Raptorem; serwer czeka, aż wszyscy je zakończą lub pominą (najwyżej 45 s)
+    Stworzenia: oswojone neutralne przepuszczają każdy oddział
+    Pobieranie: pakiety klienta nie zawierają już plików gry (assets); pobierają się same po otwarciu gry, a przy każdej wersji tylko to, co się zmieniło
+
 v2026.11.24 alpha
     Budynki: wojska lądowe chodzą po zewnętrznym pasie o szerokości 1 pola wokół każdego budynku (ze wszystkich czterech stron), a wnętrze, dach, jest przeszkodą; cel lub pozycja na dachu przenosi się za darmo na najbliższe wolne pole, a Meca i APC przechodzą między dwoma stykającymi się budynkami
     Wojska: mogą zatrzymać się na pasie budynku (Meca stał w miejscu, gdy jego cel znajdował się u podstawy budynku)

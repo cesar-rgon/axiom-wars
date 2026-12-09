@@ -170,36 +170,53 @@ Criaturas neutrales que no pertenecen a ningún jugador. Las dóciles deambulan 
 
 ## Descargar y jugar
 
-Instala y arranca con un script. Descarga la última versión en tu carpeta de usuario (`C:\Users\<tú>` en Windows, `$HOME` en Linux y Mac), sustituye la instalación anterior y abre el juego. No hace falta ser administrador; vuelve a ejecutarlo para actualizar.
+Descarga el paquete de tu sistema desde la [última release](https://github.com/cesar-rgon/axiom-wars/releases/latest). Lleva solo el programa, sin los ficheros del juego (la carpeta `assets`, unos 190 MB): la primera vez que abras el juego los descarga él solo, y en cada versión nueva solo lo que cambia.
 
 **Windows**
 
-1. Descarga [`install.bat`](scripts/install.bat). Si el navegador avisa, elige «Conservar».
-2. Desbloquéalo: clic derecho sobre el archivo, Propiedades, marca «Desbloquear», Aceptar. Si no aparece la casilla, ya está desbloqueado.
-3. Haz doble clic en `install.bat`. Si sale «Windows protegió su PC», pulsa «Más información» y «Ejecutar de todas formas».
+1. Descarga [`AxiomWars-Windows-x64.zip`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Windows-x64.zip). Si el navegador avisa, elige «Conservar».
+2. Descomprímelo: clic derecho sobre el archivo, Extraer todo. Crea la carpeta `AxiomWars`; muévela donde quieras.
+3. Abre `AxiomWars.exe` dentro de esa carpeta. Si sale «Windows protegió su PC», pulsa «Más información» y «Ejecutar de todas formas».
 
-**Mac (Apple Silicon e Intel)**
+**Mac**
 
-1. Descarga [`install.sh`](scripts/install.sh).
-2. Abre la app Terminal y desbloquea el archivo: `xattr -d com.apple.quarantine ~/Downloads/install.sh`
-3. Ejecútalo: `bash ~/Downloads/install.sh` (requiere macOS 11 o posterior).
+1. Descarga [`AxiomWars-Mac-arm64.tar.gz`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Mac-arm64.tar.gz) (Apple Silicon, M1 o posterior) o [`AxiomWars-Mac-x64.tar.gz`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Mac-x64.tar.gz) (Intel). El menú Apple, Acerca de este Mac, muestra qué chip tiene el tuyo.
+2. Descomprímelo: doble clic en el archivo, o en la app Terminal ejecuta `tar -xzf ~/Downloads/AxiomWars-Mac-arm64.tar.gz`.
+3. Desbloquéalo con `xattr -dr com.apple.quarantine ~/Downloads/AxiomWars` y abre `~/Downloads/AxiomWars/AxiomWars` (requiere macOS 11 o posterior).
 
 **Linux**
 
-1. Descarga [`install.sh`](scripts/install.sh).
-2. Abre una terminal. No hay nada que desbloquear.
-3. Ejecútalo: `bash ~/Downloads/install.sh` (cambia la ruta si tu carpeta de descargas tiene otro nombre).
+1. Descarga [`AxiomWars-Linux-x64.tar.gz`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Linux-x64.tar.gz).
+2. Descomprímelo en una terminal: `tar -xzf ~/Downloads/AxiomWars-Linux-x64.tar.gz` (cambia la ruta si tu carpeta de descargas tiene otro nombre). No hay nada que desbloquear.
+3. Ejecuta `~/Downloads/AxiomWars/AxiomWars`.
 
-Después, abre **AxiomWars.exe** (Windows) o **AxiomWars** (Linux/Mac) dentro de la carpeta `AxiomWars`; deja la carpeta `assets` a su lado.
+Después, abre **AxiomWars.exe** (Windows) o **AxiomWars** (Linux/Mac) dentro de la carpeta `AxiomWars`.
 
 Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y crea una sala o únete a una.
 
 ## Histórico de cambios
 
-La última versión es **v2026.11.24 alpha**.
+La última versión es **v2026.12.09 alpha**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.09 alpha
+
+- Foránea (en desarrollo): rediseño del velo; las tropas caminan libres también fuera de la cobertura, la Savia depende del terreno y la facción gana las defensas Zarzas y Follaje
+- Foránea: el Rizoma recorre todo el mapa y puede mutar en Nodo de savia para ampliar la cobertura; su cuerda de flujo se rompe al salir del alcance y, fuera de la cobertura, corre un reloj de aislamiento de 8 rondas (dentro del velo no corre)
+- Foránea: las raíces de extracción son una orden (sin extracción automática): se tienden desde la base del edificio, pasan bajo cualquier agua y extraen de las minas que tocan; el Rizoma tiene una sola raíz que lo entierra y puede desenterrarse, y la raíz de un Rizoma quieto cura los edificios que toca
+- Foránea: armas, costes, mejoras y habilidades de sus diez unidades rebalanceados, con los textos de las armas en los 13 idiomas
+- IA Foránea: expande su red con Rizomas que mutan en Nodos, compra los desbloqueos con la Savia acumulada, planta Colmenas de forma proactiva, redibuja raíces cuando le falta un recurso y reúne el ejército en la frontera antes de asaltar
+- IA: cada tropa dispara primero a las unidades enemigas a tiro según el porcentaje de daño de su mejor arma (Terránea y Foránea)
+- Mapas temáticos: 7 temas de suelo (templado, costa del desierto, cordillera nevada, tundra, volcánico, ciénaga y tierras áridas), elegibles en el lobby o al azar, con bioma nieve y reglas de convivencia; la previsualización del mapa en el lobby muestra el tema
+- Mapas: zonas de suelo (desierto, árido, ciénaga y volcánico con lava), rampas, puentes y un catálogo de decoración ampliado
+- Lobby: raza Aleatorio (se resuelve al empezar la partida), selector de tema a todo el ancho del panel del mapa y pantallas del inicio con ancho máximo en monitores 21:9 y 32:9
+- Interfaz: nuevo HUD de partida con paneles de cristal por tema, nueva pantalla inicial (cabecera, jugadores y salas con el avatar del anfitrión), ventana de fin de partida con estadísticas y escala de interfaz de 0,75 a 1,80
+- Partidas: Abandonar partida (con estadísticas y experiencia, no reanudable) separado de Salir al menú, e informe de experiencia con estadísticas
+- Cinemática: intro «PLANETA AXIOM» con meteoritos, estrella fugaz y el Raptor destruido; el servidor espera a que todos la terminen o la salten (45 s como máximo)
+- Criaturas: las neutrales dóciles dejan paso a cualquier tropa
+- Descarga: los paquetes del cliente ya no llevan los ficheros del juego (assets); se descargan solos al abrir el juego y, en cada versión, solo lo que cambia
 
 ### v2026.11.24 alpha
 

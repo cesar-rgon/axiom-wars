@@ -170,36 +170,53 @@ Neutral creatures that belong to no player. The docile ones wander their own hab
 
 ## Download and play
 
-Install and launch with one script. It downloads the latest version into your user folder (`C:\Users\<you>` on Windows, `$HOME` on Linux and Mac), replaces the previous install and starts the game. No administrator rights needed; run it again to update.
+Download the package for your system from the [latest release](https://github.com/cesar-rgon/axiom-wars/releases/latest). It carries only the program, without the game files (the `assets` folder, about 190 MB): the first time you open the game it downloads them by itself, and on each new version only what changes.
 
 **Windows**
 
-1. Download [`install.bat`](scripts/install.bat). If the browser warns you, choose "Keep".
-2. Unblock it: right-click the file, Properties, tick "Unblock", OK. If the box is not there, it is already unblocked.
-3. Double-click `install.bat`. If "Windows protected your PC" appears, press "More info" and then "Run anyway".
+1. Download [`AxiomWars-Windows-x64.zip`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Windows-x64.zip). If the browser warns you, choose "Keep".
+2. Extract it: right-click the file, Extract all. It creates the `AxiomWars` folder; move it wherever you like.
+3. Open `AxiomWars.exe` inside that folder. If "Windows protected your PC" appears, press "More info" and then "Run anyway".
 
-**Mac (Apple Silicon and Intel)**
+**Mac**
 
-1. Download [`install.sh`](scripts/install.sh).
-2. Open the Terminal app and unblock the file: `xattr -d com.apple.quarantine ~/Downloads/install.sh`
-3. Run it: `bash ~/Downloads/install.sh` (requires macOS 11 or newer).
+1. Download [`AxiomWars-Mac-arm64.tar.gz`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Mac-arm64.tar.gz) (Apple Silicon, M1 or later) or [`AxiomWars-Mac-x64.tar.gz`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Mac-x64.tar.gz) (Intel). The Apple menu, About This Mac, shows which chip yours has.
+2. Extract it: double-click the file, or in the Terminal app run `tar -xzf ~/Downloads/AxiomWars-Mac-arm64.tar.gz`.
+3. Unblock it with `xattr -dr com.apple.quarantine ~/Downloads/AxiomWars` and open `~/Downloads/AxiomWars/AxiomWars` (requires macOS 11 or newer).
 
 **Linux**
 
-1. Download [`install.sh`](scripts/install.sh).
-2. Open a terminal. There is nothing to unblock.
-3. Run it: `bash ~/Downloads/install.sh` (change the path if your downloads folder has another name).
+1. Download [`AxiomWars-Linux-x64.tar.gz`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Linux-x64.tar.gz).
+2. Extract it in a terminal: `tar -xzf ~/Downloads/AxiomWars-Linux-x64.tar.gz` (change the path if your downloads folder has another name). There is nothing to unblock.
+3. Run `~/Downloads/AxiomWars/AxiomWars`.
 
-Then, open **AxiomWars.exe** (Windows) or **AxiomWars** (Linux/Mac) inside the `AxiomWars` folder; keep the `assets` folder next to it.
+Later, open **AxiomWars.exe** (Windows) or **AxiomWars** (Linux/Mac) inside the `AxiomWars` folder.
 
 Open the game: the server address is already filled in. Type your name, then create a lobby or join one.
 
 ## Change history
 
-The latest version is **v2026.11.24 alpha**.
+The latest version is **v2026.12.09 alpha**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.09 alpha
+
+- Foranea (in development): veil redesign; troops walk free outside the coverage too, Savia depends on the terrain and the faction gains the Brambles and Foliage defences
+- Foranea: the Rhizome roams the whole map and can mutate into a Sap Node to extend the coverage; its flow cord breaks when it leaves the reach and, outside the coverage, an 8-round isolation clock runs (inside the veil it does not)
+- Foranea: extraction roots are an order (no automatic extraction): they are laid from the building's base, pass under any water and extract from the mines they touch; the Rhizome has a single root that buries it and can be unearthed, and the root of a still Rhizome heals the buildings it touches
+- Foranea: weapons, costs, upgrades and abilities of its ten units rebalanced, with the weapon texts in the 13 languages
+- Foranea AI: expands its network with Rhizomes that mutate into Nodes, buys unlocks with the Savia it has saved, plants Hives proactively, redraws roots when it lacks a resource and gathers the army at the border before assaulting
+- AI: each troop fires first at the enemy units in range according to the damage percentage of its best weapon (Terranea and Foranea)
+- Themed maps: 7 ground themes (temperate, desert coast, snowy mountains, tundra, volcanic, swamp and arid lands), selectable in the lobby or random, with a snow biome and coexistence rules; the map preview in the lobby shows the theme
+- Maps: ground zones (desert, arid, swamp and volcanic with lava), ramps, bridges and a larger decoration catalogue
+- Lobby: Random race (resolved when the match starts), theme selector across the whole width of the map panel and home screens with a maximum width on 21:9 and 32:9 monitors
+- Interface: new match HUD with glass panels per theme, new home screen (header, players and rooms with the host's avatar), end-of-match window with statistics and an interface scale from 0.75 to 1.80
+- Matches: Abandon match (with statistics and experience, not resumable) separate from Exit to menu, and an experience report with statistics
+- Cinematic: "PLANETA AXIOM" intro with meteorites, a shooting star and the destroyed Raptor; the server waits for everyone to finish or skip it (45 s at most)
+- Creatures: docile neutral ones let any troop pass
+- Download: the client packages no longer carry the game files (assets); they are downloaded by themselves when the game opens and, on each version, only what changes
 
 ### v2026.11.24 alpha
 

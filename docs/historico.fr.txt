@@ -1,6 +1,22 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.09 alpha
+    Foránea (en développement) : refonte du voile ; les troupes marchent librement aussi hors de la couverture, la Sève dépend du terrain et la faction gagne les défenses Ronces et Feuillage
+    Foránea : le Rhizome parcourt toute la carte et peut muter en Nœud de sève pour étendre la couverture ; sa corde de flux casse en sortant de la portée et, hors de la couverture, une horloge d’isolement de 8 manches tourne (dans le voile, elle ne tourne pas)
+    Foránea : les racines d’extraction sont un ordre (pas d’extraction automatique) : elles partent de la base du bâtiment, passent sous n’importe quelle eau et extraient des mines qu’elles touchent ; le Rhizome n’a qu’une racine qui l’enterre et peut se déterrer, et la racine d’un Rhizome immobile soigne les bâtiments qu’elle touche
+    Foránea : armes, coûts, améliorations et capacités de ses dix unités rééquilibrés, avec les textes des armes dans les 13 langues
+    IA Foránea : étend son réseau avec des Rhizomes qui mutent en Nœuds, achète les déblocages avec la Sève accumulée, plante des Ruches de façon proactive, redessine ses racines quand une ressource lui manque et rassemble l’armée à la frontière avant d’attaquer
+    IA : chaque troupe tire d’abord sur les unités ennemies à portée selon le pourcentage de dégâts de sa meilleure arme (Terránea et Foránea)
+    Cartes thématiques : 7 thèmes de sol (tempéré, côte du désert, montagnes enneigées, toundra, volcanique, marais et terres arides), au choix dans le lobby ou aléatoires, avec un biome de neige et des règles de cohabitation ; l’aperçu de la carte dans le lobby montre le thème
+    Cartes : zones de sol (désert, aride, marais et volcanique avec lave), rampes, ponts et un catalogue de décors élargi
+    Lobby : race Aléatoire (résolue au début de la partie), sélecteur de thème sur toute la largeur du panneau de la carte et écrans d’accueil à largeur maximale sur les moniteurs 21:9 et 32:9
+    Interface : nouveau HUD de partie avec des panneaux de verre par thème, nouvel écran d’accueil (en-tête, joueurs et salles avec l’avatar de l’hôte), fenêtre de fin de partie avec statistiques et échelle d’interface de 0,75 à 1,80
+    Parties : Abandonner la partie (avec statistiques et expérience, non reprenable) séparé de Quitter vers le menu, et rapport d’expérience avec statistiques
+    Cinématique : intro « PLANETA AXIOM » avec météorites, étoile filante et le Raptor détruit ; le serveur attend que tous la terminent ou la passent (45 s au maximum)
+    Créatures : les neutres dociles laissent passer n’importe quelle troupe
+    Téléchargement : les paquets du client ne contiennent plus les fichiers du jeu (assets) ; ils se téléchargent seuls à l’ouverture du jeu et, à chaque version, seulement ce qui change
+
 v2026.11.24 alpha
     Bâtiments : les troupes terrestres marchent sur la bande extérieure de 1 case de chaque bâtiment (sur ses quatre côtés) et l'intérieur, le toit, est un obstacle ; une destination ou une position sur le toit passe gratuitement à la case libre la plus proche, et le Meca et l'APC passent entre deux bâtiments accolés
     Troupes : elles peuvent s'arrêter sur la bande d'un bâtiment (un Meca restait immobile si sa destination était à la base d'un bâtiment)

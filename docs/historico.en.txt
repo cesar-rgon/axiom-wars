@@ -1,6 +1,22 @@
 AXIOM WARS CHANGE HISTORY
 (The version is the date of the latest change to the server or the client.)
 
+v2026.12.09 alpha
+    Foranea (in development): veil redesign; troops walk free outside the coverage too, Savia depends on the terrain and the faction gains the Brambles and Foliage defences
+    Foranea: the Rhizome roams the whole map and can mutate into a Sap Node to extend the coverage; its flow cord breaks when it leaves the reach and, outside the coverage, an 8-round isolation clock runs (inside the veil it does not)
+    Foranea: extraction roots are an order (no automatic extraction): they are laid from the building's base, pass under any water and extract from the mines they touch; the Rhizome has a single root that buries it and can be unearthed, and the root of a still Rhizome heals the buildings it touches
+    Foranea: weapons, costs, upgrades and abilities of its ten units rebalanced, with the weapon texts in the 13 languages
+    Foranea AI: expands its network with Rhizomes that mutate into Nodes, buys unlocks with the Savia it has saved, plants Hives proactively, redraws roots when it lacks a resource and gathers the army at the border before assaulting
+    AI: each troop fires first at the enemy units in range according to the damage percentage of its best weapon (Terranea and Foranea)
+    Themed maps: 7 ground themes (temperate, desert coast, snowy mountains, tundra, volcanic, swamp and arid lands), selectable in the lobby or random, with a snow biome and coexistence rules; the map preview in the lobby shows the theme
+    Maps: ground zones (desert, arid, swamp and volcanic with lava), ramps, bridges and a larger decoration catalogue
+    Lobby: Random race (resolved when the match starts), theme selector across the whole width of the map panel and home screens with a maximum width on 21:9 and 32:9 monitors
+    Interface: new match HUD with glass panels per theme, new home screen (header, players and rooms with the host's avatar), end-of-match window with statistics and an interface scale from 0.75 to 1.80
+    Matches: Abandon match (with statistics and experience, not resumable) separate from Exit to menu, and an experience report with statistics
+    Cinematic: "PLANETA AXIOM" intro with meteorites, a shooting star and the destroyed Raptor; the server waits for everyone to finish or skip it (45 s at most)
+    Creatures: docile neutral ones let any troop pass
+    Download: the client packages no longer carry the game files (assets); they are downloaded by themselves when the game opens and, on each version, only what changes
+
 v2026.11.24 alpha
     Buildings: ground troops walk along the 1-tile outer strip of every building (all four sides) and the inside, the roof, is an obstacle; a destination or position on the roof moves for free to the nearest free tile, and the Meca and the APC pass between two touching buildings
     Troops: they may stop on a building's strip (a Meca stood still when its destination was on a building's base)

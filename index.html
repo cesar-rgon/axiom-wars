@@ -467,7 +467,9 @@ h3.sub { font-family: var(--font-display, inherit); margin: 28px 0 12px; color: 
 .cmdsteps li { margin: 0 0 6px; }
 .cmdsteps li[hidden] { display: none; }
 .cmdsteps code { font: 500 .8rem var(--font-mono); color: var(--steel); background: #0b0f14; padding: 1px 5px; overflow-wrap: anywhere; }
-.cmddl { display: inline-flex; margin: 0 0 10px; padding: 8px 16px; font-size: .9rem; }
+.cmddls { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.cmddl { display: inline-flex; margin: 0; padding: 8px 16px; font-size: .9rem; }
+.cmddl[hidden] { display: none; }
 .cmdhint { margin: 10px 0 0; color: var(--steel-dim); font-size: .85rem; line-height: 1.45; }
 .connect { margin-top: 18px; padding: 16px 18px; border: 1px dashed var(--line); }
 .connect h3 { font-size: 1rem; }
@@ -855,29 +857,34 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <p class="eyebrow" data-i18n="dl.eyebrow">Downloads</p>
         <p class="note" data-i18n="hero.playnote">Browser version: performance is worse than the native client and you may experience slowdowns, so downloading the native client is recommended. It has the same lobby as the native client (maps of any size, up to 8 players, and you can play together with native-client players), but use it with care: small maps and few players. The game is in development and work on content and performance will continue.</p>
         <div class="cmdbox">
-          <h3 data-i18n="dl.cmd.title">Install and launch with one script</h3>
+          <h3 data-i18n="dl.cmd.title">Download and play</h3>
           <div class="cmdtabs" role="tablist">
             <button type="button" class="cmdtab" data-os="windows" role="tab">Windows</button>
             <button type="button" class="cmdtab" data-os="linux" role="tab">Linux</button>
             <button type="button" class="cmdtab" data-os="mac" role="tab">Mac (Apple Silicon / Intel)</button>
           </div>
-          <a class="btn cmddl" id="cmdDownload" href="scripts/install.sh" download data-i18n="dl.script.btn">Download the install script</a>
+          <div class="cmddls">
+            <a class="btn cmddl" data-os="windows" href="https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Windows-x64.zip" data-i18n="dl.btn.win">Download for Windows (.zip)</a>
+            <a class="btn cmddl" data-os="linux" href="https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Linux-x64.tar.gz" data-i18n="dl.btn.linux">Download for Linux (.tar.gz)</a>
+            <a class="btn cmddl" data-os="mac" href="https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Mac-arm64.tar.gz" data-i18n="dl.btn.macarm">Download for Mac · Apple Silicon (.tar.gz)</a>
+            <a class="btn cmddl" data-os="mac" href="https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Mac-x64.tar.gz" data-i18n="dl.btn.macx64">Download for Mac · Intel (.tar.gz)</a>
+          </div>
           <ol class="cmdsteps" id="cmdSteps">
-            <li data-i18n="dl.step.w1" data-os="windows">Press the button above to download <code>install.bat</code>. If the browser warns you, choose “Keep”.</li>
-            <li data-i18n="dl.step.w2" data-os="windows">Unblock it: right-click the file → Properties → tick “Unblock” → OK. If the box is not there, it is already unblocked.</li>
-            <li data-i18n="dl.step.w3" data-os="windows">Double-click <code>install.bat</code>. It downloads the game, installs it in your user folder and starts it. If “Windows protected your PC” appears, press “More info” and then “Run anyway”.</li>
-            <li data-i18n="dl.step.m1" data-os="mac">Press the button above to download <code>install.sh</code>.</li>
-            <li data-i18n="dl.step.m2" data-os="mac">Open the Terminal app and unblock the file with: <code>xattr -d com.apple.quarantine ~/Downloads/install.sh</code></li>
-            <li data-i18n="dl.step.m3" data-os="mac">Run it with: <code>bash ~/Downloads/install.sh</code>. It detects whether your Mac is Apple Silicon or Intel, downloads the game, installs it in your user folder and starts it.</li>
-            <li data-i18n="dl.step.l1" data-os="linux">Press the button above to download <code>install.sh</code>.</li>
-            <li data-i18n="dl.step.l2" data-os="linux">Open a terminal. There is nothing to unblock on Linux.</li>
-            <li data-i18n="dl.step.l3" data-os="linux">Run it with: <code>bash ~/Downloads/install.sh</code> (if your folder has another name, such as Descargas, change the path). It downloads the game, installs it in your user folder and starts it.</li>
+            <li data-i18n="dl.step.w1" data-os="windows">Press the button above to download <code>AxiomWars-Windows-x64.zip</code>. If the browser warns you, choose “Keep”.</li>
+            <li data-i18n="dl.step.w2" data-os="windows">Extract it: right-click the file → Extract all. It creates the <code>AxiomWars</code> folder; move it wherever you like.</li>
+            <li data-i18n="dl.step.w3" data-os="windows">Open <code>AxiomWars.exe</code> inside that folder. The first time it downloads the game files (the assets folder, about 190 MB) and later only what changes. If “Windows protected your PC” appears, press “More info” and then “Run anyway”.</li>
+            <li data-i18n="dl.step.m1" data-os="mac">Pick your Mac above: Apple Silicon (M1 or later) or Intel (the Apple menu → About This Mac shows the chip).</li>
+            <li data-i18n="dl.step.m2" data-os="mac">Extract it: double-click the downloaded file, or in the Terminal app run <code>tar -xzf ~/Downloads/AxiomWars-Mac-arm64.tar.gz</code> (<code>AxiomWars-Mac-x64.tar.gz</code> on Intel).</li>
+            <li data-i18n="dl.step.m3" data-os="mac">Unblock it with <code>xattr -dr com.apple.quarantine ~/Downloads/AxiomWars</code> and open <code>~/Downloads/AxiomWars/AxiomWars</code> (macOS 11 or later). The first time it downloads the game files (about 190 MB) and later only what changes.</li>
+            <li data-i18n="dl.step.l1" data-os="linux">Press the button above to download <code>AxiomWars-Linux-x64.tar.gz</code>.</li>
+            <li data-i18n="dl.step.l2" data-os="linux">Extract it in a terminal: <code>tar -xzf ~/Downloads/AxiomWars-Linux-x64.tar.gz</code> (if your folder has another name, such as Descargas, change the path). There is nothing to unblock on Linux.</li>
+            <li data-i18n="dl.step.l3" data-os="linux">Run <code>~/Downloads/AxiomWars/AxiomWars</code>. The first time it downloads the game files (the assets folder, about 190 MB) and later only what changes.</li>
           </ol>
         </div>
         <div class="connect">
           <h3 data-i18n="dl.connect">How to connect</h3>
           <ol>
-            <li data-i18n="dl.c1">Download and run the install script (see above): it installs the game in your user folder and starts it. Later, open <strong>AxiomWars.exe</strong> (Windows) or <strong>AxiomWars</strong> (Linux/Mac) inside the AxiomWars folder; keep the <code>assets</code> folder next to it.</li>
+            <li data-i18n="dl.c1">Download and extract the game (see above) and open <strong>AxiomWars.exe</strong> (Windows) or <strong>AxiomWars</strong> (Linux/Mac) inside the AxiomWars folder. The first time it downloads its game files by itself; updates download only what changes.</li>
             <li data-i18n="dl.c2">Open the game: the server address is already filled in. Type your name, then create a lobby or join one.</li>
           </ol>
         </div>
@@ -1145,9 +1152,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   <section id="novedades">
     <div class="wrap">
-      <p class="eyebrow">v2026.11.24 alpha</p>
+      <p class="eyebrow">v2026.12.09 alpha</p>
       <h2 data-i18n="news.title">What's new</h2>
-      <p class="section-intro" data-i18n="news.body">Ground troops now walk along the outer strip of buildings (the roof is an obstacle), a Meca no longer gets stuck in front of them, and its feet are drawn behind the building. The AIs are now computed on the players' PCs («Use my PC for AI calculation», on by default) and rounds resolve much sooner. In co-op allies start further apart; outlines and owner (avatar and name) are always visible, buildings turn see-through under any troop, side colors are easier to tell apart and the resources are highlighted when placing an extractor. Njeggen4you and Tweeto join the testers. Tutorials are now 9 blocks (3 per level) with 7 new lessons. The AI defends its Government better against a quick attack.</p>
+      <p class="section-intro" data-i18n="news.body">New Foranea faction in development (free troops outside the veil, terrain Savia, Brambles and Foliage, extraction roots and a Rhizome that mutates into a Node) with its AI. Themed maps with 7 grounds selectable in the lobby, Random race, new HUD and home screen, abandon match with statistics, cinematic intro and asset-free clients that download them when they open.</p>
       <p class="more-links"><a href="docs/historico.en.txt" data-i18n="news.all" data-i18n-href="news.all.href">See the full change history</a></p>
     </div>
   </section>
@@ -1611,19 +1618,18 @@ window.addEventListener('message', function (ev) {
 })();
 </script>
 <script>
-/* Instalar con un script: el enlace baja scripts/install.bat (Windows) o scripts/install.sh
-   (Linux y Mac); los pasos de debajo cambian con la pestaña (desbloquear y ejecutar). */
+/* Descarga: los botones enlazan a releases/latest/download (paquete sin assets, el juego los baja al abrirse);
+   la pestaña elegida muestra sus botones y sus pasos (extraer y abrir). */
 (function () {
-  var files = { windows: 'scripts/install.bat', linux: 'scripts/install.sh', mac: 'scripts/install.sh' };
-  var dl = document.getElementById('cmdDownload');
+  var dls = document.querySelectorAll('.cmddl');
   var steps = document.querySelectorAll('#cmdSteps li');
   var tabs = document.querySelectorAll('.cmdtab');
-  if (!dl || !tabs.length) return;
+  if (!dls.length || !tabs.length) return;
   var ua = navigator.userAgent, os = 'windows';
   if (/Macintosh|Mac OS X/.test(ua) && !/iPhone|iPad/.test(ua)) os = 'mac';
   else if (/Linux|X11/.test(ua) && !/Android/.test(ua)) os = 'linux';
   function show(o) {
-    dl.setAttribute('href', files[o]);
+    dls.forEach(function (a) { a.hidden = a.dataset.os !== o; });
     steps.forEach(function (li) { li.hidden = li.dataset.os !== o; });
     tabs.forEach(function (b) { b.setAttribute('aria-selected', b.dataset.os === o ? 'true' : 'false'); });
   }

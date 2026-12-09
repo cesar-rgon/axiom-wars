@@ -1,6 +1,22 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.09 alpha
+    Foránea (geliştirme aşamasında): peçe yeniden tasarlandı; birlikler kapsama dışında da serbestçe yürür, Öz araziye bağlıdır ve hizip Dikenler ile Yaprak savunmalarını kazanır
+    Foránea: Rizom tüm haritayı dolaşır ve kapsamı genişletmek için Öz Düğümüne dönüşebilir; akış ipi erişimin dışına çıkınca kopar ve kapsam dışında 8 turluk bir yalıtım saati işler (peçenin içinde işlemez)
+    Foránea: çıkarma kökleri bir emirdir (otomatik çıkarma yok): binanın tabanından uzatılır, her suyun altından geçer ve dokundukları madenlerden çıkarır; Rizomun tek bir kökü vardır, onu gömer ve kendini yeniden çıkarabilir; duran bir Rizomun kökü dokunduğu binaları iyileştirir
+    Foránea: on biriminin silahları, maliyetleri, geliştirmeleri ve yetenekleri yeniden dengelendi; silah metinleri 13 dilde
+    Foránea YZ: ağını Düğümlere dönüşen Rizomlarla genişletir, biriktirdiği Özle kilitleri satın alır, Kovanları önceden diker, bir kaynağı eksikse kökleri yeniden çizer ve saldırıdan önce orduyu sınırda toplar
+    YZ: her birlik, menzildeki düşman birimlere önce en iyi silahının hasar yüzdesine göre ateş eder (Terránea ve Foránea)
+    Temalı haritalar: 7 zemin teması (ılıman, çöl kıyısı, karlı dağlar, tundra, volkanik, bataklık ve kurak topraklar), lobide seçilebilir ya da rastgele; kar biyomu ve bir arada bulunma kurallarıyla; lobideki harita önizlemesi temayı gösterir
+    Haritalar: zemin bölgeleri (çöl, kurak, bataklık ve lavlı volkanik), rampalar, köprüler ve genişletilmiş bir dekorasyon kataloğu
+    Lobi: Rastgele ırk (maç başlarken belirlenir), harita panelinin tüm genişliğinde tema seçici ve 21:9 ile 32:9 monitörlerde azami genişlikli başlangıç ekranları
+    Arayüz: temaya göre cam panelli yeni maç HUD’ı, yeni başlangıç ekranı (üst bilgi, oyuncular ve ev sahibinin avatarlı odaları), istatistikli maç sonu penceresi ve 0,75 ile 1,80 arası arayüz ölçeği
+    Maçlar: istatistik ve deneyim kazandıran, devam ettirilemeyen Maçı terk et, Menüye çık seçeneğinden ayrıldı; ayrıca istatistikli deneyim raporu
+    Ara sahne: göktaşları, kayan yıldız ve yıkılmış Raptor ile “PLANETA AXIOM” girişi; sunucu herkesin bitirmesini ya da atlamasını bekler (en çok 45 sn)
+    Yaratıklar: evcil tarafsızlar her birliğe yol verir
+    İndirme: istemci paketleri artık oyun dosyalarını (assets) taşımaz; oyun açılırken kendiliğinden iner ve her sürümde yalnızca değişenler indirilir
+
 v2026.11.24 alpha
     Binalar: kara birlikleri her binanın 1 karelik dış şeridinde (dört kenarında) yürür ve iç kısım, yani çatı, engeldir; çatıdaki bir hedef ya da konum bedava en yakın boş kareye geçer, Meca ve APC de yan yana duran iki bina arasından geçer
     Birlikler: bir binanın şeridinde durabilirler (hedefi bir binanın tabanındaysa Meca yerinde kalıyordu)
