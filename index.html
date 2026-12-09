@@ -382,6 +382,9 @@ h3.sub { font-family: var(--font-display, inherit); margin: 28px 0 12px; color: 
 .stats dd { margin: 0; font-size: .95rem; color: var(--steel); }
 /* Balance de daños: el grafo interactivo va en un iframe (docs/balance/damage-graph.html) */
 .dmg-frame { display: block; width: 100%; height: 760px; border: 0; background: transparent; }
+/* El grafo de daños y su panel usan hasta 1500 px de ancho (la cabecera de la sección mantiene el ancho normal) */
+#balance .wrap { max-width: 1500px; }
+#balance .wrap > .eyebrow, #balance .wrap > h2, #balance .wrap > .section-intro { max-width: var(--wrap); margin-inline: auto; }
 /* Fichas de criaturas: 5 por fila en pantalla ancha */
 .units.compact { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
 .units.compact .unit { padding: 10px 10px 12px; gap: 4px; }
@@ -508,6 +511,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <nav class="topnav" aria-label="Sections" data-i18n-aria="nav.aria">
       <a href="#ronda" data-i18n="nav.play">How to play</a>
       <a href="#faccion" data-i18n="nav.faction">Factions</a>
+      <a href="#balance" data-i18n="nav.balance">Balance</a>
       <a href="#criaturas" data-i18n="nav.creatures">Creatures</a>
       <a href="#capturas" data-i18n="nav.shots">Screenshots</a>
       <a href="#museo" data-i18n="nav.museum">Museum</a>
@@ -691,17 +695,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </article>
         <article class="unit">
           <img src="assets/img/units/explorador.png" alt="" loading="lazy" width="256" height="256">
-          <span class="tags" data-i18n="u.explorer.tags">Light · melee</span>
+          <span class="tags" data-i18n="u.explorer.tags">Medium · melee</span>
           <h3 data-i18n="u.explorer">Explorer</h3>
           <p data-i18n="u.explorer.d">Crosses the map at high speed, digs into the subsoil and detects invisible units.</p>
-          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>60</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>30</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>10</dd></div></dl>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>88</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>40</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>10</dd></div></dl>
         </article>
         <article class="unit">
           <img src="assets/img/units/militar.png" alt="" loading="lazy" width="256" height="256">
           <span class="tags" data-i18n="u.military.tags">Light · ranged</span>
           <h3 data-i18n="u.military">Military</h3>
-          <p data-i18n="u.military.d">Basic, versatile infantry. Depending on the weapon, it hits light or heavy targets, ground only or ground-to-air.</p>
-          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>50</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>30</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>7</dd></div></dl>
+          <p data-i18n="u.military.d">Basic, versatile infantry. Depending on the weapon, it hits light or medium targets, ground only or ground-to-air.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>56</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>29</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>7</dd></div></dl>
         </article>
         <article class="unit">
           <img src="assets/img/units/cientifico.png" alt="" loading="lazy" width="256" height="256">
@@ -712,17 +716,17 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </article>
         <article class="unit">
           <img src="assets/img/units/transporte_apc.png" alt="" loading="lazy" width="256" height="256">
-          <span class="tags" data-i18n="u.apc.tags">Medium · transport</span>
+          <span class="tags" data-i18n="u.apc.tags">Heavy · transport</span>
           <h3 data-i18n="u.apc">APC Transport</h3>
           <p data-i18n="u.apc.d">Carries light troops. Defends itself with a turret and lays contact mines.</p>
-          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>150</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>100</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>6</dd></div></dl>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>117</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>85</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>6</dd></div></dl>
         </article>
         <article class="unit">
           <img src="assets/img/units/meca.png" alt="" loading="lazy" width="256" height="256">
           <span class="tags" data-i18n="u.mech.tags">Heavy · area</span>
           <h3 data-i18n="u.mech">Mech</h3>
           <p data-i18n="u.mech.d">Medium-range assault with area damage against light units, plus anti-air fire.</p>
-          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>250</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>150</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>6</dd></div></dl>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>130</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>89</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>7</dd></div></dl>
         </article>
         <article class="unit">
           <img src="assets/img/units/raptor.png" alt="" loading="lazy" width="256" height="256">
@@ -733,21 +737,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </article>
         <article class="unit">
           <img src="assets/img/units/droide.png" alt="" loading="lazy" width="256" height="256">
-          <span class="tags" data-i18n="u.droid.tags">Light · air</span>
+          <span class="tags" data-i18n="u.droid.tags">Medium · air</span>
           <h3 data-i18n="u.droid">Droid</h3>
-          <p data-i18n="u.droid.d">No attack. Opens dimensional portals that teleport troops.</p>
-          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>60</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>120</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>8</dd></div></dl>
+          <p data-i18n="u.droid.d">Air support with no attack. Clones troops, designates targets and throws smoke grenades.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>100</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>150</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>8</dd></div></dl>
         </article>
       </div>
       <p class="more-links"><a href="https://github.com/cesar-rgon/axiom-wars/blob/main/docs/units/README.md" target="_blank" rel="noopener" data-i18n="fac.sheets" data-i18n-href="fac.sheets.href">Full unit sheets</a></p>
-      </div>
-
-      <div class="faction-part" id="balance-danos">
-      <p class="eyebrow" data-i18n="dmg.eyebrow">Balance</p>
-      <h2 data-i18n="dmg.title">Damage balance</h2>
-      <p class="section-intro" data-i18n="dmg.intro">Every weapon deals full damage only to the armor it was made for, and every troop takes maximum damage from three units and, once the Ground Tower is upgraded, from one tower as well, so none of them rules. Click a unit to see who it beats and who beats it, and pick a Government level to see only the attacks available at it.</p>
-      <iframe id="dmg-frame" class="dmg-frame" src="docs/balance/damage-graph.html?embed&amp;theme=dark&amp;v=20261202a" data-i18n-src="dmg.src" title="Damage balance graph" data-i18n-title="dmg.frame" loading="lazy"></iframe>
-      <p class="more-links"><a href="docs/balance/damage-graph.html" data-i18n="dmg.open" data-i18n-href="dmg.open.href">Open the graph on its own page</a></p>
       </div>
     </div>
   </section>
@@ -759,6 +755,91 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div><p class="eyebrow" data-i18n="fac.label">Faction</p><h2 class="faction-title" data-i18n="fora.title">Foranea</h2>
         <span class="faction-dev" data-i18n="fora.status">In development</span></div>
       </header>
+      <div class="faction-part">
+      <h2 data-i18n="fora.units.title">Ten units, from the Sprout to the sky</h2>
+      <p class="section-intro" data-i18n="fora.units.intro">The Foranea doesn't build, it plants: its troops grow at living buildings, eat no food or water and pay their upkeep in Sap. Inside the veil of flow that its Rhizomes spread, thorns slow the enemy's ground troops and the foliage hides the Foranea troops that stand still.</p>
+      <div class="units">
+        <article class="unit">
+          <img src="assets/img/units/brote.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.brote.tags">Light · civilian</span>
+          <h3 data-i18n="u.f.brote">Sprout</h3>
+          <p data-i18n="u.f.brote.d">Gardener born at the Hive. Sent to a Sap node, it lives inside and passes the flow on to the next nodes, heals the node and speeds up its growth.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>50</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>—</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>—</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/semilla.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.semilla.tags">Light · air</span>
+          <h3 data-i18n="u.f.semilla">Seed</h3>
+          <p data-i18n="u.f.semilla.d">Flying unit that carries a building anywhere on the map and plants it there. It is consumed in the planting.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>50</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>50</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>4</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/rizoma.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.rizoma.tags">Light · civilian</span>
+          <h3 data-i18n="u.f.rizoma">Rhizome</h3>
+          <p data-i18n="u.f.rizoma.d">The Foranea's pioneer. It walks freely inside the veil of flow, paying Sap, lays roots that heal nearby buildings and extract resources, and can mutate into a Sap node to widen the coverage.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>80</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>35</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>4</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/espinoso.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.espinoso.tags">Light · ranged</span>
+          <h3 data-i18n="u.f.espinoso">Thornling</h3>
+          <p data-i18n="u.f.espinoso.d">Cheap front-line infantry. Its thorns reach ground and air; it can root itself and reflect part of the damage. Eats no food or water.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>80</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>40</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>7</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/rastreador.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.rastreador.tags">Light · melee</span>
+          <h3 data-i18n="u.f.rastreador">Tracker</h3>
+          <p data-i18n="u.f.rastreador.d">Amphibious scout. It swims shallow water, hides in the water and at night, and its first strike out of hiding deals 50% more.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>90</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>45</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>10</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/tronco.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.tronco.tags">Heavy · ranged</span>
+          <h3 data-i18n="u.f.tronco">Trunk</h3>
+          <p data-i18n="u.f.tronco.d">Very tough heavy unit, grown at the Gestation Chamber. It fires seeds at ground and air and charges with a ram; Deep Root and Hard Bark harden it further.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>165</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>110</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>7</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/libelula.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.libelula.tags">Medium · air</span>
+          <h3 data-i18n="u.f.libelula">Dragonfly</h3>
+          <p data-i18n="u.f.libelula.d">Air unit grown at the Air Sprout. Its precision sting hurts heavy targets and its explosive spores devastate the ground. It flies paying Sap.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>220</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>150</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>9</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/polinizador.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.polinizador.tags">Medium · air</span>
+          <h3 data-i18n="u.f.polinizador">Pollinator</h3>
+          <p data-i18n="u.f.polinizador.d">Air support grown at the Air Sprout. Its Pollen Cloud hits an area, on the ground and in the air. It flies paying Sap.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>100</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>150</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>8</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/druida.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.druida.tags">Light · support</span>
+          <h3 data-i18n="u.f.druida">Druid</h3>
+          <p data-i18n="u.f.druida.d">Night support grown at the Gestation Chamber: summons a bear, opens quicksand and calls on nature. Its auras share damage and drain life.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>40</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>40</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>5</dd></div></dl>
+        </article>
+        <article class="unit">
+          <img src="assets/img/units/oso.png" alt="" loading="lazy" width="256" height="256">
+          <span class="tags" data-i18n="u.f.oso.tags">Medium · melee</span>
+          <h3 data-i18n="u.f.oso">Forest bear</h3>
+          <p data-i18n="u.f.oso.d">Bear summoned by a Druid. It lives off the network through a ray of sap; if the Druid dies, so does the bear.</p>
+          <dl class="stats"><div><dt data-i18n="st.hp">Health</dt><dd>120</dd></div><div><dt data-i18n="st.shield">Shield</dt><dd>30</dd></div><div><dt data-i18n="st.vision">Vision</dt><dd>4</dd></div></dl>
+        </article>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="balance">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="dmg.eyebrow">Balance</p>
+      <h2 data-i18n="dmg.title">Damage balance</h2>
+      <p class="section-intro" data-i18n="dmg.intro">Every weapon deals full damage only to the armor it was made for. One graph shows both factions: click a unit to see who it beats and who beats it, and pick a Government level to see only the attacks available at it.</p>
+      <iframe id="dmg-frame" class="dmg-frame" src="docs/balance/damage-graph.html?embed&amp;theme=dark&amp;v=20261209n" data-i18n-src="dmg.src" title="Damage balance graph" data-i18n-title="dmg.frame" loading="lazy"></iframe>
     </div>
   </section>
 
