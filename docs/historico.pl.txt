@@ -14,6 +14,8 @@ v2026.12.09 alpha
     Interfejs: nowy HUD partii z szklanymi panelami według motywu, nowy ekran startowy (nagłówek, gracze i sale z awatarem gospodarza), okno końca partii ze statystykami i skala interfejsu od 0,75 do 1,80
     Partie: Opuść partię (ze statystykami i doświadczeniem, bez wznowienia) oddzielone od Wyjdź do menu oraz raport doświadczenia ze statystykami
     Przerywnik: intro „PLANETA AXIOM” z meteorytami, spadającą gwiazdą i zniszczonym Raptorem; serwer czeka, aż wszyscy je zakończą lub pominą (najwyżej 45 s)
+    Przerywnik: teraz także w kliencie internetowym (dźwięk przez Web Audio, bez przycięć przy błyskawicach i przy pojawieniu się mapy)
+    Samouczek Foránea: skrócony (12 podpowiedzi, domyślny) i rozszerzony, w 13 językach; Mentor wyjaśnia sok, korzenie, Kłącze, nić, zasięg i obronę
     Stworzenia: oswojone neutralne przepuszczają każdy oddział
     Pobieranie: pakiety klienta nie zawierają już plików gry (assets); pobierają się same po otwarciu gry, a przy każdej wersji tylko to, co się zmieniło
 

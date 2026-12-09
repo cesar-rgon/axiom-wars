@@ -215,6 +215,8 @@ La última versión es **v2026.12.09 alpha**.
 - Interfaz: nuevo HUD de partida con paneles de cristal por tema, nueva pantalla inicial (cabecera, jugadores y salas con el avatar del anfitrión), ventana de fin de partida con estadísticas y escala de interfaz de 0,75 a 1,80
 - Partidas: Abandonar partida (con estadísticas y experiencia, no reanudable) separado de Salir al menú, e informe de experiencia con estadísticas
 - Cinemática: intro «PLANETA AXIOM» con meteoritos, estrella fugaz y el Raptor destruido; el servidor espera a que todos la terminen o la salten (45 s como máximo)
+- Cinemática: ya también en el cliente web (audio con Web Audio, sin paradas en los rayos ni al aparecer el mapa)
+- Tutorial de la Foránea: reducido (12 avisos, el predeterminado) y extendido, en 13 idiomas; el Mentor explica la Savia, las raíces, el Rizoma, la cuerda, la cobertura y las defensas
 - Criaturas: las neutrales dóciles dejan paso a cualquier tropa
 - Descarga: los paquetes del cliente ya no llevan los ficheros del juego (assets); se descargan solos al abrir el juego y, en cada versión, solo lo que cambia
 

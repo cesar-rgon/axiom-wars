@@ -14,6 +14,8 @@ v2026.12.09 alpha
     Interface: new match HUD with glass panels per theme, new home screen (header, players and rooms with the host's avatar), end-of-match window with statistics and an interface scale from 0.75 to 1.80
     Matches: Abandon match (with statistics and experience, not resumable) separate from Exit to menu, and an experience report with statistics
     Cinematic: "PLANETA AXIOM" intro with meteorites, a shooting star and the destroyed Raptor; the server waits for everyone to finish or skip it (45 s at most)
+    Cinematic: now in the web client too (Web Audio sound, no stalls at the lightning bolts or when the map appears)
+    Foranea tutorial: quick (12 notices, the default) and extended, in 13 languages; the Mentor explains Savia, roots, the Rhizome, the cord, the coverage and the defences
     Creatures: docile neutral ones let any troop pass
     Download: the client packages no longer carry the game files (assets); they are downloaded by themselves when the game opens and, on each version, only what changes
 

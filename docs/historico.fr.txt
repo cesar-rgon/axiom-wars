@@ -14,6 +14,8 @@ v2026.12.09 alpha
     Interface : nouveau HUD de partie avec des panneaux de verre par thème, nouvel écran d’accueil (en-tête, joueurs et salles avec l’avatar de l’hôte), fenêtre de fin de partie avec statistiques et échelle d’interface de 0,75 à 1,80
     Parties : Abandonner la partie (avec statistiques et expérience, non reprenable) séparé de Quitter vers le menu, et rapport d’expérience avec statistiques
     Cinématique : intro « PLANETA AXIOM » avec météorites, étoile filante et le Raptor détruit ; le serveur attend que tous la terminent ou la passent (45 s au maximum)
+    Cinématique : désormais aussi dans le client web (son avec Web Audio, sans saccades aux éclairs ni à l'apparition de la carte)
+    Tutoriel de la Foránea : réduit (12 avis, par défaut) et étendu, en 13 langues ; le Mentor explique la sève, les racines, le Rhizome, le cordon, la couverture et les défenses
     Créatures : les neutres dociles laissent passer n’importe quelle troupe
     Téléchargement : les paquets du client ne contiennent plus les fichiers du jeu (assets) ; ils se téléchargent seuls à l’ouverture du jeu et, à chaque version, seulement ce qui change
 

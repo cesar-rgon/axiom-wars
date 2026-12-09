@@ -14,6 +14,8 @@ v2026.12.09 alpha
     Oberfläche: neues Spiel-HUD mit Glaspanels je Thema, neuer Startbildschirm (Kopfzeile, Spieler und Räume mit dem Avatar des Gastgebers), Endfenster mit Statistiken und eine Oberflächenskala von 0,75 bis 1,80
     Partien: Partie aufgeben (mit Statistiken und Erfahrung, nicht fortsetzbar) getrennt von Zum Menü verlassen, und ein Erfahrungsbericht mit Statistiken
     Zwischensequenz: Intro „PLANETA AXIOM“ mit Meteoriten, Sternschnuppe und dem zerstörten Raptor; der Server wartet, bis alle sie beenden oder überspringen (höchstens 45 s)
+    Zwischensequenz: jetzt auch im Webclient (Ton mit Web Audio, keine Ruckler bei den Blitzen oder wenn die Karte erscheint)
+    Tutorial der Foránea: kurz (12 Hinweise, Standard) und ausführlich, in 13 Sprachen; der Mentor erklärt Saft, Wurzeln, das Rhizom, die Leine, die Abdeckung und die Verteidigungen
     Kreaturen: zahme neutrale lassen jede Truppe passieren
     Download: Die Client-Pakete enthalten die Spieldateien (assets) nicht mehr; sie werden beim Öffnen des Spiels von selbst geladen und bei jeder Version nur das, was sich ändert
 

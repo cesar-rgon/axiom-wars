@@ -14,6 +14,8 @@ v2026.12.09 alpha
     Arayüz: temaya göre cam panelli yeni maç HUD’ı, yeni başlangıç ekranı (üst bilgi, oyuncular ve ev sahibinin avatarlı odaları), istatistikli maç sonu penceresi ve 0,75 ile 1,80 arası arayüz ölçeği
     Maçlar: istatistik ve deneyim kazandıran, devam ettirilemeyen Maçı terk et, Menüye çık seçeneğinden ayrıldı; ayrıca istatistikli deneyim raporu
     Ara sahne: göktaşları, kayan yıldız ve yıkılmış Raptor ile “PLANETA AXIOM” girişi; sunucu herkesin bitirmesini ya da atlamasını bekler (en çok 45 sn)
+    Ara sahne: artık web istemcisinde de (Web Audio ile ses, şimşeklerde ve harita belirirken takılma yok)
+    Foránea eğitimi: kısa (12 uyarı, varsayılan) ve kapsamlı, 13 dilde; Akıl Hocası özsuyu, kökleri, Kök Sap'ı, ipi, kapsamı ve savunmaları anlatır
     Yaratıklar: evcil tarafsızlar her birliğe yol verir
     İndirme: istemci paketleri artık oyun dosyalarını (assets) taşımaz; oyun açılırken kendiliğinden iner ve her sürümde yalnızca değişenler indirilir
 

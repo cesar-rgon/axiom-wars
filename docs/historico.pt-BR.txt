@@ -14,6 +14,8 @@ v2026.12.09 alpha
     Interface: novo HUD de partida com painéis de vidro por tema, nova tela inicial (cabeçalho, jogadores e salas com o avatar do anfitrião), janela de fim de partida com estatísticas e escala de interface de 0,75 a 1,80
     Partidas: Abandonar partida (com estatísticas e experiência, sem retomada) separado de Sair para o menu, e relatório de experiência com estatísticas
     Cinemática: intro «PLANETA AXIOM» com meteoritos, estrela cadente e o Raptor destruído; o servidor espera que todos a terminem ou a pulem (45 s no máximo)
+    Cinemática: agora também no cliente web (áudio com Web Audio, sem travadas nos raios nem quando o mapa aparece)
+    Tutorial da Foránea: reduzido (12 avisos, o padrão) e estendido, em 13 idiomas; o Mentor explica a seiva, as raízes, o Rizoma, o cordão, a cobertura e as defesas
     Criaturas: as neutras dóceis deixam passar qualquer tropa
     Download: os pacotes do cliente não levam mais os arquivos do jogo (assets); eles são baixados sozinhos ao abrir o jogo e, a cada versão, só o que mudou
 
