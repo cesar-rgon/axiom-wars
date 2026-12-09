@@ -93,22 +93,39 @@ Nine units, from the mine to the sky. Each sheet covers production, upkeep, defe
 |---|---|---|---:|---:|---:|
 | <img src="assets/img/units/trabajador.png" width="48" alt=""> | [Worker](docs/units/trabajador.md) | Civilian, inside its building | 50 | — | — |
 | <img src="assets/img/units/constructor.png" width="48" alt=""> | [Constructor](docs/units/constructor.md) | Light · civilian | 50 | 50 | 4 |
-| <img src="assets/img/units/explorador.png" width="48" alt=""> | [Explorer](docs/units/explorador.md) | Light · melee | 60 | 30 | 10 |
-| <img src="assets/img/units/militar.png" width="48" alt=""> | [Military](docs/units/militar.md) | Light · ranged | 50 | 30 | 7 |
+| <img src="assets/img/units/explorador.png" width="48" alt=""> | [Explorer](docs/units/explorador.md) | Medium · melee | 88 | 40 | 10 |
+| <img src="assets/img/units/militar.png" width="48" alt=""> | [Military](docs/units/militar.md) | Light · ranged | 56 | 29 | 7 |
 | <img src="assets/img/units/cientifico.png" width="48" alt=""> | [Scientist](docs/units/cientifico.md) | Light · support | 40 | 40 | 5 |
-| <img src="assets/img/units/transporte_apc.png" width="48" alt=""> | [APC Transport](docs/units/transporte_apc.md) | Medium · transport | 150 | 100 | 6 |
-| <img src="assets/img/units/meca.png" width="48" alt=""> | [Mech](docs/units/meca.md) | Heavy · area | 250 | 150 | 6 |
+| <img src="assets/img/units/transporte_apc.png" width="48" alt=""> | [APC Transport](docs/units/transporte_apc.md) | Heavy · transport | 117 | 85 | 6 |
+| <img src="assets/img/units/meca.png" width="48" alt=""> | [Mech](docs/units/meca.md) | Heavy · area | 130 | 89 | 7 |
 | <img src="assets/img/units/raptor.png" width="48" alt=""> | [Raptor](docs/units/raptor.md) | Medium · air | 180 | 120 | 9 |
-| <img src="assets/img/units/droide.png" width="48" alt=""> | [Droid](docs/units/droide.md) | Light · air | 60 | 120 | 8 |
+| <img src="assets/img/units/droide.png" width="48" alt=""> | [Droid](docs/units/droide.md) | Medium · air | 100 | 150 | 8 |
 
 Index with each unit's role: [docs/units](docs/units/README.md) · All nine sheets, print-ready: [Unit-Sheets-Terran.pdf](docs/units/Unit-Sheets-Terran.pdf)
+
+## Units of the Foranea Faction (in development)
+
+Ten units that live off the veil of flow: no sheets yet, and the values may change while the faction is balanced. The Bear is summoned by a Druid; the Seed carries a building to any point of the map; the Sprout and the Rhizome extend the network.
+
+| | Unit | Class | Health | Shield | Vision |
+|---|---|---|---:|---:|---:|
+| <img src="assets/img/units/brote.png" width="48" alt=""> | Sprout | Light · civilian | 50 | — | — |
+| <img src="assets/img/units/semilla.png" width="48" alt=""> | Seed | Light · air | 50 | 50 | 4 |
+| <img src="assets/img/units/rizoma.png" width="48" alt=""> | Rhizome | Light · civilian | 80 | 35 | 4 |
+| <img src="assets/img/units/espinoso.png" width="48" alt=""> | Thornling | Light · ranged | 80 | 40 | 7 |
+| <img src="assets/img/units/rastreador.png" width="48" alt=""> | Tracker | Light · melee | 90 | 45 | 10 |
+| <img src="assets/img/units/tronco.png" width="48" alt=""> | Trunk | Heavy · ranged | 165 | 110 | 7 |
+| <img src="assets/img/units/libelula.png" width="48" alt=""> | Dragonfly | Medium · air | 220 | 150 | 9 |
+| <img src="assets/img/units/polinizador.png" width="48" alt=""> | Pollinator | Medium · air | 100 | 150 | 8 |
+| <img src="assets/img/units/druida.png" width="48" alt=""> | Druid | Light · support | 40 | 40 | 5 |
+| <img src="assets/img/units/oso.png" width="48" alt=""> | Forest bear | Medium · melee | 120 | 30 | 4 |
 
 ## Damage balance
 
 Every weapon deals full damage only to the armor it was made for, and every troop takes maximum damage from three units and, once the Ground Tower is upgraded (Piercing ammo, Heavy ammo), from one tower as well, so none of them rules. Each arrow leaves the attacker and points at whoever takes 100% damage from that weapon. The border of each node is its armor.
 
 <p align="center">
-  <a href="https://cesar-rgon.github.io/axiom-wars/docs/balance/damage-graph.html"><img src="assets/img/damage-graph-en.webp" alt="Graph of maximum damage between the Terran units and towers: each arrow goes from the attacker to the units that take 100% damage from its weapon, and the node border shows the armor" width="100%"></a>
+  <a href="https://cesar-rgon.github.io/axiom-wars/docs/balance/damage-graph.html"><img src="assets/img/damage-graph-en.webp" alt="Graph of maximum damage between the Terran and Foranea units and buildings: each arrow goes from the attacker to the units that take 100% damage from its weapon, and the node border shows the armor" width="100%"></a>
   <br><sub>Click the graph to open the <a href="https://cesar-rgon.github.io/axiom-wars/docs/balance/damage-graph.html">interactive version</a>: pick a unit to light up who it beats (or, with “Takes maximum damage from”, who beats it) and fade the rest. Pick a Government level (1, 2 or 3) to see only the attacks available at it: level 1 shows the attacks of Government 1, level 2 adds those of Government 2, and level 3 shows them all.</sub>
 </p>
 

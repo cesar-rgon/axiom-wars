@@ -93,22 +93,39 @@ Nueve unidades, de la mina al cielo. Cada ficha detalla producción, mantenimien
 |---|---|---|---:|---:|---:|
 | <img src="assets/img/units/trabajador.png" width="48" alt=""> | [Trabajador](docs/unidades/trabajador.md) | Civil, en su edificio | 50 | — | — |
 | <img src="assets/img/units/constructor.png" width="48" alt=""> | [Constructor](docs/unidades/constructor.md) | Ligera · civil | 50 | 50 | 4 |
-| <img src="assets/img/units/explorador.png" width="48" alt=""> | [Explorador](docs/unidades/explorador.md) | Ligera · cuerpo a cuerpo | 60 | 30 | 10 |
-| <img src="assets/img/units/militar.png" width="48" alt=""> | [Militar](docs/unidades/militar.md) | Ligera · a distancia | 50 | 30 | 7 |
+| <img src="assets/img/units/explorador.png" width="48" alt=""> | [Explorador](docs/unidades/explorador.md) | Media · cuerpo a cuerpo | 88 | 40 | 10 |
+| <img src="assets/img/units/militar.png" width="48" alt=""> | [Militar](docs/unidades/militar.md) | Ligera · a distancia | 56 | 29 | 7 |
 | <img src="assets/img/units/cientifico.png" width="48" alt=""> | [Científico](docs/unidades/cientifico.md) | Ligera · apoyo | 40 | 40 | 5 |
-| <img src="assets/img/units/transporte_apc.png" width="48" alt=""> | [Transporte APC](docs/unidades/transporte_apc.md) | Media · transporte | 150 | 100 | 6 |
-| <img src="assets/img/units/meca.png" width="48" alt=""> | [Meca](docs/unidades/meca.md) | Pesada · área | 250 | 150 | 6 |
+| <img src="assets/img/units/transporte_apc.png" width="48" alt=""> | [Transporte APC](docs/unidades/transporte_apc.md) | Pesada · transporte | 117 | 85 | 6 |
+| <img src="assets/img/units/meca.png" width="48" alt=""> | [Meca](docs/unidades/meca.md) | Pesada · área | 130 | 89 | 7 |
 | <img src="assets/img/units/raptor.png" width="48" alt=""> | [Raptor](docs/unidades/raptor.md) | Media · aérea | 180 | 120 | 9 |
-| <img src="assets/img/units/droide.png" width="48" alt=""> | [Droide](docs/unidades/droide.md) | Ligera · aérea | 60 | 120 | 8 |
+| <img src="assets/img/units/droide.png" width="48" alt=""> | [Droide](docs/unidades/droide.md) | Media · aérea | 100 | 150 | 8 |
 
 Índice con el papel de cada unidad: [docs/unidades](docs/unidades/README.md) · Las nueve fichas para imprimir: [Fichas-Terranea.pdf](docs/unidades/Fichas-Terranea.pdf)
+
+## Unidades de la Facción Foránea (en desarrollo)
+
+Diez unidades que viven del velo de flujo: aún sin fichas, y los valores pueden cambiar mientras se equilibra la facción. El Oso lo invoca un Druida; la Semilla lleva un edificio a cualquier punto del mapa; el Brote y el Rizoma amplían la red.
+
+| | Unidad | Clase | Vida | Escudo | Visión |
+|---|---|---|---:|---:|---:|
+| <img src="assets/img/units/brote.png" width="48" alt=""> | Brote | Ligera · civil | 50 | — | — |
+| <img src="assets/img/units/semilla.png" width="48" alt=""> | Semilla | Ligera · aérea | 50 | 50 | 4 |
+| <img src="assets/img/units/rizoma.png" width="48" alt=""> | Rizoma | Ligera · civil | 80 | 35 | 4 |
+| <img src="assets/img/units/espinoso.png" width="48" alt=""> | Espinoso | Ligera · a distancia | 80 | 40 | 7 |
+| <img src="assets/img/units/rastreador.png" width="48" alt=""> | Rastreador | Ligera · cuerpo a cuerpo | 90 | 45 | 10 |
+| <img src="assets/img/units/tronco.png" width="48" alt=""> | Tronco | Pesada · a distancia | 165 | 110 | 7 |
+| <img src="assets/img/units/libelula.png" width="48" alt=""> | Libélula | Media · aérea | 220 | 150 | 9 |
+| <img src="assets/img/units/polinizador.png" width="48" alt=""> | Polinizador | Media · aérea | 100 | 150 | 8 |
+| <img src="assets/img/units/druida.png" width="48" alt=""> | Druida | Ligera · apoyo | 40 | 40 | 5 |
+| <img src="assets/img/units/oso.png" width="48" alt=""> | Oso | Media · cuerpo a cuerpo | 120 | 30 | 4 |
 
 ## Balance de daños
 
 Cada arma hace todo su daño solo a la armadura para la que fue pensada, y cada tropa recibe daño máximo de tres unidades y, con las mejoras de la Torre de Suelo (Munición perforante y Munición pesada), también de una torre, así que ninguna manda. Cada flecha sale del atacante y apunta a quien recibe el 100 % de daño de esa arma. El borde de cada nodo es su armadura.
 
 <p align="center">
-  <a href="https://cesar-rgon.github.io/axiom-wars/docs/balanceo/grafo-ataques.html"><img src="assets/img/damage-graph-es.webp" alt="Grafo de daño máximo entre las unidades y torres terráneas: cada flecha va del atacante a las unidades que reciben el 100 % de daño de su arma, y el borde del nodo indica la armadura" width="100%"></a>
+  <a href="https://cesar-rgon.github.io/axiom-wars/docs/balanceo/grafo-ataques.html"><img src="assets/img/damage-graph-es.webp" alt="Grafo de daño máximo entre las unidades y edificios terráneos y foráneos: cada flecha va del atacante a las unidades que reciben el 100 % de daño de su arma, y el borde del nodo indica la armadura" width="100%"></a>
   <br><sub>Pulsa el grafo para abrir la <a href="https://cesar-rgon.github.io/axiom-wars/docs/balanceo/grafo-ataques.html">versión interactiva</a>: elige una unidad para resaltar a quién vence (o, con «Recibe daño máximo de», quién la vence) y oscurecer el resto. Elige un nivel de Gobierno (1, 2 o 3) para ver solo los ataques disponibles en él: el nivel 1 muestra los del Gobierno 1, el nivel 2 añade los del Gobierno 2 y el nivel 3 los muestra todos.</sub>
 </p>
 
