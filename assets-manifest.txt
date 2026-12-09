@@ -14,6 +14,7 @@ ef2b2423f5ee9121f25f09314591813153a20859	399189	assets/intro/intro-axiom.mp3
 1a06b53172d91c4950477ad428ac7dbd48ef18e1	2388150	assets/intro/planet-02.jpg
 1c69188fa3910e40dafc0ebc0a52653e28d56511	2371423	assets/intro/planet-03.jpg
 9382fda321e156e1ee22d8a61611bfd15cffdf7d	77349	assets/intro/pre-intro-axiom.mp3
+659e42922e00e147c03eb71f07b1de01b4cdb9c3	2120725	assets/intro/raptor-wreck.png
 f6ed7c6e64e5f9222baabee19429221b0f6ad503	5006800	assets/music/Creditos.mp3
 4746baf464fbd9afa0db327d0eb69320e8c7d962	3389661	assets/music/Foranea/Derrota Foranea.mp3
 d3bf9a4ccccabd3b2a4a70b034080e636275fc40	4714060	assets/music/Foranea/Foraneos-01.mp3
@@ -355,6 +356,11 @@ ae0fd950692bd8c1c280cd477e51ee0b43537fc4	117752	assets/textures/terrain/loop/1x1
 1f05ee9d0037d820dd137faf0035bbfdba9670f3	141340	assets/textures/terrain/loop/1x1/ramp_03.png
 8bbf25842a2b9d7d45cb4de67c15fcbbc0467a0a	137513	assets/textures/terrain/loop/1x1/ramp_04.png
 d4a0eb57efa1d746976d2e3b62dcf0d44f67ffd1	135856	assets/textures/terrain/loop/1x1/ramp_05.png
+03b8eaaf17a95daa4a54e1e7c1c2541b5a05d593	109350	assets/textures/terrain/loop/1x1/snow_01.png
+11fdc4694717b97f4d54fcead41f2c7c6d3e68ab	104541	assets/textures/terrain/loop/1x1/snow_02.png
+47bc568bc6a28061b94ddba8630947301da5394c	106526	assets/textures/terrain/loop/1x1/snow_03.png
+f496b619db3a3e71790a60dea85e82aa8c2ee833	114854	assets/textures/terrain/loop/1x1/snow_04.png
+90061de04de670b5e32d79fa3b3689f749188725	126254	assets/textures/terrain/loop/1x1/snow_05.png
 6bfe8dd3a96af17424046a0e28d85662425eab97	148283	assets/textures/terrain/loop/1x1/volcanic_01.png
 b731d0ccafe5a3a54b9660d420119732275335fd	152409	assets/textures/terrain/loop/1x1/volcanic_02.png
 a69a26b351ab4a085451a8f3323c1b2794ba041a	145618	assets/textures/terrain/loop/1x1/volcanic_03.png
@@ -368,7 +374,7 @@ b9f948b19652a9278320152e4e8b4143dd9d0c43	531997	assets/textures/terrain/loop/2x2
 e58bf404ab11b543cc793f44d28faccd078ccb97	113514	assets/textures/unit/foranea/1x1/rastreador.png
 fb210a3c86319a468714017d194962713798ac1a	84288	assets/textures/unit/foranea/1x1/semilla.png
 4670fb8675527b7b5dcbe76c3982a5c02667e204	279922	assets/textures/unit/foranea/1x2/druida.png
-1b7dcb86d1a2e18ad4d67dc02d31ae03b1ce656c	204153	assets/textures/unit/foranea/1x2/espinoso.png
+286619406ab0db0da3c780c594a73744dc010421	164864	assets/textures/unit/foranea/1x2/espinoso.png
 5159cede6fee403cb70ccf1a8db306b5ca9eb3cd	169305	assets/textures/unit/foranea/2x1/oso.png
 e27d77510025df1c0bf03ee70c145fb3ee5c4179	153319	assets/textures/unit/foranea/2x1/polinizador.png
 0bceda8b791422a63f1d9bac93a97ddd9db50208	414380	assets/textures/unit/foranea/2x2/rizoma.png
