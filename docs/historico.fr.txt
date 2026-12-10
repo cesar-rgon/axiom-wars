@@ -1,6 +1,10 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.10 alpha
+    IA coopérative : l'IA Foranea joue désormais en équipe (elle défend les bâtiments de ses alliés, suit et mène la marque d'équipe et appelle à l'aide quand son Arbre est attaqué) ; les IA obéissent dans le chat à un "retraite" ou un "besoin d'aide" d'un allié humain
+    Aide entre races : une Foranea et une Terranea alliées s'envoient des ressources converties (Bois et Nourriture contre Nutriments, Acier et Carburant contre Minéraux, l'Eau telle quelle) à raison de 0,46 unité Foranea par unité Terranea ; au sein d'une même race cela reste 1:1 ; la fenêtre Transférer affiche le taux et les demandes de Nutriments et de Minéraux parviennent désormais aux alliés
+
 v2026.12.09 alpha
     Foránea (en développement) : refonte du voile ; les troupes marchent librement aussi hors de la couverture, la Sève dépend du terrain et la faction gagne les défenses Ronces et Feuillage
     Foránea : le Rhizome parcourt toute la carte et peut muter en Nœud de sève pour étendre la couverture ; sa corde de flux casse en sortant de la portée et, hors de la couverture, une horloge d’isolement de 8 manches tourne (dans le voile, elle ne tourne pas)

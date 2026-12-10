@@ -284,7 +284,7 @@
   "dl.c2": "Lancez le jeu : l'adresse du serveur est déjà remplie. Saisissez votre nom, puis créez un salon ou rejoignez-en un.",
   "nav.news": "Nouveautés",
   "news.title": "Nouveautés",
-  "news.body": "Nouvelle faction Foránea en développement (troupes libres hors du voile, Sève par terrain, Ronces et Feuillage, racines d’extraction et Rhizome qui mute en Nœud) avec son IA. Cartes thématiques avec 7 sols au choix dans le lobby, race Aléatoire, nouveau HUD et écran d’accueil, abandon de partie avec statistiques, intro cinématique et clients sans assets qui les téléchargent à l’ouverture.",
+  "news.body": "IA coopérative : la Foranea joue en équipe et les IA obéissent à la retraite et à l'appel à l'aide d'un allié humain ; transferts entre races au taux de 0,46. Nouvelle faction Foránea en développement (troupes libres hors du voile, Sève par terrain, Ronces et Feuillage, racines d’extraction et Rhizome qui mute en Nœud) avec son IA. Cartes thématiques avec 7 sols au choix dans le lobby, race Aléatoire, nouveau HUD et écran d’accueil, abandon de partie avec statistiques, intro cinématique et clients sans assets qui les téléchargent à l’ouverture.",
   "news.all": "Voir tout l'historique",
   "news.all.href": "docs/historico.fr.txt",
   "lang.eyebrow": "Langues",

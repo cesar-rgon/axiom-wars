@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Powtórka rundy.</strong> Duża lupa nad starciem z obrażeniami każdego trafienia.",
   "mus.hint": "Przesuń palcem, aby poruszać się po osi czasu →",
   "news.title": "Nowości",
-  "news.body": "Nowa frakcja Foránea w rozwoju (wolne wojska poza zasłoną, Sok zależny od terenu, Ciernie i Listowie, korzenie wydobywcze i Kłącze mutujące w Węzeł) z własną SI. Mapy tematyczne z 7 podłożami do wyboru w lobby, rasa Losowa, nowy HUD i ekran startowy, opuszczanie partii ze statystykami, intro i klienty bez assets, które pobierają je po otwarciu.",
+  "news.body": "Kooperacyjna SI: Foranea gra zespołowo, a SI słuchają odwrotu i wezwania pomocy sojusznika-człowieka; przelewy między rasami po kursie 0,46. Nowa frakcja Foránea w rozwoju (wolne wojska poza zasłoną, Sok zależny od terenu, Ciernie i Listowie, korzenie wydobywcze i Kłącze mutujące w Węzeł) z własną SI. Mapy tematyczne z 7 podłożami do wyboru w lobby, rasa Losowa, nowy HUD i ekran startowy, opuszczanie partii ze statystykami, intro i klienty bez assets, które pobierają je po otwarciu.",
   "news.all": "Zobacz pełną historię zmian",
   "news.all.href": "docs/historico.pl.txt",
   "join.eyebrow": "Społeczność",

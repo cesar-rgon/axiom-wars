@@ -284,7 +284,7 @@
   "dl.c2": "Starte das Spiel: Die Serveradresse ist schon eingetragen. Gib deinen Namen ein und erstelle einen Raum oder tritt einem bei.",
   "nav.news": "Neuigkeiten",
   "news.title": "Neuigkeiten",
-  "news.body": "Neue Fraktion Foránea in Entwicklung (freie Truppen außerhalb des Schleiers, Savia je Gelände, Dornen und Laub, Extraktionswurzeln und ein Rhizom, das zu einem Knoten mutiert) mit ihrer KI. Themenkarten mit 7 Böden im Lobby wählbar, zufällige Rasse, neues HUD und neuer Startbildschirm, Partie aufgeben mit Statistiken, Intro-Sequenz und Clients ohne Assets, die sie beim Öffnen laden.",
+  "news.body": "Kooperative KI: Die Foranea spielt im Team und die KIs befolgen Rückzug und Hilferuf eines menschlichen Verbündeten; Übertragungen zwischen Völkern zum Satz 0,46. Neue Fraktion Foránea in Entwicklung (freie Truppen außerhalb des Schleiers, Savia je Gelände, Dornen und Laub, Extraktionswurzeln und ein Rhizom, das zu einem Knoten mutiert) mit ihrer KI. Themenkarten mit 7 Böden im Lobby wählbar, zufällige Rasse, neues HUD und neuer Startbildschirm, Partie aufgeben mit Statistiken, Intro-Sequenz und Clients ohne Assets, die sie beim Öffnen laden.",
   "news.all": "Gesamten Verlauf ansehen",
   "news.all.href": "docs/historico.de.txt",
   "lang.eyebrow": "Sprachen",

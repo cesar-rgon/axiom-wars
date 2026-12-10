@@ -1,6 +1,10 @@
 HISTÓRICO DE CAMBIOS DE AXIOM WARS
 (La versión es la fecha de la última modificación del servidor o del cliente.)
 
+v2026.12.10 alpha
+    IA cooperativa: la IA Foránea ahora juega en equipo (defiende los edificios de sus aliados, sigue y lidera la marca de equipo y avisa cuando atacan su Árbol); las IA obedecen en el chat un "retirada" o un "necesito ayuda" de un aliado humano
+    Ayuda entre razas: una Foránea y una Terránea aliadas se envían recursos convertidos (Madera y Comida por Nutrientes, Acero y Combustible por Minerales, el Agua tal cual) a razón de 0,46 unidades Foráneas por unidad Terránea; entre la misma raza sigue 1:1; la ventana Transferir muestra la tasa y las peticiones de Nutrientes y Minerales ya llegan a los aliados
+
 v2026.12.09 alpha
     Foránea (en desarrollo): rediseño del velo; las tropas caminan libres también fuera de la cobertura, la Savia depende del terreno y la facción gana las defensas Zarzas y Follaje
     Foránea: el Rizoma recorre todo el mapa y puede mutar en Nodo de savia para ampliar la cobertura; su cuerda de flujo se rompe al salir del alcance y, fuera de la cobertura, corre un reloj de aislamiento de 8 rondas (dentro del velo no corre)

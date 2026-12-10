@@ -196,10 +196,15 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.09 alpha**.
+The latest version is **v2026.12.10 alpha**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.10 alpha
+
+- Cooperative AI: the Foranea AI now plays as a team (it defends its allies' buildings, follows and leads the team mark and calls for help when its Tree is attacked); the AIs obey a "retreat" or a "need help" from a human ally in the chat
+- Help between races: an allied Foranea and Terranea send each other converted resources (Wood and Food for Nutrients, Steel and Fuel for Minerals, Water as it is) at 0.46 Foranea units per Terranea unit; within the same race it stays 1:1; the Transfer window shows the rate and requests for Nutrients and Minerals now reach the allies
 
 ### v2026.12.09 alpha
 

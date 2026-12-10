@@ -284,7 +284,7 @@
   "dl.c2": "Avvia il gioco: l'indirizzo del server è già compilato. Scrivi il tuo nome, poi crea una stanza o unisciti a una.",
   "nav.news": "Novità",
   "news.title": "Novità",
-  "news.body": "Nuova fazione Foránea in sviluppo (truppe libere fuori dal velo, Linfa per terreno, Rovi e Fogliame, radici di estrazione e Rizoma che muta in Nodo) con la sua IA. Mappe a tema con 7 terreni selezionabili nella lobby, razza Casuale, nuovo HUD e schermata iniziale, abbandono partita con statistiche, intro cinematica e client senza assets che li scaricano all’apertura.",
+  "news.body": "IA cooperativa: la Foranea gioca in squadra e le IA obbediscono a ritirata e richiesta d'aiuto di un alleato umano; trasferimenti tra razze al tasso 0,46. Nuova fazione Foránea in sviluppo (truppe libere fuori dal velo, Linfa per terreno, Rovi e Fogliame, radici di estrazione e Rizoma che muta in Nodo) con la sua IA. Mappe a tema con 7 terreni selezionabili nella lobby, razza Casuale, nuovo HUD e schermata iniziale, abbandono partita con statistiche, intro cinematica e client senza assets che li scaricano all’apertura.",
   "news.all": "Vedi tutta la cronologia",
   "news.all.href": "docs/historico.it.txt",
   "lang.eyebrow": "Lingue",

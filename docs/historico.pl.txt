@@ -1,6 +1,10 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.10 alpha
+    Kooperacyjna SI: SI Foranea gra teraz zespołowo (broni budynków sojuszników, podąża za znacznikiem zespołu i go prowadzi oraz wzywa pomocy, gdy jej Drzewo jest atakowane); SI wykonują na czacie "odwrót" lub "potrzebuję pomocy" od sojusznika-człowieka
+    Pomoc między rasami: sojusznicze Foranea i Terranea wysyłają sobie przeliczone zasoby (Drewno i Żywność za Składniki odżywcze, Stal i Paliwo za Minerały, Woda bez zmian) w stosunku 0,46 jednostki Foranea za jednostkę Terranea; w obrębie tej samej rasy nadal 1:1; okno Przelew pokazuje kurs, a prośby o Składniki odżywcze i Minerały docierają teraz do sojuszników
+
 v2026.12.09 alpha
     Foránea (w rozwoju): przeprojektowanie zasłony; wojska chodzą swobodnie także poza zasięgiem osłony, Sok zależy od terenu, a frakcja zyskuje obronę Cierni i Listowia
     Foránea: Kłącze przemierza całą mapę i może zmutować w Węzeł soku, by powiększyć osłonę; jego lina przepływu rwie się po wyjściu poza zasięg, a poza osłoną biegnie zegar izolacji na 8 rund (w zasłonie nie biegnie)

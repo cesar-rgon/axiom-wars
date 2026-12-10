@@ -1,6 +1,10 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.10 alpha
+    İşbirlikçi YZ: Foranea YZ'si artık takım olarak oynuyor (müttefiklerinin binalarını savunur, takım işaretini izler ve yönetir, Ağacına saldırıldığında yardım ister); YZ'ler sohbette insan bir müttefikin "geri çekil" veya "yardım lazım" çağrısına uyar
+    Irklar arası yardım: müttefik Foranea ve Terranea birbirlerine dönüştürülmüş kaynak gönderir (Odun ve Yiyecek karşılığı Besin, Çelik ve Yakıt karşılığı Mineral, Su olduğu gibi); oran Terranea birimi başına 0,46 Foranea birimidir; aynı ırk içinde 1:1 kalır; Aktar penceresi oranı gösterir ve Besin ile Mineral istekleri artık müttefiklere ulaşır
+
 v2026.12.09 alpha
     Foránea (geliştirme aşamasında): peçe yeniden tasarlandı; birlikler kapsama dışında da serbestçe yürür, Öz araziye bağlıdır ve hizip Dikenler ile Yaprak savunmalarını kazanır
     Foránea: Rizom tüm haritayı dolaşır ve kapsamı genişletmek için Öz Düğümüne dönüşebilir; akış ipi erişimin dışına çıkınca kopar ve kapsam dışında 8 turluk bir yalıtım saati işler (peçenin içinde işlemez)

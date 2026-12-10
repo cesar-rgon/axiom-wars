@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Replay da rodada.</strong> Uma lupa grande sobre um combate, com o dano de cada golpe.",
   "mus.hint": "Deslize para percorrer a linha do tempo →",
   "news.title": "Novidades",
-  "news.body": "Nova facção Foránea em desenvolvimento (tropas livres fora do véu, Seiva por terreno, Espinhos e Folhagem, raízes de extração e Rizoma que muda para Nó) com sua IA. Mapas temáticos com 7 solos selecionáveis no lobby, raça Aleatória, novo HUD e tela inicial, abandonar partida com estatísticas, intro cinemática e clientes sem assets que os baixam ao abrir.",
+  "news.body": "IA cooperativa: a Foranea joga em equipe e as IAs obedecem ao recuo e ao pedido de ajuda de um aliado humano; transferências entre raças à taxa de 0,46. Nova facção Foránea em desenvolvimento (tropas livres fora do véu, Seiva por terreno, Espinhos e Folhagem, raízes de extração e Rizoma que muda para Nó) com sua IA. Mapas temáticos com 7 solos selecionáveis no lobby, raça Aleatória, novo HUD e tela inicial, abandonar partida com estatísticas, intro cinemática e clientes sem assets que os baixam ao abrir.",
   "news.all": "Ver o histórico completo de mudanças",
   "join.eyebrow": "Comunidade",
   "join.title": "Jogue com a gente",

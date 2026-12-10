@@ -310,7 +310,7 @@
   "dl.c2": "Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y crea una sala o únete a una.",
   "nav.news": "Novedades",
   "news.title": "Novedades",
-  "news.body": "Nueva facción Foránea en desarrollo (tropas libres fuera del velo, Savia por terreno, Zarzas y Follaje, raíces de extracción y Rizoma que muta en Nodo) con su IA. Mapas temáticos con 7 suelos elegibles en el lobby, raza Aleatorio, nuevo HUD y pantalla inicial, abandonar partida con estadísticas, intro cinemática y clientes sin assets que los descargan al abrirse.",
+  "news.body": "IA cooperativa: la Foránea juega en equipo y las IA obedecen la retirada y la petición de ayuda de un aliado humano; transferencias entre razas con tasa 0,46. Nueva facción Foránea en desarrollo (tropas libres fuera del velo, Savia por terreno, Zarzas y Follaje, raíces de extracción y Rizoma que muta en Nodo) con su IA. Mapas temáticos con 7 suelos elegibles en el lobby, raza Aleatorio, nuevo HUD y pantalla inicial, abandonar partida con estadísticas, intro cinemática y clientes sin assets que los descargan al abrirse.",
   "news.all": "Ver el histórico completo",
   "news.all.href": "docs/historico.es.txt",
   "lang.eyebrow": "Idiomas",

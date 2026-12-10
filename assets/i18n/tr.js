@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Raunt tekrarı.</strong> Bir çatışmanın üzerinde büyük bir büyüteç ve her vuruşun hasarı.",
   "mus.hint": "Zaman çizgisinde ilerlemek için kaydır →",
   "news.title": "Yenilikler",
-  "news.body": "Geliştirme aşamasındaki yeni Foránea hizbi (peçe dışında serbest birlikler, araziye göre Öz, Dikenler ve Yaprak, çıkarma kökleri ve Düğüme dönüşen Rizom) kendi YZ’siyle. Lobide seçilebilen 7 zeminli temalı haritalar, Rastgele ırk, yeni HUD ve başlangıç ekranı, istatistikli maç terk, giriş sahnesi ve assets içermeyen, onları açılışta indiren istemciler.",
+  "news.body": "İşbirlikçi YZ: Foranea takım olarak oynar ve YZ'ler insan müttefikin geri çekilme ve yardım çağrısına uyar; ırklar arası aktarım 0,46 oranıyla. Geliştirme aşamasındaki yeni Foránea hizbi (peçe dışında serbest birlikler, araziye göre Öz, Dikenler ve Yaprak, çıkarma kökleri ve Düğüme dönüşen Rizom) kendi YZ’siyle. Lobide seçilebilen 7 zeminli temalı haritalar, Rastgele ırk, yeni HUD ve başlangıç ekranı, istatistikli maç terk, giriş sahnesi ve assets içermeyen, onları açılışta indiren istemciler.",
   "news.all": "Tüm değişiklik geçmişini gör",
   "news.all.href": "docs/historico.tr.txt",
   "join.eyebrow": "Topluluk",

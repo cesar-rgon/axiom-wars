@@ -196,10 +196,15 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.09 alpha**.
+La última versión es **v2026.12.10 alpha**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.10 alpha
+
+- IA cooperativa: la IA Foránea ahora juega en equipo (defiende los edificios de sus aliados, sigue y lidera la marca de equipo y avisa cuando atacan su Árbol); las IA obedecen en el chat un "retirada" o un "necesito ayuda" de un aliado humano
+- Ayuda entre razas: una Foránea y una Terránea aliadas se envían recursos convertidos (Madera y Comida por Nutrientes, Acero y Combustible por Minerales, el Agua tal cual) a razón de 0,46 unidades Foráneas por unidad Terránea; entre la misma raza sigue 1:1; la ventana Transferir muestra la tasa y las peticiones de Nutrientes y Minerales ya llegan a los aliados
 
 ### v2026.12.09 alpha
 

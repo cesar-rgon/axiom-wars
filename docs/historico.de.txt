@@ -1,6 +1,10 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.10 alpha
+    Kooperative KI: Die Foranea-KI spielt jetzt im Team (sie verteidigt die Gebäude ihrer Verbündeten, folgt der Teammarkierung und führt sie an und ruft um Hilfe, wenn ihr Baum angegriffen wird); die KIs befolgen im Chat ein "Rückzug" oder "Hilfe nötig" eines menschlichen Verbündeten
+    Hilfe zwischen den Völkern: verbündete Foranea und Terranea schicken sich umgerechnete Ressourcen (Holz und Nahrung für Nährstoffe, Stahl und Treibstoff für Mineralien, Wasser unverändert) zum Satz von 0,46 Foranea-Einheiten je Terranea-Einheit; innerhalb desselben Volkes bleibt es 1:1; das Fenster Übertragen zeigt den Satz und Anfragen nach Nährstoffen und Mineralien erreichen die Verbündeten jetzt
+
 v2026.12.09 alpha
     Foránea (in Entwicklung): Neugestaltung des Schleiers; Truppen laufen auch außerhalb der Abdeckung frei, die Savia hängt vom Gelände ab und die Fraktion erhält die Verteidigungen Dornen und Laub
     Foránea: Das Rhizom durchstreift die ganze Karte und kann zu einem Saftknoten mutieren, um die Abdeckung zu erweitern; seine Flussleine reißt außerhalb der Reichweite und außerhalb der Abdeckung läuft eine Isolationsuhr von 8 Runden (im Schleier läuft sie nicht)
