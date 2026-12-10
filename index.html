@@ -241,12 +241,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
 
 /* Banner de próxima transmisión y transmisión en directo: debajo de la cabecera. */
 .live-wrap { display: grid; justify-items: center; }
-.live-zone .stream-wrap { margin-top: 52px; margin-bottom: 18px; }
-.live-zone .event-banner { margin-block: 18px 0; }
+/* Anuncio y directo centrados en vertical entre el logo y el lema: el grupo toma todo el hueco libre a partes iguales. */
+.hero-live { display: flex; flex-direction: column; align-items: center; gap: 34px; width: 100%; margin-block: auto; padding-block: 26px; }
+.hero-live:not(:has(> :not([hidden]))) { display: none; }
+.hero-cine .hero-content:has(.hero-live > :not([hidden])) .logo-fx { margin-bottom: 0; }
+.hero-live .event-banner, .hero-live .stream-wrap { margin: 0; }
 
 /* Cabecera según el mockup B: titular a la izquierda, dos botones, etiquetas y las tres fases. */
-.hero-cine .wrap { justify-items: start; text-align: left; gap: 16px; width: 100%; }
-.hero-cine .hero-content { padding-block: 22px 14px; display: flex; flex-direction: column; align-items: flex-start; }
+.hero-cine .wrap { justify-items: start; text-align: left; gap: 22px; width: 100%; }
+.hero-cine .hero-content { padding-block: 28px 24px; display: flex; flex-direction: column; align-items: flex-start; }
 .hero-content a, .hero-content button, .hero-content .event-banner, .hero-content .stream-wrap { pointer-events: auto; }
 .hero-cine .logo-fx { filter: drop-shadow(0 4px 14px rgba(0,0,0,.8)); width: min(260px, 60%); align-self: center; margin-bottom: auto; }
 .hero-h1 { margin: 6px 0 0; font: 700 clamp(1.3rem, 4.6vw, 3.6rem)/1.1 var(--font-display); color: #fff; text-shadow: 0 0 2px #000, 0 0 5px rgba(0,0,0,.95), 1px 1px 2px #000, -1px -1px 2px #000, 1px -1px 2px #000, -1px 1px 2px #000, 0 3px 12px rgba(0,0,0,.85); white-space: nowrap; }
@@ -285,7 +288,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
 .t-mob { display: none; }
 @media (max-width: 700px), (pointer: coarse) and (max-width: 900px) { .t-pc { display: none; } .t-mob { display: inline; } }
 /* Next event banner (text read from evento.md on GitHub; see the script at the end) */
-.event-banner { margin: 18px auto 4px; max-width: min(900px, 100%); padding: 16px 22px; text-align: center; border: 2px solid var(--ember); border-radius: 8px; background: linear-gradient(180deg, rgba(255,140,40,.20), rgba(255,140,40,.07)); box-shadow: 0 0 28px rgba(255,140,40,.28); }
+.event-banner { margin: 18px auto 4px; max-width: min(900px, 100%); padding: 16px 22px; text-align: center; border: 2px solid var(--ember); border-radius: 8px; background: linear-gradient(180deg, rgba(255,140,40,.28), rgba(255,140,40,.14)); -webkit-backdrop-filter: blur(10px) brightness(.7); backdrop-filter: blur(10px) brightness(.7); box-shadow: 0 0 28px rgba(255,140,40,.28); }
 .event-banner[hidden] { display: none; }
 .event-text { font: 700 clamp(1.25rem, 3.4vw, 2rem)/1.3 var(--font-display); color: #fff; text-wrap: balance; }
 .ev-modal { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; background: rgba(5,8,12,.78); }
@@ -562,26 +565,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div class="crisp"><img src="assets/img/logo.webp" width="1000" height="560" alt="Axiom Wars"></div>
         <div class="sheen" aria-hidden="true"><div class="band"></div></div>
       </div>
-      <h1 class="hero-h1 sr-only" data-i18n="hero.h1">Nobody waits for their turn.</h1>
-      <p class="hero-lede" data-i18n="hero.pitch">Everyone gives orders at once; nobody waits.</p>
-      <div class="cta-row">
-        <a class="btn btn-play" id="play-web" href="https://www.raseconline.es/axiom-wars/" target="_blank" rel="noopener">&#9654; <span class="t-pc" data-i18n="hero.play2">Play now, no install</span><span class="t-mob" data-i18n="hero.play2m">Play now from a PC</span></a>
-        <a class="btn btn-download" href="#descargas" data-i18n="hero.download">Download</a>
-      </div>
-      <ul class="chips">
-        <li data-i18n="hero.c1">Free</li><li data-i18n="hero.c2">2-8 players</li><li data-i18n="hero.c3">Against friends or bots</li><li data-i18n="hero.c4">13 languages</li><li data-i18n="hero.c5">Alpha, in development</li>
-      </ul>
-      <ol class="steps3">
-        <li><b data-i18n="hero.s1t">Plan</b><span data-i18n="hero.s1d">Action points, orders and your Government.</span></li>
-        <li><b data-i18n="hero.s2t">Confirm</b><span data-i18n="hero.s2d">Reorder while the others decide.</span></li>
-        <li><b data-i18n="hero.s3t">Resolve</b><span data-i18n="hero.s3d">Replay of everything that happened.</span></li>
-      </ol>
-    </div>
-  </div>
-
-  <div class="live-zone" id="live-zone">
-    <div class="wrap live-wrap">
-      <a class="faction-banner" href="#faccion-foranea"><img src="assets/img/factions/foranea.webp" alt="" aria-hidden="true" width="72" height="72"><span data-i18n="fora.banner">New faction in development: Foranea</span></a>
+      <!-- Anuncio de evento y transmisión en directo: entre el logo y el lema; con ellos visibles no sale el tráiler de YouTube. -->
+      <div class="hero-live">
       <div class="event-banner" id="event-banner" role="status" hidden>
         <span class="event-text" data-i18n="event.text">Next streaming and online matches on {date}. Don't miss it!</span>
         <span id="event-tz" data-i18n="event.tz" hidden>in your time zone</span>
@@ -611,6 +596,27 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
           </div>
         </aside>
       </div>
+      </div>
+      <h1 class="hero-h1 sr-only" data-i18n="hero.h1">Nobody waits for their turn.</h1>
+      <p class="hero-lede" data-i18n="hero.pitch">Everyone gives orders at once; nobody waits.</p>
+      <div class="cta-row">
+        <a class="btn btn-play" id="play-web" href="https://www.raseconline.es/axiom-wars/" target="_blank" rel="noopener">&#9654; <span class="t-pc" data-i18n="hero.play2">Play now, no install</span><span class="t-mob" data-i18n="hero.play2m">Play now from a PC</span></a>
+        <a class="btn btn-download" href="#descargas" data-i18n="hero.download">Download</a>
+      </div>
+      <ul class="chips">
+        <li data-i18n="hero.c1">Free</li><li data-i18n="hero.c2">2-8 players</li><li data-i18n="hero.c3">Against friends or bots</li><li data-i18n="hero.c4">13 languages</li><li data-i18n="hero.c5">Alpha, in development</li>
+      </ul>
+      <ol class="steps3">
+        <li><b data-i18n="hero.s1t">Plan</b><span data-i18n="hero.s1d">Action points, orders and your Government.</span></li>
+        <li><b data-i18n="hero.s2t">Confirm</b><span data-i18n="hero.s2d">Reorder while the others decide.</span></li>
+        <li><b data-i18n="hero.s3t">Resolve</b><span data-i18n="hero.s3d">Replay of everything that happened.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="live-zone" id="live-zone">
+    <div class="wrap live-wrap">
+      <a class="faction-banner" href="#faccion-foranea"><img src="assets/img/factions/foranea.webp" alt="" aria-hidden="true" width="72" height="72"><span data-i18n="fora.banner">New faction in development: Foranea</span></a>
     </div>
   </div>
 
@@ -1756,16 +1762,16 @@ window.addEventListener('message', function (ev) {
       });
     });
   }
-  // Con la transmisión en directo el vídeo se para y se oculta; vuelve cuando termina.
-  var sw = document.getElementById('stream-wrap');
+  // Con la transmisión en directo o el banner de evento el vídeo se para y se oculta; vuelve cuando termina.
+  var sw = document.getElementById('stream-wrap'), eb = document.getElementById('event-banner');
   function onLive() {
-    var now = !!sw && !sw.hidden;
+    var now = (!!sw && !sw.hidden) || (!!eb && !eb.hidden);
     if (now === live) return;
     live = now;
     if (live) { clearTimeout(timer); hero.classList.remove('playing'); if (document.fullscreenElement) { try { document.exitFullscreen(); } catch (e) {} } if (player && player.stopVideo) { try { player.stopVideo(); } catch (e) {} } }
     else schedule(FIRST);
   }
-  if (sw && window.MutationObserver) new MutationObserver(onLive).observe(sw, { attributes: true, attributeFilter: ['hidden'] });
+  if (window.MutationObserver) [sw, eb].forEach(function (el) { if (el) new MutationObserver(onLive).observe(el, { attributes: true, attributeFilter: ['hidden'] }); });
   document.getElementById('hero-skip').addEventListener('click', end);
   document.getElementById('hero-click').addEventListener('click', function () {
     if (document.fullscreenElement) { document.exitFullscreen(); return; }
