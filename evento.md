@@ -5,4 +5,4 @@ La web lo lee sola cada pocos minutos; no hace falta desplegar nada. El banner d
 
 Mientras no haya ninguna fecha aquí, no se muestra ningún banner.
 
-**Fecha:** 10/12/2026 19:30:00
+**Fecha:** 10/12/2026 20:00:00
