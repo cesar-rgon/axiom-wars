@@ -1642,10 +1642,10 @@ window.addEventListener('message', function (ev) {
 <script>
 // Next event: banner under the tagline + notice when pressing "Play in browser" outside the event.
 // The date lives in evento.md on GitHub (edit it there: no redeploy of the web). The hour in the file is
-// Spanish time (Europe/Madrid); each visitor sees it in their own time zone. The banner disappears one
+// Canary Islands time (Atlantic/Canary); each visitor sees it in their own time zone. The banner disappears one
 // hour after the event starts. Locally it reads ./evento.md; ?evento=<url> overrides the source.
 (function () {
-  var DURATION = 60 * 60 * 1000, ZONE = 'Europe/Madrid';
+  var DURATION = 60 * 60 * 1000, ZONE = 'Atlantic/Canary';
   var RAW = 'https://raw.githubusercontent.com/cesar-rgon/axiom-wars/main/evento.md';
   var local = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname);
   var q = new URLSearchParams(location.search).get('evento');
@@ -1659,7 +1659,7 @@ window.addEventListener('message', function (ev) {
       .formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = +x.value; });
     return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - Math.floor(ms / 1000) * 1000;
   }
-  function madridToInstant(y, mo, d, h, mi) {
+  function zoneToInstant(y, mo, d, h, mi) {
     var guess = Date.UTC(y, mo - 1, d, h, mi), t = guess - zoneOffset(guess);
     return guess - zoneOffset(t);
   }
@@ -1668,7 +1668,7 @@ window.addEventListener('message', function (ev) {
     if (m) v = [+m[3], +m[2], +m[1], +m[4], +m[5]];
     else if ((m = /(\d{4})-(\d{2})-(\d{2})[ T]+(\d{1,2}):(\d{2})/.exec(md))) v = [+m[1], +m[2], +m[3], +m[4], +m[5]];
     else return null;
-    var t = madridToInstant(v[0], v[1], v[2], v[3], v[4]);
+    var t = zoneToInstant(v[0], v[1], v[2], v[3], v[4]);
     return isNaN(t) ? null : t;
   }
   function active() { return start != null && Date.now() >= start && Date.now() < start + DURATION; }
