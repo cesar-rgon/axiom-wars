@@ -616,7 +616,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <aside class="chat" id="stream-chat" aria-label="Chat">
           <div class="chat-resize" id="chat-resize" title="Drag to resize · double-click to reset" aria-hidden="true"></div>
           <div class="chat-in">
-            <div class="chat-head"><span id="chat-count">CHAT</span><span class="chat-tools"><button type="button" class="chat-fs" id="chat-fs-down" aria-label="Smaller text" title="Smaller text">−</button><button type="button" class="chat-fs" id="chat-fs-up" aria-label="Larger text" title="Larger text">+</button><button type="button" class="chat-demo" id="chat-nick" title="Change nickname"></button></span></div>
+            <div class="chat-head"><span id="chat-count">CHAT</span><span class="chat-tools"><button type="button" class="chat-fs" id="chat-snd" aria-pressed="true" aria-label="Sound on new messages" title="Sound on new messages">🔔</button><button type="button" class="chat-fs" id="chat-fs-down" aria-label="Smaller text" title="Smaller text">−</button><button type="button" class="chat-fs" id="chat-fs-up" aria-label="Larger text" title="Larger text">+</button><button type="button" class="chat-demo" id="chat-nick" title="Change nickname"></button></span></div>
             <div class="chat-log" id="chat-log" role="log" aria-live="polite"></div>
             <form class="chat-form" id="chat-form" autocomplete="off">
               <div class="chat-emo" id="chat-emo" role="listbox" aria-label="Emoji" hidden></div>
@@ -1560,6 +1560,7 @@ window.addEventListener('message', function (ev) {
     online = on;
     wrap.hidden = !on;
     if (on) connect(); else close();
+    window.awStreamOn = on; // read by the chat if it loads after this (it missed the event)
     setTimeout(function () { document.dispatchEvent(new CustomEvent('aw-stream', { detail: on })); }, 0);
   }
   function poll() {
@@ -1606,7 +1607,40 @@ window.addEventListener('message', function (ev) {
   var log = document.getElementById('chat-log'), form = document.getElementById('chat-form'), inp = document.getElementById('chat-text');
   var nickB = document.getElementById('chat-nick'), countEl = document.getElementById('chat-count');
   if (!log) return;
-  var ws = null, wantOn = false, retry = 0, timer = null, nick = '';
+  var ws = null, wantOn = false, retry = 0, timer = null, nick = '', openedAt = 0;
+  // Sound on others' messages (Cesar 11-12: to notice them while playing). Synthesized, no file;
+  // not for the history replayed on connecting nor for one's own; one every 1.5 s at most; 🔔/🔕 remembered.
+  var sndB = document.getElementById('chat-snd'), sndOn = true, actx = null, lastDing = 0;
+  try { sndOn = localStorage.getItem('aw-chat-snd') !== 'off'; } catch (e) {}
+  function sndUI() { sndB.textContent = sndOn ? '🔔' : '🔕'; sndB.setAttribute('aria-pressed', sndOn ? 'true' : 'false'); }
+  function audio() {
+    if (!actx) { var C = window.AudioContext || window.webkitAudioContext; if (!C) return null; actx = new C(); }
+    if (actx.state === 'suspended') actx.resume();
+    return actx;
+  }
+  function ding() {
+    var now = Date.now();
+    if (!sndOn || now - lastDing < 1500) return;
+    lastDing = now;
+    var a = audio(); if (!a) return;
+    var t = a.currentTime;
+    [[880, 0], [1320, 0.11]].forEach(function (n) {
+      var o = a.createOscillator(), g = a.createGain();
+      o.type = 'sine'; o.frequency.value = n[0];
+      g.gain.setValueAtTime(0.0001, t + n[1]);
+      g.gain.exponentialRampToValueAtTime(0.18, t + n[1] + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + n[1] + 0.35);
+      o.connect(g); g.connect(a.destination); o.start(t + n[1]); o.stop(t + n[1] + 0.4);
+    });
+  }
+  sndUI();
+  sndB.addEventListener('click', function () {
+    sndOn = !sndOn; sndUI();
+    try { localStorage.setItem('aw-chat-snd', sndOn ? 'on' : 'off'); } catch (e) {}
+    if (sndOn) { lastDing = 0; ding(); } // a sample, and it unlocks the browser's audio
+  });
+  // Browsers only let a page play sound after a click or key on it: unlock on the first one.
+  ['pointerdown', 'keydown'].forEach(function (ev) { document.addEventListener(ev, function () { if (sndOn) audio(); }, { once: true, capture: true }); });
   try { nick = localStorage.getItem('aw-chat-nick') || ''; } catch (e) {}
   var cols = ['#ff9f43', '#4aa8ff', '#1fbf6a', '#c58cff', '#ff6b6b', '#f0d264'];
   function add(n, t, cls) {
@@ -1626,10 +1660,10 @@ window.addEventListener('message', function (ev) {
   function open() {
     if (!wantOn || ws) return;
     var w = ws = new WebSocket(URL_);
-    w.onopen = function () { retry = 0; };
+    w.onopen = function () { retry = 0; openedAt = Date.now(); };
     w.onmessage = function (e) {
       var m; try { m = JSON.parse(e.data); } catch (x) { return; }
-      if (m.t === 'say') add(m.nick, m.text);
+      if (m.t === 'say') { add(m.nick, m.text); if (m.nick !== nick && Date.now() - openedAt > 1500) ding(); }
       else if (m.t === 'sys') add('', m.text, 'sys');
       else if (m.t === 'count') countEl.textContent = 'CHAT · ' + m.count;
     };
@@ -1645,6 +1679,7 @@ window.addEventListener('message', function (ev) {
     log.textContent = ''; countEl.textContent = 'CHAT';
   }
   document.addEventListener('aw-stream', function (e) { wantOn = !!e.detail; if (wantOn) open(); else shut(); });
+  if (window.awStreamOn) { wantOn = true; open(); }
   nickB.addEventListener('click', function () { nick = ''; ui(); inp.value = ''; inp.focus(); });
   // Emoji picker (Cesar 11-12): inserts at the caret.
   var emoB = document.getElementById('chat-emo-b'), emo = document.getElementById('chat-emo');
