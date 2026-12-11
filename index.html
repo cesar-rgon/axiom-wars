@@ -22,7 +22,7 @@
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Mono:wght@400;600&display=swap">
 <style>
 /* Layout: una columna central de 1120px; hero con el logo flotando sobre una rejilla de casillas
    (el tablero del juego), secciones separadas por la línea de cian de la barra superior del cliente. */
@@ -135,28 +135,44 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
 @keyframes live-pulse { 50% { opacity: .35; } }
 @media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
 /* Live stream box: only visible while the stream is ONLINE */
-.stream-wrap { width: min(1180px, 100%); margin-top: 8px; margin-bottom: 14px; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 12px; align-items: stretch; }
+.stream-wrap { width: min(1180px, 100%); margin-top: 8px; margin-bottom: 14px; display: grid; grid-template-columns: minmax(0, 1fr) min(var(--chat-w, 300px), 50%); gap: 12px; align-items: stretch; }
 .stream-wrap[hidden] { display: none; }
 .stream-wrap .stream-box { margin-top: 0; width: 100%; align-self: start; }
 .stream-wrap:has(.stream-box.min) { grid-template-columns: minmax(0, 1fr); width: min(860px, 100%); }
 .stream-wrap:has(.stream-box.min) .chat { display: none; }
-.chat { position: relative; min-height: 260px; border-radius: 10px; overflow: hidden; background: var(--hull-2); box-shadow: 0 0 0 1px var(--line), 0 20px 50px rgba(0,0,0,.5); }
+/* The game's font (Elianto, as in the client's font.go), then Noto Sans Mono glyph by glyph like the game */
+@font-face { font-family: "Elianto"; src: url("assets/fonts/elianto.otf") format("opentype"); font-display: swap; }
+.chat { --chat-font: "Elianto", "Noto Sans Mono", var(--font-body), "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji"; position: relative; min-height: 260px; border-radius: 10px; overflow: hidden; background: var(--hull-2); box-shadow: 0 0 0 1px var(--line), 0 20px 50px rgba(0,0,0,.5); }
 .chat-in { position: absolute; inset: 0; display: flex; flex-direction: column; }
 .chat-head { display: flex; justify-content: space-between; align-items: center; padding: 7px 10px; font: 600 .78rem var(--font-mono); letter-spacing: .06em; color: var(--steel); background: #0f141b; }
 .chat-demo { all: unset; box-sizing: border-box; cursor: pointer; font: 600 .66rem var(--font-mono); padding: 2px 6px; border-radius: 2px; background: #2a323c; color: #9aa7b4; max-width: 60%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .chat-demo[hidden] { display: none; }
+.chat-tools { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.chat-fs { all: unset; box-sizing: border-box; cursor: pointer; font: 600 .8rem var(--font-mono); min-width: 20px; text-align: center; padding: 1px 4px; border-radius: 2px; background: #2a323c; color: #9aa7b4; }
+.chat-fs:hover { background: #3a4552; }
+.chat-fs:focus-visible { outline: 2px solid #1fbf6a; }
+.chat-fs:disabled { opacity: .35; cursor: default; background: #2a323c; }
 .chat-demo:hover { background: #3a4552; }
 .chat-demo:focus-visible { outline: 2px solid #1fbf6a; }
 .chat-log .sys { color: #9aa7b4; font-style: italic; }
-.chat-log { text-align: left; flex: 1; min-height: 0; overflow-y: auto; padding: 8px 10px; font-size: .84rem; line-height: 1.35; color: var(--steel); }
+.chat-log { text-align: left; flex: 1; min-height: 0; overflow-y: auto; padding: 8px 10px; font-family: var(--chat-font); font-size: var(--chat-fs, 16px); line-height: 1.4; color: var(--steel); }
 .chat-log p { margin: 0 0 6px; overflow-wrap: anywhere; }
 .chat-log b { font-weight: 700; margin-right: 6px; }
-.chat-form { display: flex; gap: 6px; padding: 8px; background: #0f141b; }
-.chat-form input { flex: 1; min-width: 0; padding: 7px 9px; border: 0; border-radius: 4px; background: #1b222b; color: var(--steel); font: inherit; font-size: .84rem; }
+.chat-form { position: relative; display: flex; gap: 6px; padding: 8px; background: #0f141b; }
+.chat-form input { flex: 1; min-width: 0; padding: 7px 9px; border: 0; border-radius: 4px; background: #1b222b; color: var(--steel); font: inherit; font-family: var(--chat-font); font-size: var(--chat-fs, 16px); }
 .chat-form input:focus-visible, .chat-form button:focus-visible { outline: 2px solid #1fbf6a; outline-offset: 1px; }
 .chat-form button { all: unset; box-sizing: border-box; cursor: pointer; width: 34px; display: grid; place-items: center; border-radius: 4px; background: #1fbf6a; color: #04210f; }
 .chat-form svg { width: 18px; height: 18px; fill: currentColor; }
-@media (max-width: 860px) { .stream-wrap { grid-template-columns: minmax(0, 1fr); } .chat { min-height: 0; height: 320px; } }
+.chat-form .chat-emo-b { background: #2a323c; font-size: 1.15rem; line-height: 1; }
+.chat-form .chat-emo-b:hover, .chat-form .chat-emo-b[aria-expanded="true"] { background: #3a4552; }
+.chat-emo { position: absolute; left: 8px; right: 8px; bottom: 100%; margin-bottom: 4px; display: grid; grid-template-columns: repeat(auto-fill, minmax(36px, 1fr)); gap: 2px; max-height: 190px; overflow-y: auto; padding: 6px; border-radius: 6px; background: #1b222b; box-shadow: 0 0 0 1px var(--line), 0 10px 30px rgba(0,0,0,.6); z-index: 2; }
+.chat-emo[hidden] { display: none; }
+.chat-emo button { all: unset; box-sizing: border-box; cursor: pointer; height: 36px; display: grid; place-items: center; border-radius: 4px; font-size: 1.3rem; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+.chat-emo button:hover, .chat-emo button:focus-visible { background: #2a323c; outline: none; }
+/* Resize: drag the chat's left edge (240 px up to half the panel, 600 px at most) */
+.chat-resize { position: absolute; left: 0; top: 0; bottom: 0; width: 7px; cursor: ew-resize; z-index: 3; touch-action: none; }
+.chat-resize:hover, .chat-resize.drag { background: linear-gradient(90deg, #1fbf6a 0 2px, transparent 2px); }
+@media (max-width: 860px) { .stream-wrap { grid-template-columns: minmax(0, 1fr); } .chat { min-height: 0; height: 320px; } .chat-resize { display: none; } }
 .stream-box { width: min(860px, 100%); margin-top: 14px; border-radius: 10px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px #1fbf6a, 0 20px 50px rgba(0,0,0,.5); }
 .stream-box[hidden] { display: none; }
 .stream-bar { display: flex; align-items: center; gap: 10px; padding: 7px 10px; background: var(--hull-2); color: var(--steel); font: 600 .78rem var(--font-mono); letter-spacing: .06em; }
@@ -173,8 +189,19 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
 .stream-view video { width: 100%; height: 100%; display: block; background: #000; object-fit: contain; }
 .stream-msg { position: absolute; inset: 0; display: grid; place-items: center; color: #9aa7b4; font: .85rem var(--font-mono); pointer-events: none; }
 .stream-msg[hidden] { display: none; }
-.stream-box:fullscreen { width: 100vw; height: 100vh; margin: 0; border-radius: 0; display: flex; flex-direction: column; }
-.stream-box:fullscreen .stream-view { flex: 1; aspect-ratio: auto; }
+/* Maximize: the stream and the chat together (chat 300 px on the right, below on narrow screens; foldable) */
+.stream-wrap:fullscreen { width: 100vw; height: 100vh; margin: 0; gap: 0; background: #000; grid-template-rows: minmax(0, 1fr); }
+.stream-wrap:fullscreen .stream-box { height: 100%; border-radius: 0; display: flex; flex-direction: column; align-self: stretch; box-shadow: none; }
+.stream-wrap:fullscreen .stream-view { flex: 1; min-height: 0; aspect-ratio: auto; }
+.stream-wrap:fullscreen .chat { border-radius: 0; box-shadow: -1px 0 0 var(--line); min-height: 0; }
+.stream-wrap.chat-off:fullscreen { grid-template-columns: minmax(0, 1fr); }
+.stream-wrap.chat-off:fullscreen .chat { display: none; }
+.stream-wrap:not(:fullscreen) #sv-chat { display: none; }
+#sv-chat[aria-pressed="false"] { opacity: .6; }
+@media (max-width: 860px) {
+  .stream-wrap:fullscreen { grid-template-rows: minmax(0, 1fr) min(320px, 40vh); }
+  .stream-wrap:fullscreen .chat { height: auto; box-shadow: 0 -1px 0 var(--line); }
+  .stream-wrap.chat-off:fullscreen { grid-template-rows: minmax(0, 1fr); } }
 @media (max-width: 520px) { .stream-vol { width: 60px; } .stream-title { display: none; } .stream-bar { justify-content: space-between; } }
 .btn svg { width: 20px; height: 20px; flex: none; }
 
@@ -580,17 +607,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
               <button type="button" id="sv-mute" aria-label="Mute / unmute" title="Mute / unmute"><svg viewBox="0 0 24 24" id="sv-mute-ico"></svg></button>
               <input type="range" class="stream-vol" id="sv-vol" min="0" max="100" value="70" aria-label="Volume">
               <button type="button" id="sv-min" aria-label="Minimize / restore" title="Minimize / restore"><svg viewBox="0 0 24 24" id="sv-min-ico"></svg></button>
+              <button type="button" id="sv-chat" aria-pressed="true" aria-label="Hide / show chat" title="Hide / show chat"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H7l-3 3V4Zm2 2v8.2L6.2 14H18V6H6Z"/></svg></button>
               <button type="button" id="sv-full" aria-label="Maximize (full screen)" title="Maximize (full screen)"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4V4Zm10 0h6v6h-2V6h-4V4ZM4 14h2v4h4v2H4v-6Zm14 0h2v6h-6v-2h4v-4Z"/></svg></button>
             </div>
           </div>
           <div class="stream-view"><video id="sv-video" autoplay muted playsinline></video><div class="stream-msg" id="sv-msg">Connecting…</div></div>
         </div>
         <aside class="chat" id="stream-chat" aria-label="Chat">
+          <div class="chat-resize" id="chat-resize" title="Drag to resize · double-click to reset" aria-hidden="true"></div>
           <div class="chat-in">
-            <div class="chat-head"><span id="chat-count">CHAT</span><button type="button" class="chat-demo" id="chat-nick" title="Change nickname"></button></div>
+            <div class="chat-head"><span id="chat-count">CHAT</span><span class="chat-tools"><button type="button" class="chat-fs" id="chat-fs-down" aria-label="Smaller text" title="Smaller text">−</button><button type="button" class="chat-fs" id="chat-fs-up" aria-label="Larger text" title="Larger text">+</button><button type="button" class="chat-demo" id="chat-nick" title="Change nickname"></button></span></div>
             <div class="chat-log" id="chat-log" role="log" aria-live="polite"></div>
             <form class="chat-form" id="chat-form" autocomplete="off">
+              <div class="chat-emo" id="chat-emo" role="listbox" aria-label="Emoji" hidden></div>
               <input id="chat-text" maxlength="200" placeholder="Write a message…" aria-label="Message">
+              <button type="button" class="chat-emo-b" id="chat-emo-b" aria-label="Emoji" title="Emoji" aria-expanded="false">🙂</button>
               <button type="submit" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M3 20v-6l12-2L3 10V4l19 8L3 20Z"/></svg></button>
             </form>
           </div>
@@ -1550,9 +1581,15 @@ window.addEventListener('message', function (ev) {
     minB.title = minB.ariaLabel = m ? 'Restore' : 'Minimize';
     if (m) close(); else connect();
   });
+  // Maximize takes the stream and its chat together (Cesar 11-12); the chat folds away inside.
   fullB.addEventListener('click', function () {
     if (document.fullscreenElement) document.exitFullscreen();
-    else if (box.requestFullscreen) box.requestFullscreen();
+    else if (wrap.requestFullscreen) wrap.requestFullscreen();
+  });
+  var chatB = document.getElementById('sv-chat');
+  chatB.addEventListener('click', function () {
+    var off = wrap.classList.toggle('chat-off');
+    chatB.setAttribute('aria-pressed', off ? 'false' : 'true');
   });
   ico(minI, ICO.min); syncSound();
   poll();
@@ -1609,6 +1646,57 @@ window.addEventListener('message', function (ev) {
   }
   document.addEventListener('aw-stream', function (e) { wantOn = !!e.detail; if (wantOn) open(); else shut(); });
   nickB.addEventListener('click', function () { nick = ''; ui(); inp.value = ''; inp.focus(); });
+  // Emoji picker (Cesar 11-12): inserts at the caret.
+  var emoB = document.getElementById('chat-emo-b'), emo = document.getElementById('chat-emo');
+  ['😀','😂','🤣','😅','😊','😉','😍','😎','🤔','😮','😢','😭','😡','🤯','😱','🥳','😴','🙄','😏','🤝',
+   '👍','👎','👏','🙌','💪','🙏','👀','🔥','💥','⚔️','🛡️','🏆','🎯','💀','👑','🚀','🌱','🌳','🍄','⭐',
+   '❤️','💔','💯','✅','❌','❓','❗','⏳','🎮','🤖'].forEach(function (c) {
+    var b = document.createElement('button'); b.type = 'button'; b.textContent = c; b.setAttribute('role', 'option');
+    b.addEventListener('click', function () {
+      var a = inp.selectionStart == null ? inp.value.length : inp.selectionStart, z = inp.selectionEnd == null ? a : inp.selectionEnd;
+      var v = inp.value.slice(0, a) + c + inp.value.slice(z);
+      if (v.length > inp.maxLength) return;
+      inp.value = v; inp.focus(); inp.setSelectionRange(a + c.length, a + c.length);
+    });
+    emo.appendChild(b);
+  });
+  function emoShow(on) { emo.hidden = !on; emoB.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  emoB.addEventListener('click', function () { emoShow(emo.hidden); });
+  document.addEventListener('pointerdown', function (e) { if (!emo.hidden && !emo.contains(e.target) && e.target !== emoB) emoShow(false); });
+  form.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !emo.hidden) { emoShow(false); inp.focus(); } });
+  // Text size (Cesar 11-12): 12 to 24 px in steps of 2, remembered.
+  var fsDown = document.getElementById('chat-fs-down'), fsUp = document.getElementById('chat-fs-up'), chatBox = document.getElementById('stream-chat'), fs = 16;
+  try { fs = parseInt(localStorage.getItem('aw-chat-fs'), 10) || 16; } catch (e) {}
+  function setFs(v) {
+    fs = Math.max(12, Math.min(24, v));
+    chatBox.style.setProperty('--chat-fs', fs + 'px');
+    fsDown.disabled = fs <= 12; fsUp.disabled = fs >= 24;
+    try { localStorage.setItem('aw-chat-fs', fs); } catch (e) {}
+  }
+  setFs(fs);
+  fsDown.addEventListener('click', function () { setFs(fs - 2); log.scrollTop = log.scrollHeight; });
+  fsUp.addEventListener('click', function () { setFs(fs + 2); log.scrollTop = log.scrollHeight; });
+  // Resize by the left edge (Cesar 11-12): 240 px up to half the panel, 600 px at most; remembered.
+  var wrapEl = document.getElementById('stream-wrap'), chatEl = document.getElementById('stream-chat'), grip = document.getElementById('chat-resize');
+  function setW(w) {
+    if (w == null) { wrapEl.style.removeProperty('--chat-w'); return; }
+    var max = Math.max(240, Math.min(600, wrapEl.getBoundingClientRect().width / 2));
+    w = Math.round(Math.max(240, Math.min(max, w)));
+    wrapEl.style.setProperty('--chat-w', w + 'px');
+    return w;
+  }
+  try { var sw = parseInt(localStorage.getItem('aw-chat-w'), 10); if (sw) wrapEl.style.setProperty('--chat-w', sw + 'px'); } catch (e) {}
+  grip.addEventListener('pointerdown', function (e) {
+    e.preventDefault(); grip.setPointerCapture(e.pointerId); grip.classList.add('drag');
+    var right = chatEl.getBoundingClientRect().right, last = null;
+    function mv(ev) { last = setW(right - ev.clientX); }
+    function up() {
+      grip.classList.remove('drag'); grip.removeEventListener('pointermove', mv); grip.removeEventListener('pointerup', up); grip.removeEventListener('pointercancel', up);
+      if (last) try { localStorage.setItem('aw-chat-w', last); } catch (x) {}
+    }
+    grip.addEventListener('pointermove', mv); grip.addEventListener('pointerup', up); grip.addEventListener('pointercancel', up);
+  });
+  grip.addEventListener('dblclick', function () { setW(null); try { localStorage.removeItem('aw-chat-w'); } catch (x) {} });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var v = inp.value.trim(); inp.value = ''; if (!v) return;
