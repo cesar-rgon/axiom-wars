@@ -196,10 +196,15 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.10 alpha**.
+The latest version is **v2026.12.13 alpha**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.13 alpha
+
+- Large ground troops can now cross one-tile corridors (their body may rest over water, lagoon, sea, oil, forest or mountain while a firm tile lies beneath); the map generator no longer widens narrow passes
+- AI: the Terranea AI no longer builds Generators for a Foranea ally or besieges an unarmed enemy and rescues an allied Government or Tree under attack; the Foranea AI defends its Mother Tree, stops laying roots to a surplus resource and keeps its defending squad in place
 
 ### v2026.12.10 alpha
 

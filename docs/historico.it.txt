@@ -1,6 +1,10 @@
 CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 (La versione è la data dell'ultima modifica del server o del client.)
 
+v2026.12.13 alpha
+    Le grandi truppe di terra ora attraversano corridoi di una casella (il loro corpo può trovarsi su acqua, laguna, mare, petrolio, bosco o montagna se sotto c'è una casella solida); il generatore di mappe non allarga più i passaggi stretti
+    IA: l'IA Terranea non costruisce più Generatori per un'alleata Foranea né assedia un nemico disarmato, e soccorre il Governo o l'Albero alleato attaccato; l'IA Foranea difende il suo Albero Madre, smette di stendere radici verso una risorsa in eccesso e non allontana la squadra che difende la base
+
 v2026.12.10 alpha
     IA cooperativa: l'IA Foranea ora gioca in squadra (difende gli edifici degli alleati, segue e guida il segnale di squadra e chiede aiuto quando il suo Albero viene attaccato); le IA obbediscono in chat a un "ritirata" o a un "serve aiuto" di un alleato umano
     Aiuto tra razze: una Foranea e una Terranea alleate si inviano risorse convertite (Legno e Cibo per Nutrienti, Acciaio e Carburante per Minerali, l'Acqua così com'è) a 0,46 unità Foranea per unità Terranea; nella stessa razza resta 1:1; la finestra Trasferisci mostra il tasso e le richieste di Nutrienti e Minerali ora arrivano agli alleati

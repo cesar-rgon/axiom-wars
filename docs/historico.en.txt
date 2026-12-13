@@ -1,6 +1,10 @@
 AXIOM WARS CHANGE HISTORY
 (The version is the date of the latest change to the server or the client.)
 
+v2026.12.13 alpha
+    Large ground troops can now cross one-tile corridors (their body may rest over water, lagoon, sea, oil, forest or mountain while a firm tile lies beneath); the map generator no longer widens narrow passes
+    AI: the Terranea AI no longer builds Generators for a Foranea ally or besieges an unarmed enemy and rescues an allied Government or Tree under attack; the Foranea AI defends its Mother Tree, stops laying roots to a surplus resource and keeps its defending squad in place
+
 v2026.12.10 alpha
     Cooperative AI: the Foranea AI now plays as a team (it defends its allies' buildings, follows and leads the team mark and calls for help when its Tree is attacked); the AIs obey a "retreat" or a "need help" from a human ally in the chat
     Help between races: an allied Foranea and Terranea send each other converted resources (Wood and Food for Nutrients, Steel and Fuel for Minerals, Water as it is) at 0.46 Foranea units per Terranea unit; within the same race it stays 1:1; the Transfer window shows the rate and requests for Nutrients and Minerals now reach the allies

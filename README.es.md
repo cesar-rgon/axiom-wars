@@ -196,10 +196,15 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.10 alpha**.
+La última versión es **v2026.12.13 alpha**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.13 alpha
+
+- Las tropas grandes de tierra ya cruzan pasillos de una casilla (su cuerpo puede quedar sobre agua, laguna, mar, petróleo, bosque o montaña si hay una casilla firme debajo); el generador de mapas ya no ensancha los pasos estrechos
+- IA: la Terránea ya no construye Generadores para una aliada Foránea ni asedia a un enemigo desarmado, y socorre el Gobierno o el Árbol aliado atacado; la Foránea defiende su Árbol Madre, deja de tender raíces al recurso que le sobra y no aparta la escuadra que defiende su base
 
 ### v2026.12.10 alpha
 

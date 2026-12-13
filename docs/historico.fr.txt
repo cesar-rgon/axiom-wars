@@ -1,6 +1,10 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.13 alpha
+    Les grandes troupes terrestres franchissent désormais les couloirs d'une case (leur corps peut reposer sur l'eau, la lagune, la mer, le pétrole, la forêt ou la montagne tant qu'une case solide se trouve dessous) ; le générateur de cartes n'élargit plus les passages étroits
+    IA : l'IA Terranea ne construit plus de Générateurs pour une alliée Foranea ni n'assiège un ennemi désarmé, et secourt le Gouvernement ou l'Arbre allié attaqué ; l'IA Foranea défend son Arbre Mère, cesse de tendre des racines vers une ressource en surplus et ne retire pas l'escouade qui défend sa base
+
 v2026.12.10 alpha
     IA coopérative : l'IA Foranea joue désormais en équipe (elle défend les bâtiments de ses alliés, suit et mène la marque d'équipe et appelle à l'aide quand son Arbre est attaqué) ; les IA obéissent dans le chat à un "retraite" ou un "besoin d'aide" d'un allié humain
     Aide entre races : une Foranea et une Terranea alliées s'envoient des ressources converties (Bois et Nourriture contre Nutriments, Acier et Carburant contre Minéraux, l'Eau telle quelle) à raison de 0,46 unité Foranea par unité Terranea ; au sein d'une même race cela reste 1:1 ; la fenêtre Transférer affiche le taux et les demandes de Nutriments et de Minéraux parviennent désormais aux alliés

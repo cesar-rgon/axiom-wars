@@ -1,6 +1,10 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.13 alpha
+    Große Bodentruppen können jetzt Korridore von einem Feld Breite durchqueren (ihr Körper darf über Wasser, Lagune, Meer, Öl, Wald oder Berg liegen, solange darunter ein festes Feld ist); der Kartengenerator verbreitert enge Durchgänge nicht mehr
+    KI: die Terranea-KI baut keine Generatoren mehr für eine Foranea-Verbündete, belagert keinen unbewaffneten Gegner und hilft dem angegriffenen verbündeten Regierungssitz oder Baum; die Foranea-KI verteidigt ihren Mutterbaum, legt keine Wurzeln mehr zu einer überschüssigen Ressource und zieht die verteidigende Truppe nicht von ihrer Basis ab
+
 v2026.12.10 alpha
     Kooperative KI: Die Foranea-KI spielt jetzt im Team (sie verteidigt die Gebäude ihrer Verbündeten, folgt der Teammarkierung und führt sie an und ruft um Hilfe, wenn ihr Baum angegriffen wird); die KIs befolgen im Chat ein "Rückzug" oder "Hilfe nötig" eines menschlichen Verbündeten
     Hilfe zwischen den Völkern: verbündete Foranea und Terranea schicken sich umgerechnete Ressourcen (Holz und Nahrung für Nährstoffe, Stahl und Treibstoff für Mineralien, Wasser unverändert) zum Satz von 0,46 Foranea-Einheiten je Terranea-Einheit; innerhalb desselben Volkes bleibt es 1:1; das Fenster Übertragen zeigt den Satz und Anfragen nach Nährstoffen und Mineralien erreichen die Verbündeten jetzt
