@@ -314,11 +314,7 @@ b2df86efaf62a209a371c98cad1d7456d20876b5	154852	assets/textures/terrain/loop/1x1
 0f6c8f56b87f15f0909e2a45d3ccbd46a2e8c6c6	155408	assets/textures/terrain/loop/1x1/arid_03.png
 37c5206007089e69bdf36e5f843757ee74e76cd3	155262	assets/textures/terrain/loop/1x1/arid_04.png
 d21084bd77b7e82a9356667df8b6ffb45e1716b1	149663	assets/textures/terrain/loop/1x1/arid_05.png
-423743c7bb8f6238db273a51515402c4b2dc4e87	127059	assets/textures/terrain/loop/1x1/bridge_01.png
-6b66c9f32ec517e7fcdf48c9f7db0a5a1e28adc3	120094	assets/textures/terrain/loop/1x1/bridge_02.png
-e81c001d4d2ad5a5fba015324990e2c2a672ecec	127724	assets/textures/terrain/loop/1x1/bridge_03.png
-60551d1b9ccebca46f57f54b2603ef97fcf2b2f4	132822	assets/textures/terrain/loop/1x1/bridge_04.png
-bd5a613f15f0e67882ac8890a662b5ec54c5a66f	129153	assets/textures/terrain/loop/1x1/bridge_05.png
+ef3ed99265778d86e9fdb2fdd2141fa26a8be315	157417	assets/textures/terrain/loop/1x1/bridge_01.png
 cb36c03a04a143fa2ec75e145d9dc8e3372d60c8	134841	assets/textures/terrain/loop/1x1/desert_01.png
 edd670509654a0dd278c75eefe675d66335c3c63	138077	assets/textures/terrain/loop/1x1/desert_02.png
 ae5f098779f2f0d5acf59fe89c0638180d406428	133468	assets/textures/terrain/loop/1x1/desert_03.png
@@ -351,11 +347,6 @@ df4d5da8086363298c6034f6408e295b8b705113	151761	assets/textures/terrain/loop/1x1
 6952262b2d44d9dd2176428157203ac53624b43d	168294	assets/textures/terrain/loop/1x1/plain_07.png
 2fd6ad45421ea2afcc25073490a4e6352db3fc11	167634	assets/textures/terrain/loop/1x1/plain_08.png
 efde32f73e7d9b096998e926e8d21b863ab90c23	167943	assets/textures/terrain/loop/1x1/plain_09.png
-0119f87cef1770266f73eb5fd2502924d482159c	115061	assets/textures/terrain/loop/1x1/ramp_01.png
-ae0fd950692bd8c1c280cd477e51ee0b43537fc4	117752	assets/textures/terrain/loop/1x1/ramp_02.png
-1f05ee9d0037d820dd137faf0035bbfdba9670f3	141340	assets/textures/terrain/loop/1x1/ramp_03.png
-8bbf25842a2b9d7d45cb4de67c15fcbbc0467a0a	137513	assets/textures/terrain/loop/1x1/ramp_04.png
-d4a0eb57efa1d746976d2e3b62dcf0d44f67ffd1	135856	assets/textures/terrain/loop/1x1/ramp_05.png
 03b8eaaf17a95daa4a54e1e7c1c2541b5a05d593	109350	assets/textures/terrain/loop/1x1/snow_01.png
 11fdc4694717b97f4d54fcead41f2c7c6d3e68ab	104541	assets/textures/terrain/loop/1x1/snow_02.png
 47bc568bc6a28061b94ddba8630947301da5394c	106526	assets/textures/terrain/loop/1x1/snow_03.png
@@ -370,6 +361,8 @@ afb85befbcbfd53973c611feca17f5b05ad1c29e	471396	assets/textures/terrain/loop/2x2
 e06ff6680bbfd75f8677b942541376b3c7220740	527946	assets/textures/terrain/loop/2x2/mine_acero_03.png
 f283a333a861d0fc92b406e67c14978804595949	547934	assets/textures/terrain/loop/2x2/mine_acero_04.png
 b9f948b19652a9278320152e4e8b4143dd9d0c43	531997	assets/textures/terrain/loop/2x2/mine_acero_05.png
+d3ff62a76ec5ec922f44fee7d72c9b4c4e92733b	853364	assets/textures/terrain/loop/3x2/ramp_01.png
+c69e697e542d1fdbe24d7d933d590982837cf4ad	1203371	assets/textures/terrain/loop/4x2/ramp_01.png
 76e76761164ace353249c0b95db7dd2c87940134	125865	assets/textures/unit/foranea/1x1/brote.png
 e58bf404ab11b543cc793f44d28faccd078ccb97	113514	assets/textures/unit/foranea/1x1/rastreador.png
 fb210a3c86319a468714017d194962713798ac1a	84288	assets/textures/unit/foranea/1x1/semilla.png
