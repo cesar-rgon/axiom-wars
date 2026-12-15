@@ -1,6 +1,10 @@
 HISTÓRICO DE MUDANÇAS DE AXIOM WARS
 (A versão é a data da última mudança no servidor ou no cliente.)
 
+v2026.12.15 alpha
+    Edifícios Foranea: a Semente planta Viveiro, Colmeia e Sarças; o resto é enxertado com um Broto (Câmara de gestação, Sarças com espinhos ou esporos, Broto aéreo, Nó de restauração e Fungo) e o Rizoma se transforma em Nó; somem as Sarças do véu, a Folhagem e as tropas diurnas e noturnas, e a IA Foranea enxerta.
+    Balanceamento: o Militar Terranea sobe para 72 de vida, 37 de escudo e um pouco mais de dano base, e o Espinhoso e o Rastreador Foranea custam 29 % mais; em testes de IA contra IA, as duas raças ficam em torno de 50 % das vitórias.
+
 v2026.12.13 alpha
     As tropas grandes de terra agora cruzam corredores de uma casa (o corpo pode ficar sobre água, lagoa, mar, petróleo, floresta ou montanha se houver uma casa firme embaixo); o gerador de mapas não alarga mais as passagens estreitas
     IA: a IA Terranea não constrói mais Geradores para uma aliada Foranea nem cerca um inimigo desarmado, e socorre o Governo ou a Árvore aliada atacada; a IA Foranea defende sua Árvore-Mãe, deixa de estender raízes ao recurso que lhe sobra e não afasta o esquadrão que defende sua base

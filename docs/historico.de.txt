@@ -1,6 +1,10 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.15 alpha
+    Foranea-Gebäude: Der Samen pflanzt Brutstätte, Bienenstock und Dornen; der Rest wird mit einem Spross aufgepfropft (Gebärkammer, Dornen mit Stacheln oder Sporen, Luftspross, Wiederherstellungsknoten und Pilz) und das Rhizom verwandelt sich in einen Knoten; die Schleier-Dornen, das Laub und die Tag- und Nachttruppen entfallen, und die Foranea-KI pfropft auf.
+    Balance: Der terranische Soldat steigt auf 72 Leben, 37 Schild und etwas mehr Grundschaden, und der foraneische Dornling und der Fährtenleser kosten 29 % mehr; in KI-gegen-KI-Tests landen beide Rassen bei rund 50 % der Siege.
+
 v2026.12.13 alpha
     Große Bodentruppen können jetzt Korridore von einem Feld Breite durchqueren (ihr Körper darf über Wasser, Lagune, Meer, Öl, Wald oder Berg liegen, solange darunter ein festes Feld ist); der Kartengenerator verbreitert enge Durchgänge nicht mehr
     KI: die Terranea-KI baut keine Generatoren mehr für eine Foranea-Verbündete, belagert keinen unbewaffneten Gegner und hilft dem angegriffenen verbündeten Regierungssitz oder Baum; die Foranea-KI verteidigt ihren Mutterbaum, legt keine Wurzeln mehr zu einer überschüssigen Ressource und zieht die verteidigende Truppe nicht von ihrer Basis ab

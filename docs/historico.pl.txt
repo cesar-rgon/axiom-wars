@@ -1,6 +1,10 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.15 alpha
+    Budynki Foranea: Nasiono sadzi Wylęgarnię, Ul i Ciernie; resztę szczepi się Pędem (Komora gestacji, Ciernie z kolcami lub zarodnikami, Pęd powietrzny, Węzeł regeneracji i Grzyb), a Kłącze przemienia się w Węzeł; znikają Ciernie zasłony, Listowie oraz oddziały dzienne i nocne, a SI Foranea szczepi.
+    Balans: Terrański Żołnierz ma teraz 72 życia, 37 tarczy i trochę więcej obrażeń bazowych, a Kolczak i Tropiciel Foranea kosztują o 29 % więcej; w testach SI przeciw SI obie rasy mają około 50 % zwycięstw.
+
 v2026.12.13 alpha
     Duże oddziały lądowe przechodzą teraz korytarzami o szerokości jednego pola (ich ciało może spoczywać nad wodą, laguną, morzem, ropą, lasem lub górą, jeśli pod spodem jest twarde pole); generator map nie poszerza już wąskich przejść
     SI: SI Terranea nie buduje już Generatorów dla sojuszniczki Foranea ani nie oblega bezbronnego wroga, a ratuje zaatakowany sojuszniczy Rząd lub Drzewo; SI Foranea broni swojego Drzewa Matki, nie kładzie korzeni do nadmiarowego zasobu i nie odsuwa oddziału broniącego bazy

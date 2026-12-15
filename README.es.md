@@ -196,10 +196,15 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.13 alpha**.
+La última versión es **v2026.12.15 alpha**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.15 alpha
+
+- Edificios Foráneos: la Semilla planta Vivero, Colmena y Zarzas; el resto se injerta con un Brote (Cámara de gestación, Zarzas con espinas o esporas, Brote aéreo, Nodo de restauración y Hongo) y el Rizoma se transforma en Nodo; desaparecen las Zarzas del velo, el Follaje y las tropas diurnas y nocturnas, y la IA Foránea injerta.
+- Balance: el Militar Terráneo sube a 72 de vida, 37 de escudo y algo más de daño base, y el Espinoso y el Rastreador Foráneos cuestan un 29 % más; en pruebas de IA contra IA las dos razas quedan en torno al 50 % de victorias.
 
 ### v2026.12.13 alpha
 

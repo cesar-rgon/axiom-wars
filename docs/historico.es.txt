@@ -1,6 +1,10 @@
 HISTÓRICO DE CAMBIOS DE AXIOM WARS
 (La versión es la fecha de la última modificación del servidor o del cliente.)
 
+v2026.12.15 alpha
+    Edificios Foráneos: la Semilla planta Vivero, Colmena y Zarzas; el resto se injerta con un Brote (Cámara de gestación, Zarzas con espinas o esporas, Brote aéreo, Nodo de restauración y Hongo) y el Rizoma se transforma en Nodo; desaparecen las Zarzas del velo, el Follaje y las tropas diurnas y nocturnas, y la IA Foránea injerta.
+    Balance: el Militar Terráneo sube a 72 de vida, 37 de escudo y algo más de daño base, y el Espinoso y el Rastreador Foráneos cuestan un 29 % más; en pruebas de IA contra IA las dos razas quedan en torno al 50 % de victorias.
+
 v2026.12.13 alpha
     Las tropas grandes de tierra ya cruzan pasillos de una casilla (su cuerpo puede quedar sobre agua, laguna, mar, petróleo, bosque o montaña si hay una casilla firme debajo); el generador de mapas ya no ensancha los pasos estrechos
     IA: la Terránea ya no construye Generadores para una aliada Foránea ni asedia a un enemigo desarmado, y socorre el Gobierno o el Árbol aliado atacado; la Foránea defiende su Árbol Madre, deja de tender raíces al recurso que le sobra y no aparta la escuadra que defiende su base

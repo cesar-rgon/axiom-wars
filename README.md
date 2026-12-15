@@ -196,10 +196,15 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.13 alpha**.
+The latest version is **v2026.12.15 alpha**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.15 alpha
+
+- Foranea buildings: the Seed plants the Nursery, Hive and Brambles; the rest are grafted with a Sprout (Gestation Chamber, Thorn or Spore Brambles, Air Sprout, Restoration Node and Mushroom) and the Rhizome transforms into a Node; the veil Brambles, the Foliage and the day and night troops are gone, and the Foranea AI grafts.
+- Balance: the Terranea Military rises to 72 life, 37 shield and a little more base damage, and the Foranea Thornling and Tracker cost 29% more; in AI-versus-AI tests both races end up around 50% of the wins.
 
 ### v2026.12.13 alpha
 

@@ -1,6 +1,10 @@
 CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 (La versione è la data dell'ultima modifica del server o del client.)
 
+v2026.12.15 alpha
+    Edifici Foranea: il Seme pianta Vivaio, Alveare e Rovi; il resto si innesta con un Germoglio (Camera di gestazione, Rovi a spine o a spore, Germoglio aereo, Nodo di ripristino e Fungo) e il Rizoma si trasforma in Nodo; spariscono i Rovi del velo, il Fogliame e le truppe diurne e notturne, e l'IA Foranea innesta.
+    Bilanciamento: il Soldato Terranea sale a 72 di vita, 37 di scudo e un po' più di danno base, e lo Spinoso e il Segugio Foranea costano il 29 % in più; nei test IA contro IA le due razze si attestano intorno al 50 % delle vittorie.
+
 v2026.12.13 alpha
     Le grandi truppe di terra ora attraversano corridoi di una casella (il loro corpo può trovarsi su acqua, laguna, mare, petrolio, bosco o montagna se sotto c'è una casella solida); il generatore di mappe non allarga più i passaggi stretti
     IA: l'IA Terranea non costruisce più Generatori per un'alleata Foranea né assedia un nemico disarmato, e soccorre il Governo o l'Albero alleato attaccato; l'IA Foranea difende il suo Albero Madre, smette di stendere radici verso una risorsa in eccesso e non allontana la squadra che difende la base

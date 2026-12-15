@@ -1,6 +1,10 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.15 alpha
+    Foranea binaları: Tohum Yuva, Kovan ve Çalılık diker; geri kalanlar bir Filizle aşılanır (Gebelik Odası, dikenli veya sporlu Çalılık, Hava Filizi, Onarım Düğümü ve Mantar) ve Kök Sapı Düğüme dönüşür; perde Çalılığı, Yapraklık ile gündüz ve gece birlikleri kalktı ve Foranea YZ'si aşılar.
+    Denge: Terranea Askeri 72 can, 37 kalkan ve biraz daha fazla temel hasara çıktı, Foranea Dikenlisi ve İzcisi ise %29 daha pahalı; YZ'ye karşı YZ testlerinde iki ırk da zaferlerin yaklaşık %50'sinde buluşuyor.
+
 v2026.12.13 alpha
     Büyük kara birlikleri artık tek karelik koridorlardan geçebiliyor (altında sağlam bir kare varsa gövdeleri su, lagün, deniz, petrol, orman veya dağ üzerinde durabilir); harita üreteci artık dar geçitleri genişletmiyor
     YZ: Terranea YZ'si artık Foranea müttefiki için Jeneratör yapmıyor, silahsız düşmanı kuşatmıyor ve saldırıya uğrayan müttefik Hükümet'e veya Ağaç'a yardım ediyor; Foranea YZ'si Ana Ağaç'ını savunuyor, fazla kaynağa kök uzatmıyor ve üssünü savunan müfrezeyi çekmiyor

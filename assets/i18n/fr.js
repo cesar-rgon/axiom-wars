@@ -284,7 +284,7 @@
   "dl.c2": "Lancez le jeu : l'adresse du serveur est déjà remplie. Saisissez votre nom, puis créez un salon ou rejoignez-en un.",
   "nav.news": "Nouveautés",
   "news.title": "Nouveautés",
-  "news.body": "Les grandes troupes terrestres franchissent désormais les couloirs d'une case (leur corps peut reposer sur l'eau, la lagune, la mer, le pétrole, la forêt ou la montagne tant qu'une case solide se trouve dessous) ; le générateur de cartes n'élargit plus les passages étroits. IA coopérative : la Foranea joue en équipe et les IA obéissent à la retraite et à l'appel à l'aide d'un allié humain ; transferts entre races au taux de 0,46. Nouvelle faction Foránea en développement (troupes libres hors du voile, Sève par terrain, Ronces et Feuillage, racines d’extraction et Rhizome qui mute en Nœud) avec son IA. Cartes thématiques avec 7 sols au choix dans le lobby, race Aléatoire, nouveau HUD et écran d’accueil, abandon de partie avec statistiques, intro cinématique et clients sans assets qui les téléchargent à l’ouverture.",
+  "news.body": "Bâtiments Foranea greffés avec un Rejet et Rhizome qui se transforme en Nœud ; Soldat Terranea plus solide et Épineux et Pisteur Foranea 29 % plus chers.",
   "news.all": "Voir tout l'historique",
   "news.all.href": "docs/historico.fr.txt",
   "lang.eyebrow": "Langues",
