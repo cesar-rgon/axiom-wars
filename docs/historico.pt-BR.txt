@@ -1,6 +1,12 @@
 HISTÓRICO DE MUDANÇAS DE AXIOM WARS
 (A versão é a data da última mudança no servidor ou no cliente.)
 
+v2026.12.18 alpha
+    Foranea: o painel do edifício mostra um ícone para cada raiz estendida; ao apontar para ele, a raiz fica destacada no mapa e com X é apagada na hora e sem custo.
+    Unir tropas: se nem todas cabem na tropa de destino, unem-se as que cabem e o resto fica na casa de onde ia entrar, com seus pontos de ação e um aviso; um edifício Foranea que está sendo enxertado espera que as ordens de suas tropas daquela rodada se resolvam antes.
+    Interface: as ordens substituídas com Ctrl ficam marcadas em amarelo; novas texturas de floresta, lagoa, petróleo e mar (o mar agora tem textura própria).
+    IA: novas regras medidas em centenas de partidas e escolhidas conforme a raça do rival; por enquanto a IA Terranea joga só com suas regras, sem a busca de planos por simulação, e resolve suas rodadas mais rápido.
+
 v2026.12.15 alpha
     Edifícios Foranea: a Semente planta Viveiro, Colmeia e Sarças; o resto é enxertado com um Broto (Câmara de gestação, Sarças com espinhos ou esporos, Broto aéreo, Nó de restauração e Fungo) e o Rizoma se transforma em Nó; somem as Sarças do véu, a Folhagem e as tropas diurnas e noturnas, e a IA Foranea enxerta.
     Balanceamento: o Militar Terranea sobe para 72 de vida, 37 de escudo e um pouco mais de dano base, e o Espinhoso e o Rastreador Foranea custam 29 % mais; em testes de IA contra IA, as duas raças ficam em torno de 50 % das vitórias.

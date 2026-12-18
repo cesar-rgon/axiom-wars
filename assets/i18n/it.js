@@ -284,7 +284,7 @@
   "dl.c2": "Avvia il gioco: l'indirizzo del server è già compilato. Scrivi il tuo nome, poi crea una stanza o unisciti a una.",
   "nav.news": "Novità",
   "news.title": "Novità",
-  "news.body": "Edifici Foranea innestati con un Germoglio e Rizoma che si trasforma in Nodo; Soldato Terranea più resistente e Spinoso e Segugio Foranea più cari del 29 %.",
+  "news.body": "Radici Foranea eliminate dal pannello dell'edificio, unione parziale delle truppe, nuove texture di bosco, laguna, petrolio e mare e IA con nuove regole secondo l'avversario.",
   "news.all": "Vedi tutta la cronologia",
   "news.all.href": "docs/historico.it.txt",
   "lang.eyebrow": "Lingue",

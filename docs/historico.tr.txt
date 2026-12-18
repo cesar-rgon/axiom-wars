@@ -1,6 +1,12 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.18 alpha
+    Foranea: bina paneli döşenen her kök için bir simge gösterir; üzerine gelindiğinde kök haritada vurgulanır ve X ile anında ve ücretsiz silinir.
+    Birlik birleştirme: hepsi hedef birliğe sığmazsa sığanlar birleşir, kalanlar girmek üzere oldukları karede eylem puanları ve bir uyarıyla kalır; aşılanan bir Foranea binası, önce o turdaki birliklerinin emirlerinin çözülmesini bekler.
+    Arayüz: Ctrl ile değiştirilen emirler sarıyla işaretlenir; yeni orman, lagün, petrol ve deniz dokuları (denizin artık kendi dokusu var).
+    YZ: yüzlerce maçta ölçülen ve rakibin ırkına göre seçilen yeni kurallar; Terranea YZ'si şimdilik yalnızca kendi kurallarıyla, simülasyonla plan araması olmadan oynuyor ve turlarını daha hızlı çözüyor.
+
 v2026.12.15 alpha
     Foranea binaları: Tohum Yuva, Kovan ve Çalılık diker; geri kalanlar bir Filizle aşılanır (Gebelik Odası, dikenli veya sporlu Çalılık, Hava Filizi, Onarım Düğümü ve Mantar) ve Kök Sapı Düğüme dönüşür; perde Çalılığı, Yapraklık ile gündüz ve gece birlikleri kalktı ve Foranea YZ'si aşılar.
     Denge: Terranea Askeri 72 can, 37 kalkan ve biraz daha fazla temel hasara çıktı, Foranea Dikenlisi ve İzcisi ise %29 daha pahalı; YZ'ye karşı YZ testlerinde iki ırk da zaferlerin yaklaşık %50'sinde buluşuyor.

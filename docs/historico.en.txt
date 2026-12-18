@@ -1,6 +1,12 @@
 AXIOM WARS CHANGE HISTORY
 (The version is the date of the latest change to the server or the client.)
 
+v2026.12.18 alpha
+    Foranea: the building panel shows an icon for every root laid; pointing at it highlights the root on the map and X deletes it at once and for free.
+    Merging troops: when not all of them fit in the target troop, the ones that fit merge and the rest stay on the tile they were entering from, with their action points and a notice; a Foranea building being grafted waits for its troops' orders of that round to resolve first.
+    Interface: orders replaced with Ctrl are marked in yellow; new forest, lagoon, oil and sea textures (the sea now has its own texture).
+    AI: new rules measured over hundreds of matches and chosen by the rival's race; for now the Terranea AI plays with its rules only, without the simulation plan search, and resolves its rounds faster.
+
 v2026.12.15 alpha
     Foranea buildings: the Seed plants the Nursery, Hive and Brambles; the rest are grafted with a Sprout (Gestation Chamber, Thorn or Spore Brambles, Air Sprout, Restoration Node and Mushroom) and the Rhizome transforms into a Node; the veil Brambles, the Foliage and the day and night troops are gone, and the Foranea AI grafts.
     Balance: the Terranea Military rises to 72 life, 37 shield and a little more base damage, and the Foranea Thornling and Tracker cost 29% more; in AI-versus-AI tests both races end up around 50% of the wins.

@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Replay da rodada.</strong> Uma lupa grande sobre um combate, com o dano de cada golpe.",
   "mus.hint": "Deslize para percorrer a linha do tempo →",
   "news.title": "Novidades",
-  "news.body": "Edifícios Foranea enxertados com um Broto e Rizoma que se transforma em Nó; Militar Terranea mais resistente e Espinhoso e Rastreador Foranea 29 % mais caros.",
+  "news.body": "Raízes Foranea apagadas pelo painel do edifício, união parcial de tropas, novas texturas de floresta, lagoa, petróleo e mar e IA com novas regras conforme o rival.",
   "news.all": "Ver o histórico completo de mudanças",
   "join.eyebrow": "Comunidade",
   "join.title": "Jogue com a gente",

@@ -1,6 +1,12 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.18 alpha
+    Foranea : le panneau du bâtiment affiche une icône pour chaque racine posée ; la survoler met la racine en évidence sur la carte et X la supprime aussitôt et gratuitement.
+    Fusion de troupes : si toutes ne tiennent pas dans la troupe cible, celles qui tiennent fusionnent et le reste demeure sur la case d'où il allait entrer, avec ses points d'action et un avertissement ; un bâtiment Foranea en cours de greffe attend que les ordres de ses troupes de ce tour soient résolus.
+    Interface : les ordres remplacés avec Ctrl sont marqués en jaune ; nouvelles textures de forêt, lagune, pétrole et mer (la mer a désormais sa propre texture).
+    IA : nouvelles règles mesurées sur des centaines de parties et choisies selon la race de l'adversaire ; pour l'instant, l'IA Terranea joue uniquement avec ses règles, sans la recherche de plans par simulation, et résout ses tours plus vite.
+
 v2026.12.15 alpha
     Bâtiments Foranea : la Graine plante la Pépinière, la Ruche et les Ronces ; le reste se greffe avec un Rejet (Chambre de gestation, Ronces à épines ou à spores, Rejet aérien, Nœud de restauration et Champignon) et le Rhizome se transforme en Nœud ; les Ronces du voile, le Feuillage et les troupes de jour et de nuit disparaissent, et l'IA Foranea greffe.
     Équilibrage : le Soldat Terranea passe à 72 de vie, 37 de bouclier et un peu plus de dégâts de base, et l'Épineux et le Pisteur Foranea coûtent 29 % de plus ; dans les tests IA contre IA, les deux races se retrouvent autour de 50 % des victoires.

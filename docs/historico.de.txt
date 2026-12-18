@@ -1,6 +1,12 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.18 alpha
+    Foranea: Das Gebäudepanel zeigt für jede gelegte Wurzel ein Symbol; beim Zeigen darauf wird die Wurzel auf der Karte hervorgehoben, und mit X wird sie sofort und kostenlos gelöscht.
+    Truppen vereinen: Passen nicht alle in die Zieltruppe, vereinen sich die passenden, und der Rest bleibt mit seinen Aktionspunkten und einem Hinweis auf dem Feld, von dem er eintreten wollte; ein Foranea-Gebäude, das aufgepfropft wird, wartet, bis die Befehle seiner Truppen in dieser Runde aufgelöst sind.
+    Oberfläche: Mit Strg ersetzte Befehle werden gelb markiert; neue Texturen für Wald, Lagune, Öl und Meer (das Meer hat jetzt eine eigene Textur).
+    KI: neue Regeln, in Hunderten von Partien gemessen und je nach Rasse des Gegners gewählt; die Terranea-KI spielt vorerst nur mit ihren Regeln, ohne die Plansuche per Simulation, und löst ihre Runden schneller auf.
+
 v2026.12.15 alpha
     Foranea-Gebäude: Der Samen pflanzt Brutstätte, Bienenstock und Dornen; der Rest wird mit einem Spross aufgepfropft (Gebärkammer, Dornen mit Stacheln oder Sporen, Luftspross, Wiederherstellungsknoten und Pilz) und das Rhizom verwandelt sich in einen Knoten; die Schleier-Dornen, das Laub und die Tag- und Nachttruppen entfallen, und die Foranea-KI pfropft auf.
     Balance: Der terranische Soldat steigt auf 72 Leben, 37 Schild und etwas mehr Grundschaden, und der foraneische Dornling und der Fährtenleser kosten 29 % mehr; in KI-gegen-KI-Tests landen beide Rassen bei rund 50 % der Siege.

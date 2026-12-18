@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Powtórka rundy.</strong> Duża lupa nad starciem z obrażeniami każdego trafienia.",
   "mus.hint": "Przesuń palcem, aby poruszać się po osi czasu →",
   "news.title": "Nowości",
-  "news.body": "Budynki Foranea szczepione Pędem i Kłącze przemieniające się w Węzeł; twardszy terrański Żołnierz oraz o 29 % droższe Kolczak i Tropiciel Foranea.",
+  "news.body": "Korzenie Foranea usuwane z panelu budynku, częściowe łączenie oddziałów, nowe tekstury lasu, laguny, ropy i morza oraz SI z nowymi regułami zależnie od przeciwnika.",
   "news.all": "Zobacz pełną historię zmian",
   "news.all.href": "docs/historico.pl.txt",
   "join.eyebrow": "Społeczność",

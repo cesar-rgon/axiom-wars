@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Raunt tekrarı.</strong> Bir çatışmanın üzerinde büyük bir büyüteç ve her vuruşun hasarı.",
   "mus.hint": "Zaman çizgisinde ilerlemek için kaydır →",
   "news.title": "Yenilikler",
-  "news.body": "Filizle aşılanan Foranea binaları ve Düğüme dönüşen Kök Sapı; daha sağlam Terranea Askeri, %29 daha pahalı Foranea Dikenlisi ve İzcisi.",
+  "news.body": "Bina panelinden silinen Foranea kökleri, kısmi birlik birleştirme, yeni orman, lagün, petrol ve deniz dokuları ve rakibe göre yeni kurallarla YZ.",
   "news.all": "Tüm değişiklik geçmişini gör",
   "news.all.href": "docs/historico.tr.txt",
   "join.eyebrow": "Topluluk",

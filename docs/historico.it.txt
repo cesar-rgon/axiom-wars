@@ -1,6 +1,12 @@
 CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 (La versione è la data dell'ultima modifica del server o del client.)
 
+v2026.12.18 alpha
+    Foranea: il pannello dell'edificio mostra un'icona per ogni radice stesa; indicandola, la radice si evidenzia sulla mappa e con X si elimina subito e senza costi.
+    Unire truppe: se non entrano tutte nella truppa di destinazione, si uniscono quelle che entrano e il resto resta nella casella da cui stava per entrare, con i suoi punti azione e un avviso; un edificio Foranea che viene innestato attende che si risolvano prima gli ordini delle sue truppe di quel turno.
+    Interfaccia: gli ordini sostituiti con Ctrl sono segnati in giallo; nuove texture di bosco, laguna, petrolio e mare (il mare ora ha una texture propria).
+    IA: nuove regole misurate su centinaia di partite e scelte in base alla razza dell'avversario; per ora l'IA Terranea gioca solo con le sue regole, senza la ricerca di piani per simulazione, e risolve i suoi turni più in fretta.
+
 v2026.12.15 alpha
     Edifici Foranea: il Seme pianta Vivaio, Alveare e Rovi; il resto si innesta con un Germoglio (Camera di gestazione, Rovi a spine o a spore, Germoglio aereo, Nodo di ripristino e Fungo) e il Rizoma si trasforma in Nodo; spariscono i Rovi del velo, il Fogliame e le truppe diurne e notturne, e l'IA Foranea innesta.
     Bilanciamento: il Soldato Terranea sale a 72 di vita, 37 di scudo e un po' più di danno base, e lo Spinoso e il Segugio Foranea costano il 29 % in più; nei test IA contro IA le due razze si attestano intorno al 50 % delle vittorie.

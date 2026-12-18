@@ -1,6 +1,12 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.18 alpha
+    Foranea: panel budynku pokazuje ikonę każdego ułożonego korzenia; wskazanie jej podświetla korzeń na mapie, a X usuwa go od razu i bez kosztów.
+    Łączenie oddziałów: jeśli nie wszystkie mieszczą się w oddziale docelowym, łączą się te, które się mieszczą, a reszta zostaje na polu, z którego miała wejść, ze swoimi punktami akcji i komunikatem; szczepiony budynek Foranea czeka, aż najpierw zostaną rozstrzygnięte rozkazy jego oddziałów z tej rundy.
+    Interfejs: rozkazy zastąpione z Ctrl są oznaczone na żółto; nowe tekstury lasu, laguny, ropy i morza (morze ma teraz własną teksturę).
+    SI: nowe reguły zmierzone w setkach partii i dobierane według rasy przeciwnika; na razie terrańska SI gra tylko według swoich reguł, bez wyszukiwania planów przez symulację, i szybciej rozstrzyga swoje rundy.
+
 v2026.12.15 alpha
     Budynki Foranea: Nasiono sadzi Wylęgarnię, Ul i Ciernie; resztę szczepi się Pędem (Komora gestacji, Ciernie z kolcami lub zarodnikami, Pęd powietrzny, Węzeł regeneracji i Grzyb), a Kłącze przemienia się w Węzeł; znikają Ciernie zasłony, Listowie oraz oddziały dzienne i nocne, a SI Foranea szczepi.
     Balans: Terrański Żołnierz ma teraz 72 życia, 37 tarczy i trochę więcej obrażeń bazowych, a Kolczak i Tropiciel Foranea kosztują o 29 % więcej; w testach SI przeciw SI obie rasy mają około 50 % zwycięstw.

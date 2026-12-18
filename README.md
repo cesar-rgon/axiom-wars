@@ -196,10 +196,17 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.15 alpha**.
+The latest version is **v2026.12.18 alpha**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.18 alpha
+
+- Foranea: the building panel shows an icon for every root laid; pointing at it highlights the root on the map and X deletes it at once and for free.
+- Merging troops: when not all of them fit in the target troop, the ones that fit merge and the rest stay on the tile they were entering from, with their action points and a notice; a Foranea building being grafted waits for its troops' orders of that round to resolve first.
+- Interface: orders replaced with Ctrl are marked in yellow; new forest, lagoon, oil and sea textures (the sea now has its own texture).
+- AI: new rules measured over hundreds of matches and chosen by the rival's race; for now the Terranea AI plays with its rules only, without the simulation plan search, and resolves its rounds faster.
 
 ### v2026.12.15 alpha
 

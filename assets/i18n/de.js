@@ -284,7 +284,7 @@
   "dl.c2": "Starte das Spiel: Die Serveradresse ist schon eingetragen. Gib deinen Namen ein und erstelle einen Raum oder tritt einem bei.",
   "nav.news": "Neuigkeiten",
   "news.title": "Neuigkeiten",
-  "news.body": "Foranea-Gebäude werden mit einem Spross aufgepfropft, das Rhizom wird zum Knoten; ein härterer terranischer Soldat und ein um 29 % teurerer Dornling und Fährtenleser.",
+  "news.body": "Foranea-Wurzeln im Gebäudepanel löschen, Truppen teilweise vereinen, neue Texturen für Wald, Lagune, Öl und Meer und KI mit neuen Regeln je nach Gegner.",
   "news.all": "Gesamten Verlauf ansehen",
   "news.all.href": "docs/historico.de.txt",
   "lang.eyebrow": "Sprachen",

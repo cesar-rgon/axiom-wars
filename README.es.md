@@ -196,10 +196,17 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.15 alpha**.
+La última versión es **v2026.12.18 alpha**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.18 alpha
+
+- Foránea: el panel del edificio muestra un icono por cada raíz tendida; al señalarlo, la raíz se resalta en el mapa y con la X se borra al momento y sin coste.
+- Unir tropas: si no caben todas en la tropa de destino, se unen las que caben y el resto se queda en la casilla desde la que iba a entrar, con sus puntos de acción y un aviso; un edificio Foráneo que se injerta espera a que se resuelvan antes las órdenes de sus tropas de esa ronda.
+- Interfaz: las órdenes que se sustituyen con Ctrl se marcan en amarillo; nuevas texturas de bosque, laguna, petróleo y mar (el mar ya tiene textura propia).
+- IA: reglas nuevas medidas en cientos de partidas y elegidas según la raza del rival; la IA Terránea juega de momento solo con sus reglas, sin la búsqueda de planes por simulación, y resuelve sus rondas más rápido.
 
 ### v2026.12.15 alpha
 

@@ -284,7 +284,7 @@
   "dl.c2": "Lancez le jeu : l'adresse du serveur est déjà remplie. Saisissez votre nom, puis créez un salon ou rejoignez-en un.",
   "nav.news": "Nouveautés",
   "news.title": "Nouveautés",
-  "news.body": "Bâtiments Foranea greffés avec un Rejet et Rhizome qui se transforme en Nœud ; Soldat Terranea plus solide et Épineux et Pisteur Foranea 29 % plus chers.",
+  "news.body": "Racines Foranea supprimées depuis le panneau du bâtiment, fusion partielle des troupes, nouvelles textures de forêt, lagune, pétrole et mer, et IA aux nouvelles règles selon l'adversaire.",
   "news.all": "Voir tout l'historique",
   "news.all.href": "docs/historico.fr.txt",
   "lang.eyebrow": "Langues",
