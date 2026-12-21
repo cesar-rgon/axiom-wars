@@ -201,6 +201,14 @@ The latest version is **v2026.12.18 alpha**.
 <details>
 <summary>Show all versions</summary>
 
+### v2026.12.21 alpha
+
+- Design: no Terranea or Foranea weapon does less damage when the Government or the Mother Tree levels up (the Terranea Machine Gun and Rifle deal 28 at every level and Foranea weapons no longer lose 25 % at level 2); buildings last longer (Government and Mother Tree +35 % life and shield at level 2 and +10 % at level 3, the rest +20 %).
+- Foranea: new Wisdom tree with a card per unit and multi-resource prices; the Rhizome, the Sprout and the Tracker swim by default (only Deep swimming is bought); units cost less than half (47 %) and the AI plants a Thorn wall on the ramps of its plateau.
+- Terranea: the workers of extractors, farms and generators shoot from bunkers; the Government and the Mother Tree take only 50 % of melee damage; the AI builds a wall on the ramps of its plateau.
+- Matches: spectator mode (a lobby slot that watches, with a live viewer and all, team or player views), new Foranea animations and an events table with magnifier.
+- AI: both races buy and use their Wisdom tree, the APC and the Raptor carry troops much more and, in AI-vs-AI tests, both sit around 50 % of wins.
+
 ### v2026.12.18 alpha
 
 - Foranea: the building panel shows an icon for every root laid; pointing at it highlights the root on the map and X deletes it at once and for free.

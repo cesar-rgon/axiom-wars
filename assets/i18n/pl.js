@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Powtórka rundy.</strong> Duża lupa nad starciem z obrażeniami każdego trafienia.",
   "mus.hint": "Przesuń palcem, aby poruszać się po osi czasu →",
   "news.title": "Nowości",
-  "news.body": "Korzenie Foranea usuwane z panelu budynku, częściowe łączenie oddziałów, nowe tekstury lasu, laguny, ropy i morza oraz SI z nowymi regułami zależnie od przeciwnika.",
+  "news.body": "Broń, która nie traci obrażeń po awansie, wytrzymalsze budynki, drzewo Mądrości Foranea, bunkry Terranea, tryb widza i równowaga Terranea–Foranea około 50 %.",
   "news.all": "Zobacz pełną historię zmian",
   "news.all.href": "docs/historico.pl.txt",
   "join.eyebrow": "Społeczność",

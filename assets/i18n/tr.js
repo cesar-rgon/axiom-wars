@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Raunt tekrarı.</strong> Bir çatışmanın üzerinde büyük bir büyüteç ve her vuruşun hasarı.",
   "mus.hint": "Zaman çizgisinde ilerlemek için kaydır →",
   "news.title": "Yenilikler",
-  "news.body": "Bina panelinden silinen Foranea kökleri, kısmi birlik birleştirme, yeni orman, lagün, petrol ve deniz dokuları ve rakibe göre yeni kurallarla YZ.",
+  "news.body": "Seviye atlarken hasarı hiç düşmeyen silahlar, daha dayanıklı binalar, Foranea Bilgelik ağacı, Terranea sığınakları, izleyici modu ve %50 civarında Terranea–Foranea dengesi.",
   "news.all": "Tüm değişiklik geçmişini gör",
   "news.all.href": "docs/historico.tr.txt",
   "join.eyebrow": "Topluluk",

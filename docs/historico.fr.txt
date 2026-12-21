@@ -1,6 +1,13 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.21 alpha
+    Conception : aucune arme Terranea ou Foranea ne fait moins de dégâts quand le Gouvernement ou l'Arbre-Mère monte de niveau (la Mitrailleuse et le Fusil Terranea font 28 à tous les niveaux et les armes Foranea ne perdent plus 25 % au niveau 2) ; les bâtiments résistent mieux (Gouvernement et Arbre-Mère +35 % de vie et de bouclier au niveau 2 et +10 % au niveau 3, les autres +20 %).
+    Foranea : nouvel arbre de Sagesse avec une fiche par unité et des prix en plusieurs ressources ; le Rhizome, la Pousse et le Pisteur nagent d'office (seule la Nage profonde s'achète) ; les unités coûtent moins de la moitié (47 %) et l'IA plante un mur d'Épines sur les rampes de son plateau.
+    Terranea : les travailleurs des extracteurs, fermes et générateurs tirent depuis des bunkers ; le Gouvernement et l'Arbre-Mère ne subissent que 50 % des dégâts au corps à corps ; l'IA bâtit un mur sur les rampes de son plateau.
+    Parties : mode spectateur (une place de salon qui observe, avec visionneuse en direct et vues de tous, de l'équipe ou d'un joueur), nouvelles animations Foranea et tableau d'événements avec loupe.
+    IA : les deux races achètent et utilisent leur arbre de Sagesse, l'APC et le Raptor transportent bien plus de troupes et, lors de tests IA contre IA, les deux races tournent autour de 50 % de victoires.
+
 v2026.12.18 alpha
     Foranea : le panneau du bâtiment affiche une icône pour chaque racine posée ; la survoler met la racine en évidence sur la carte et X la supprime aussitôt et gratuitement.
     Fusion de troupes : si toutes ne tiennent pas dans la troupe cible, celles qui tiennent fusionnent et le reste demeure sur la case d'où il allait entrer, avec ses points d'action et un avertissement ; un bâtiment Foranea en cours de greffe attend que les ordres de ses troupes de ce tour soient résolus.

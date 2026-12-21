@@ -1,6 +1,13 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.21 alpha
+    Design: Keine Terranea- oder Foranea-Waffe richtet weniger Schaden an, wenn die Regierung oder der Mutterbaum aufsteigt (das Terranea-Maschinengewehr und -Gewehr machen auf jeder Stufe 28 und Foranea-Waffen verlieren auf Stufe 2 nicht mehr 25 %); Gebäude halten mehr aus (Regierung und Mutterbaum +35 % Leben und Schild auf Stufe 2 und +10 % auf Stufe 3, der Rest +20 %).
+    Foranea: neuer Weisheitsbaum mit einer Karte pro Einheit und Preisen in mehreren Rohstoffen; Rhizom, Spross und Spurenleser schwimmen von Anfang an (nur Tiefschwimmen wird gekauft); Einheiten kosten weniger als die Hälfte (47 %) und die KI pflanzt eine Dornenmauer auf die Rampen ihres Plateaus.
+    Terranea: Arbeiter von Extraktoren, Farmen und Generatoren schießen aus Bunkern; Regierung und Mutterbaum erleiden nur 50 % des Nahkampfschadens; die KI baut eine Mauer auf die Rampen ihres Plateaus.
+    Partien: Zuschauermodus (ein Lobbyplatz, der zusieht, mit Live-Ansicht und Sichten auf alle, das Team oder einen Spieler), neue Foranea-Animationen und Ereignistabelle mit Lupe.
+    KI: Beide Rassen kaufen und nutzen ihren Weisheitsbaum, APC und Raptor transportieren viel mehr Truppen und liegen in KI-gegen-KI-Tests bei etwa 50 % Siegen.
+
 v2026.12.18 alpha
     Foranea: Das Gebäudepanel zeigt für jede gelegte Wurzel ein Symbol; beim Zeigen darauf wird die Wurzel auf der Karte hervorgehoben, und mit X wird sie sofort und kostenlos gelöscht.
     Truppen vereinen: Passen nicht alle in die Zieltruppe, vereinen sich die passenden, und der Rest bleibt mit seinen Aktionspunkten und einem Hinweis auf dem Feld, von dem er eintreten wollte; ein Foranea-Gebäude, das aufgepfropft wird, wartet, bis die Befehle seiner Truppen in dieser Runde aufgelöst sind.

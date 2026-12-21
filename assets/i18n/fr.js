@@ -284,7 +284,7 @@
   "dl.c2": "Lancez le jeu : l'adresse du serveur est déjà remplie. Saisissez votre nom, puis créez un salon ou rejoignez-en un.",
   "nav.news": "Nouveautés",
   "news.title": "Nouveautés",
-  "news.body": "Racines Foranea supprimées depuis le panneau du bâtiment, fusion partielle des troupes, nouvelles textures de forêt, lagune, pétrole et mer, et IA aux nouvelles règles selon l'adversaire.",
+  "news.body": "Des armes qui ne perdent jamais de dégâts en montant de niveau, des bâtiments plus solides, l'arbre de Sagesse Foranea, des bunkers Terranea, le mode spectateur et un équilibre Terranea–Foranea autour de 50 %.",
   "news.all": "Voir tout l'historique",
   "news.all.href": "docs/historico.fr.txt",
   "lang.eyebrow": "Langues",

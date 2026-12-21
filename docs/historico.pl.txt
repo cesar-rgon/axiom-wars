@@ -1,6 +1,13 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.21 alpha
+    Projekt: żadna broń Terranea ani Foranea nie zadaje mniej obrażeń po awansie Rządu lub Drzewa Matki (karabin maszynowy i karabin Terranea zadają 28 na każdym poziomie, a broń Foranea nie traci już 25 % na poziomie 2); budynki są wytrzymalsze (Rząd i Drzewo Matka +35 % życia i tarczy na poziomie 2 i +10 % na poziomie 3, reszta +20 %).
+    Foranea: nowe drzewo Mądrości z kartą dla każdej jednostki i cenami w kilku surowcach; Kłącze, Pęd i Tropiciel pływają od początku (kupuje się tylko Głębokie pływanie); jednostki kosztują mniej niż połowę (47 %), a SI sadzi mur z Cierni na rampach swojego płaskowyżu.
+    Terranea: pracownicy ekstraktorów, farm i generatorów strzelają z bunkrów; Rząd i Drzewo Matka przyjmują tylko 50 % obrażeń w walce wręcz; SI buduje mur na rampach swojego płaskowyżu.
+    Partie: tryb widza (miejsce w pokoju, które tylko ogląda, z podglądem na żywo i widokami wszystkich, drużyny lub gracza), nowe animacje Foranea i tabela zdarzeń z lupą.
+    SI: obie rasy kupują i używają swojego drzewa Mądrości, APC i Raptor przewożą znacznie więcej oddziałów, a w testach SI przeciw SI obie rasy mają około 50 % zwycięstw.
+
 v2026.12.18 alpha
     Foranea: panel budynku pokazuje ikonę każdego ułożonego korzenia; wskazanie jej podświetla korzeń na mapie, a X usuwa go od razu i bez kosztów.
     Łączenie oddziałów: jeśli nie wszystkie mieszczą się w oddziale docelowym, łączą się te, które się mieszczą, a reszta zostaje na polu, z którego miała wejść, ze swoimi punktami akcji i komunikatem; szczepiony budynek Foranea czeka, aż najpierw zostaną rozstrzygnięte rozkazy jego oddziałów z tej rundy.

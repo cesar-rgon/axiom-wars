@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Replay da rodada.</strong> Uma lupa grande sobre um combate, com o dano de cada golpe.",
   "mus.hint": "Deslize para percorrer a linha do tempo →",
   "news.title": "Novidades",
-  "news.body": "Raízes Foranea apagadas pelo painel do edifício, união parcial de tropas, novas texturas de floresta, lagoa, petróleo e mar e IA com novas regras conforme o rival.",
+  "news.body": "Armas que nunca perdem dano ao subir de nível, edifícios mais resistentes, árvore de Sabedoria Foranea, bunkers Terranea, modo espectador e um equilíbrio Terranea–Foranea em torno de 50 %.",
   "news.all": "Ver o histórico completo de mudanças",
   "join.eyebrow": "Comunidade",
   "join.title": "Jogue com a gente",

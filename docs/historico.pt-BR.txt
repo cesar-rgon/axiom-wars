@@ -1,6 +1,13 @@
 HISTÓRICO DE MUDANÇAS DE AXIOM WARS
 (A versão é a data da última mudança no servidor ou no cliente.)
 
+v2026.12.21 alpha
+    Design: nenhuma arma Terranea ou Foranea causa menos dano quando o Governo ou a Árvore-Mãe sobe de nível (a Metralhadora e o Fuzil Terranea causam 28 em todos os níveis e as armas Foranea não perdem mais 25 % no nível 2); os edifícios aguentam mais (Governo e Árvore-Mãe +35 % de vida e escudo no nível 2 e +10 % no nível 3, o resto +20 %).
+    Foranea: nova árvore de Sabedoria com uma ficha por unidade e preços com vários recursos; o Rizoma, o Broto e o Rastreador nadam de série (só se compra Nadar profundo); as unidades custam menos da metade (47 %) e a IA planta um muro de Espinhos nas rampas do seu planalto.
+    Terranea: os trabalhadores de extratores, fazendas e geradores atiram de bunkers; o Governo e a Árvore-Mãe recebem só 50 % do dano corpo a corpo; a IA levanta um muro nas rampas do seu planalto.
+    Partidas: modo espectador (uma vaga na sala que apenas observa, com visor ao vivo e visões de todos, da equipe ou de um jogador), novas animações Foranea e tabela de eventos com lupa.
+    IA: as duas raças compram e usam sua árvore de Sabedoria, o APC e o Raptor transportam tropas muito mais e, em testes de IA contra IA, ficam em torno de 50 % de vitórias.
+
 v2026.12.18 alpha
     Foranea: o painel do edifício mostra um ícone para cada raiz estendida; ao apontar para ele, a raiz fica destacada no mapa e com X é apagada na hora e sem custo.
     Unir tropas: se nem todas cabem na tropa de destino, unem-se as que cabem e o resto fica na casa de onde ia entrar, com seus pontos de ação e um aviso; um edifício Foranea que está sendo enxertado espera que as ordens de suas tropas daquela rodada se resolvam antes.

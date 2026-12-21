@@ -1,6 +1,13 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.21 alpha
+    Tasarım: Hükümet veya Ana Ağaç seviye atladığında hiçbir Terranea ya da Foranea silahı daha az hasar vermez (Terranea Makineli Tüfeği ve Tüfeği her seviyede 28 vurur, Foranea silahları 2. seviyede artık %25 kaybetmez); binalar daha dayanıklı (Hükümet ve Ana Ağaç 2. seviyede %35, 3. seviyede %10 daha fazla can ve kalkan, diğerleri %20).
+    Foranea: birim başına bir kart ve birden çok kaynaklı fiyatlarla yeni Bilgelik ağacı; Rizom, Filiz ve İz Sürücü baştan yüzer (yalnızca Derin yüzme satın alınır); birimler yarıdan az maliyetli (%47) ve YZ platosunun rampalarına Diken duvarı diker.
+    Terranea: çıkarıcıların, çiftliklerin ve jeneratörlerin işçileri sığınaklardan ateş eder; Hükümet ve Ana Ağaç yakın dövüş hasarının yalnızca %50'sini alır; YZ platosunun rampalarına duvar örer.
+    Maçlar: izleyici modu (yalnızca izleyen bir lobi yeri; canlı izleyici ile herkesin, takımın veya bir oyuncunun görünümü), yeni Foranea animasyonları ve büyüteçli olay tablosu.
+    YZ: iki ırk da Bilgelik ağacını satın alır ve kullanır, APC ve Raptor çok daha fazla birlik taşır ve YZ'ye karşı YZ testlerinde ikisi de yaklaşık %50 galibiyette kalır.
+
 v2026.12.18 alpha
     Foranea: bina paneli döşenen her kök için bir simge gösterir; üzerine gelindiğinde kök haritada vurgulanır ve X ile anında ve ücretsiz silinir.
     Birlik birleştirme: hepsi hedef birliğe sığmazsa sığanlar birleşir, kalanlar girmek üzere oldukları karede eylem puanları ve bir uyarıyla kalır; aşılanan bir Foranea binası, önce o turdaki birliklerinin emirlerinin çözülmesini bekler.

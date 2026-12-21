@@ -284,7 +284,7 @@
   "dl.c2": "Avvia il gioco: l'indirizzo del server è già compilato. Scrivi il tuo nome, poi crea una stanza o unisciti a una.",
   "nav.news": "Novità",
   "news.title": "Novità",
-  "news.body": "Radici Foranea eliminate dal pannello dell'edificio, unione parziale delle truppe, nuove texture di bosco, laguna, petrolio e mare e IA con nuove regole secondo l'avversario.",
+  "news.body": "Armi che non perdono mai danno salendo di livello, edifici più resistenti, albero della Saggezza Foranea, bunker Terranea, modalità spettatore e un equilibrio Terranea–Foranea attorno al 50 %.",
   "news.all": "Vedi tutta la cronologia",
   "news.all.href": "docs/historico.it.txt",
   "lang.eyebrow": "Lingue",

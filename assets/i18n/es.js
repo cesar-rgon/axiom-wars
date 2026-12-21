@@ -310,7 +310,7 @@
   "dl.c2": "Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y crea una sala o únete a una.",
   "nav.news": "Novedades",
   "news.title": "Novedades",
-  "news.body": "Raíces Foráneas que se borran desde el panel del edificio, unión parcial de tropas, texturas nuevas de bosque, laguna, petróleo y mar, e IA con reglas nuevas según el rival.",
+  "news.body": "Armas que nunca bajan de daño al subir de nivel, edificios más resistentes, árbol de Sabiduría Foráneo, búnkeres Terráneos, modo espectador y balance Terránea–Foránea en torno al 50 %.",
   "news.all": "Ver el histórico completo",
   "news.all.href": "docs/historico.es.txt",
   "lang.eyebrow": "Idiomas",
