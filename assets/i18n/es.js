@@ -4,7 +4,7 @@
  "meta": "Axiom Wars: estrategia por rondas simultáneas de ciencia ficción. Planifica, confirma y mira cómo chocan las órdenes de todos a la vez. Hasta 8 jugadores.",
  "dict": {
   "nav.aria": "Secciones",
-  "nav.play": "Cómo se juega",
+  "nav.play": "Reglas",
   "nav.faction": "Facciones",
   "nav.balance": "Balance",
   "nav.shots": "Capturas",
@@ -141,7 +141,7 @@
   "fac.eyebrow": "Facción Terránea",
   "fac.label": "Facción",
   "fac.name": "Terránea",
-  "fora.banner": "Nueva facción en desarrollo: Foránea",
+  "fora.banner": "¡BETA ya disponible!",
   "fora.title": "Foránea",
   "fora.status": "En desarrollo",
   "fora.units.title": "Diez unidades, del Brote al cielo",

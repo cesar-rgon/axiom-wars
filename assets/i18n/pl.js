@@ -73,7 +73,7 @@
   "fac.eyebrow": "Frakcja Terran",
   "fac.label": "Frakcja",
   "fac.name": "Terranie",
-  "fora.banner": "Nowa frakcja w przygotowaniu: Foranea",
+  "fora.banner": "BETA już dostępna!",
   "fora.title": "Foranea",
   "fora.status": "W przygotowaniu",
   "fora.units.title": "Dziesięć jednostek, od Pędu po niebo",

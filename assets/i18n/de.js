@@ -3,7 +3,7 @@
  "title": "Axiom Wars: Science-Fiction-Strategie mit gleichzeitigen Runden, kostenlos",
  "meta": "Axiom Wars: Science-Fiction-Strategie mit gleichzeitigen Runden. Plane, bestätige und sieh zu, wie die Befehle aller gleichzeitig aufeinanderprallen. Bis zu 8 Spieler.",
  "dict": {
-  "nav.play": "So spielt man",
+  "nav.play": "Regeln",
   "nav.faction": "Fraktionen",
   "nav.balance": "Balance",
   "nav.creatures": "Kreaturen",
@@ -72,7 +72,7 @@
   "fac.eyebrow": "Terranische Fraktion",
   "fac.label": "Fraktion",
   "fac.name": "Terraner",
-  "fora.banner": "Neue Fraktion in Entwicklung: Foranea",
+  "fora.banner": "BETA jetzt verfügbar!",
   "fora.title": "Foranea",
   "fora.status": "In Entwicklung",
   "fora.units.title": "Zehn Einheiten, vom Spross bis zum Himmel",

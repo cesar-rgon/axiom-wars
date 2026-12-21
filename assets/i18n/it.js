@@ -3,7 +3,7 @@
  "title": "Axiom Wars: strategia fantascientifica a round simultanei, gratis",
  "meta": "Axiom Wars: strategia fantascientifica a round simultanei. Pianifica, conferma e guarda scontrarsi gli ordini di tutti nello stesso momento. Fino a 8 giocatori.",
  "dict": {
-  "nav.play": "Come si gioca",
+  "nav.play": "Regole",
   "nav.faction": "Fazioni",
   "nav.balance": "Bilanciamento",
   "nav.creatures": "Creature",
@@ -72,7 +72,7 @@
   "fac.eyebrow": "Fazione Terrana",
   "fac.label": "Fazione",
   "fac.name": "Terrana",
-  "fora.banner": "Nuova fazione in sviluppo: Foranea",
+  "fora.banner": "BETA già disponibile!",
   "fora.title": "Foranea",
   "fora.status": "In sviluppo",
   "fora.units.title": "Dieci unità, dal Germoglio al cielo",

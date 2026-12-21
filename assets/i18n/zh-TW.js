@@ -3,7 +3,7 @@
  "title": "Axiom Wars：免費的科幻同步回合策略遊戲",
  "meta": "Axiom Wars：同步回合制科幻策略遊戲。規劃、確認，然後看每個人的命令同時碰撞。最多 8 名玩家。",
  "dict": {
-  "nav.play": "玩法",
+  "nav.play": "規則",
   "nav.faction": "陣營",
   "nav.balance": "平衡",
   "nav.creatures": "生物",
@@ -72,7 +72,7 @@
   "fac.eyebrow": "地球人陣營",
   "fac.label": "陣營",
   "fac.name": "地球人",
-  "fora.banner": "新陣營開發中：弗拉尼亞",
+  "fora.banner": "Beta 現已開放！",
   "fora.title": "弗拉尼亞",
   "fora.status": "開發中",
   "fora.units.title": "十個單位，從嫩芽到天空",

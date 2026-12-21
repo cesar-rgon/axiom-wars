@@ -3,7 +3,7 @@
  "title": "Axiom Wars：無料のSF同時ターン制ストラテジー",
  "meta": "Axiom Wars：同時進行ラウンドのSF戦略ゲーム。計画し、確定し、全員の命令が同時にぶつかり合うのを見届けよう。最大8人。",
  "dict": {
-  "nav.play": "遊び方",
+  "nav.play": "ルール",
   "nav.faction": "勢力",
   "nav.balance": "バランス",
   "nav.creatures": "クリーチャー",
@@ -72,7 +72,7 @@
   "fac.eyebrow": "テラン勢力",
   "fac.label": "勢力",
   "fac.name": "テラン",
-  "fora.banner": "新勢力を開発中：フォラネア",
+  "fora.banner": "ベータ版、公開中！",
   "fora.title": "フォラネア",
   "fora.status": "開発中",
   "fora.units.title": "10のユニット、芽から空まで",

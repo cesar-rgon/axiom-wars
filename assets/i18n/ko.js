@@ -3,7 +3,7 @@
  "title": "Axiom Wars: 무료 SF 동시 진행 전략 게임",
  "meta": "Axiom Wars: 동시 라운드 SF 전략 게임. 계획하고, 확정하고, 모두의 명령이 한꺼번에 부딪히는 것을 지켜보세요. 최대 8명.",
  "dict": {
-  "nav.play": "플레이 방법",
+  "nav.play": "규칙",
   "nav.faction": "진영",
   "nav.balance": "밸런스",
   "nav.creatures": "생물",
@@ -73,7 +73,7 @@
   "fac.eyebrow": "테란 진영",
   "fac.label": "진영",
   "fac.name": "테란",
-  "fora.banner": "새 진영 개발 중: 포라네아",
+  "fora.banner": "베타 출시!",
   "fora.title": "포라네아",
   "fora.status": "개발 중",
   "fora.units.title": "새싹에서 하늘까지, 열 개의 유닛",

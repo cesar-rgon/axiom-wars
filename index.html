@@ -279,6 +279,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
 .hero-cine .hero-content { padding-block: 28px 24px; display: flex; flex-direction: column; align-items: flex-start; }
 .hero-content a, .hero-content button, .hero-content .event-banner, .hero-content .stream-wrap { pointer-events: auto; }
 .hero-cine .logo-fx { filter: drop-shadow(0 4px 14px rgba(0,0,0,.8)); width: min(260px, 60%); align-self: center; margin-bottom: auto; }
+.beta-panel { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: min(260px, 60%); align-self: center; margin: 4px 0 auto; padding: 8px 12px; border: 2px solid #4aa8ff; border-radius: 8px; background: linear-gradient(180deg, rgba(74,168,255,.28), rgba(10,22,48,.78)); box-shadow: 0 0 22px rgba(74,168,255,.4); color: #e6f3ff; font: 700 clamp(.95rem, 1.6vw, 1.15rem)/1.2 var(--font-display); letter-spacing: .02em; text-align: center; text-shadow: 0 2px 10px rgba(0,0,0,.8); pointer-events: none; }
+.hero-cine .logo-fx { margin-bottom: 0; }
 .hero-h1 { margin: 6px 0 0; font: 700 clamp(1.3rem, 4.6vw, 3.6rem)/1.1 var(--font-display); color: #fff; text-shadow: 0 0 2px #000, 0 0 5px rgba(0,0,0,.95), 1px 1px 2px #000, -1px -1px 2px #000, 1px -1px 2px #000, -1px 1px 2px #000, 0 3px 12px rgba(0,0,0,.85); white-space: nowrap; }
 .hero-lede { margin: 6px 0 0; font: 500 clamp(.85rem, 3.4vw, 1.3rem)/1.3 var(--font-body); white-space: nowrap; color: #fff; text-shadow: 0 0 2px #000, 0 0 5px rgba(0,0,0,.95), 1px 1px 2px #000, -1px -1px 2px #000, 1px -1px 2px #000, -1px 1px 2px #000, 0 3px 12px rgba(0,0,0,.85); }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -301,6 +303,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
   .hero-cine .hero-content { position: static; padding-block: 16px 0; align-items: stretch; }
   .hero-cine .logo-fx { position: absolute; top: 5%; left: 0; right: 0; width: min(52%, 240px); margin: 0 auto; transition: opacity .5s; }
   .hero-cine.playing .logo-fx { opacity: 0; }
+  .beta-panel { width: auto; align-self: stretch; margin: 0 0 6px; }
   .hero-hint { display: none; }
   .hero-skip { top: 8px; right: 8px; width: 34px; height: 34px; }
   .hero-lede { white-space: nowrap; font-size: clamp(.95rem, 4.6vw, 1.2rem); text-align: center; margin: 0; }
@@ -347,10 +350,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ember); outline
 .faction-dev::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #6fe39a; box-shadow: 0 0 10px #6fe39a; animation: devpulse 1.6s ease-in-out infinite; }
 @keyframes devpulse { 50% { opacity: .35; } }
 @media (prefers-reduced-motion: reduce) { .faction-dev::before { animation: none; } }
-.faction-banner { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 22px auto 6px; width: min(1000px, 100%); box-sizing: border-box; padding: 20px 28px; border: 2px solid #6fe39a; border-radius: 8px; background: linear-gradient(180deg, rgba(111,227,154,.18), rgba(111,227,154,.06)); box-shadow: 0 0 26px rgba(111,227,154,.25); color: #e8fff0; font: 700 clamp(1.25rem, 3vw, 1.7rem) var(--font-display); letter-spacing: .02em; text-decoration: none; text-align: center; }
-.faction-banner img { width: 72px; height: 72px; object-fit: contain; flex: none; }
-.faction-banner:hover { background: linear-gradient(180deg, rgba(111,227,154,.28), rgba(111,227,154,.1)); }
-@media (max-width: 520px) { .faction-head { gap: 14px; } .faction-head img { width: 72px; height: 72px; } .faction-banner { padding: 14px 16px; gap: 12px; } .faction-banner img { width: 52px; height: 52px; } }
+@media (max-width: 520px) { .faction-head { gap: 14px; } .faction-head img { width: 72px; height: 72px; } }
 
 /* Secciones */
 section { padding-block: 72px; border-top: 1px solid var(--line); }
@@ -541,7 +541,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="wrap">
     <a class="brand" href="#top">Axiom <span>Wars</span></a>
     <nav class="topnav" aria-label="Sections" data-i18n-aria="nav.aria">
-      <a href="#ronda" data-i18n="nav.play">How to play</a>
+      <a href="#ronda" data-i18n="nav.play">Rules</a>
       <a href="#faccion" data-i18n="nav.faction">Factions</a>
       <a href="#balance" data-i18n="nav.balance">Balance</a>
       <a href="#criaturas" data-i18n="nav.creatures">Creatures</a>
@@ -592,6 +592,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <div class="crisp"><img src="assets/img/logo.webp" width="1000" height="560" alt="Axiom Wars"></div>
         <div class="sheen" aria-hidden="true"><div class="band"></div></div>
       </div>
+      <div class="beta-panel" role="note"><span data-i18n="fora.banner">BETA now available!</span></div>
       <!-- Anuncio de evento y transmisión en directo: entre el logo y el lema; con ellos visibles no sale el tráiler de YouTube. -->
       <div class="hero-live">
       <div class="event-banner" id="event-banner" role="status" hidden>
@@ -645,11 +646,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
   </div>
 
-  <div class="live-zone" id="live-zone">
-    <div class="wrap live-wrap">
-      <a class="faction-banner" href="#faccion-foranea"><img src="assets/img/factions/foranea.webp" alt="" aria-hidden="true" width="72" height="72"><span data-i18n="fora.banner">New faction in development: Foranea</span></a>
-    </div>
-  </div>
 
   <section id="ronda">
     <div class="wrap">
@@ -791,8 +787,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     <div class="wrap">
       <header class="faction-head">
         <img src="assets/img/factions/foranea.webp" alt="" aria-hidden="true" width="104" height="104">
-        <div><p class="eyebrow" data-i18n="fac.label">Faction</p><h2 class="faction-title" data-i18n="fora.title">Foranea</h2>
-        <span class="faction-dev" data-i18n="fora.status">In development</span></div>
+        <div><p class="eyebrow" data-i18n="fac.label">Faction</p><h2 class="faction-title" data-i18n="fora.title">Foranea</h2></div>
       </header>
       <div class="faction-part">
       <h2 data-i18n="fora.units.title">Ten units, from the Sprout to the sky</h2>
@@ -1243,7 +1238,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="helpers">
         <span class="role" data-i18n="cred.helpers">Contributing analysts</span>
         <ul>
-          <li>Gameover</li><li>Kiwi</li>
+          <li>Gameover</li><li>Kattaros</li><li>Kiwi</li>
         </ul>
       </div>
       <div class="helpers">

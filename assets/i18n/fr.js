@@ -3,7 +3,7 @@
  "title": "Axiom Wars : stratégie de science-fiction par manches simultanées, gratuite",
  "meta": "Axiom Wars : stratégie de science-fiction en manches simultanées. Planifiez, confirmez et regardez les ordres de tous s'entrechoquer en même temps. Jusqu'à 8 joueurs.",
  "dict": {
-  "nav.play": "Comment jouer",
+  "nav.play": "Règles",
   "nav.faction": "Factions",
   "nav.balance": "Équilibrage",
   "nav.creatures": "Créatures",
@@ -72,7 +72,7 @@
   "fac.eyebrow": "Faction terrane",
   "fac.label": "Faction",
   "fac.name": "Terrane",
-  "fora.banner": "Nouvelle faction en développement : Foranea",
+  "fora.banner": "BÊTA déjà disponible !",
   "fora.title": "Foranea",
   "fora.status": "En développement",
   "fora.units.title": "Dix unités, de la Pousse au ciel",

@@ -3,7 +3,7 @@
  "title": "Axiom Wars: ücretsiz, eşzamanlı turlu bilimkurgu stratejisi",
  "meta": "Axiom Wars: eşzamanlı raundlu bilimkurgu stratejisi. Planla, onayla ve herkesin emirlerinin aynı anda çarpışmasını izle. 8 oyuncuya kadar.",
  "dict": {
-  "nav.play": "Nasıl oynanır",
+  "nav.play": "Kurallar",
   "nav.faction": "Cepheler",
   "nav.balance": "Denge",
   "nav.creatures": "Yaratıklar",
@@ -73,7 +73,7 @@
   "fac.eyebrow": "Terran Cephesi",
   "fac.label": "Fraksiyon",
   "fac.name": "Terran",
-  "fora.banner": "Yeni fraksiyon geliştiriliyor: Foranea",
+  "fora.banner": "BETA artık mevcut!",
   "fora.title": "Foranea",
   "fora.status": "Geliştiriliyor",
   "fora.units.title": "On birim, Filiz'den göğe",
