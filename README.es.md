@@ -196,13 +196,15 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.18 alpha**.
+La última versión es **v2026.12.21 beta**.
 
 <details>
 <summary>Ver todas las versiones</summary>
 
-### v2026.12.21 alpha
+### v2026.12.21 beta
 
+- Beta: Axiom Wars deja de ser alfa y pasa a ser beta.
+- Tutorial: tres lecciones interactivas de la Foránea (Savia y raíces, Rizoma y red de flujo, combate y defensa), que solo enseñan lo que difiere de la Terránea.
 - Diseño: ningún arma de la Terránea ni de la Foránea hace menos daño al subir el Gobierno o el Árbol Madre (la Metralleta y el Fusil Terráneos hacen 28 en todos los niveles y las armas Foráneas ya no pierden un 25 % en el nivel 2); los edificios aguantan más (Gobierno y Árbol Madre +35 % de vida y escudo en el nivel 2 y +10 % en el nivel 3, el resto +20 %).
 - Foránea: nuevo árbol de Sabiduría con una ficha por unidad y precios con varios recursos; el Rizoma, el Brote y el Rastreador nadan de serie (solo se compra Nadar profundo); las unidades cuestan menos de la mitad (el 47 %) y la IA planta un muro de Zarzas en las rampas de su meseta.
 - Terránea: los trabajadores de extractores, granjas y generadores disparan desde búnkeres; el Gobierno y el Árbol Madre reciben solo el 50 % del daño cuerpo a cuerpo; la IA levanta un muro en las rampas de su meseta.

@@ -1,7 +1,9 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
-v2026.12.21 alpha
+v2026.12.21 beta
+    Bêta : Axiom Wars n'est plus en alpha et passe en bêta.
+    Tutoriel : trois leçons interactives de la Foranea (sève et racines, Rhizome et réseau de flux, combat et défense) qui n'enseignent que ce qui diffère de la Terranea.
     Conception : aucune arme Terranea ou Foranea ne fait moins de dégâts quand le Gouvernement ou l'Arbre-Mère monte de niveau (la Mitrailleuse et le Fusil Terranea font 28 à tous les niveaux et les armes Foranea ne perdent plus 25 % au niveau 2) ; les bâtiments résistent mieux (Gouvernement et Arbre-Mère +35 % de vie et de bouclier au niveau 2 et +10 % au niveau 3, les autres +20 %).
     Foranea : nouvel arbre de Sagesse avec une fiche par unité et des prix en plusieurs ressources ; le Rhizome, la Pousse et le Pisteur nagent d'office (seule la Nage profonde s'achète) ; les unités coûtent moins de la moitié (47 %) et l'IA plante un mur d'Épines sur les rampes de son plateau.
     Terranea : les travailleurs des extracteurs, fermes et générateurs tirent depuis des bunkers ; le Gouvernement et l'Arbre-Mère ne subissent que 50 % des dégâts au corps à corps ; l'IA bâtit un mur sur les rampes de son plateau.

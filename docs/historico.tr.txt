@@ -1,7 +1,9 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
-v2026.12.21 alpha
+v2026.12.21 beta
+    Beta: Axiom Wars artık alfa değil, beta sürümünde.
+    Eğitim: Foranea için üç etkileşimli ders (özsu ve kökler, Kök Sap ve akış ağı, savaş ve savunma); yalnızca Terranea'dan farklı olanı öğretir.
     Tasarım: Hükümet veya Ana Ağaç seviye atladığında hiçbir Terranea ya da Foranea silahı daha az hasar vermez (Terranea Makineli Tüfeği ve Tüfeği her seviyede 28 vurur, Foranea silahları 2. seviyede artık %25 kaybetmez); binalar daha dayanıklı (Hükümet ve Ana Ağaç 2. seviyede %35, 3. seviyede %10 daha fazla can ve kalkan, diğerleri %20).
     Foranea: birim başına bir kart ve birden çok kaynaklı fiyatlarla yeni Bilgelik ağacı; Rizom, Filiz ve İz Sürücü baştan yüzer (yalnızca Derin yüzme satın alınır); birimler yarıdan az maliyetli (%47) ve YZ platosunun rampalarına Diken duvarı diker.
     Terranea: çıkarıcıların, çiftliklerin ve jeneratörlerin işçileri sığınaklardan ateş eder; Hükümet ve Ana Ağaç yakın dövüş hasarının yalnızca %50'sini alır; YZ platosunun rampalarına duvar örer.
