@@ -77,7 +77,7 @@
   "fora.title": "Foranea",
   "fora.status": "Geliştiriliyor",
   "fora.units.title": "On birim, Filiz'den göğe",
-  "fora.units.intro": "Foranea inşa etmez, eker: birlikleri canlı binalarda büyür, yemez içmez ve bakım giderini Özsu ile öder. Kök Saplarının yaydığı akış perdesinin içinde dikenler düşmanın kara birliklerini yavaşlatır, yapraklar ise duran Foranea birliklerini gizler.",
+  "fora.units.intro": "Foranea inşa etmez, eker: birlikleri canlı binalarda büyür, yemez içmez ve bakım giderini Özsu ile öder. Kök Saplar ağı ayakta tutan akış perdesini yayar: perdenin dışında kalan bir bina yalıtılır ve sonunda ölür.",
   "u.f.brote": "Filiz",
   "u.f.brote.tags": "Hafif · sivil",
   "u.f.brote.d": "Kovanda doğan bahçıvan. Bir Özsu düğümüne gönderilince içinde yaşar, akışı sonraki düğümlere aktarır, düğümü iyileştirir ve büyümesini hızlandırır.",

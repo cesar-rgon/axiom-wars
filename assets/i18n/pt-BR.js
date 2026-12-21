@@ -77,7 +77,7 @@
   "fora.title": "Foranea",
   "fora.status": "Em desenvolvimento",
   "fora.units.title": "Dez unidades, do Broto ao céu",
-  "fora.units.intro": "A Foranea não constrói, planta: suas tropas crescem em edifícios vivos, não comem nem bebem e pagam a manutenção em Seiva. Dentro do véu de fluxo que seus Rizomas estendem, os espinhos retardam as tropas terrestres inimigas e a folhagem esconde as tropas foraneas paradas.",
+  "fora.units.intro": "A Foranea não constrói, planta: suas tropas crescem em edifícios vivos, não comem nem bebem e pagam a manutenção em Seiva. Seus Rizomas estendem o véu de fluxo que sustenta a rede: um edifício fora do véu fica isolado e acaba morrendo.",
   "u.f.brote": "Broto",
   "u.f.brote.tags": "Leve · civil",
   "u.f.brote.d": "Jardineiro nascido na Colmeia. Enviado a um Nó de seiva, vive dentro, passa o fluxo aos nós seguintes, cura o nó e acelera seu crescimento.",

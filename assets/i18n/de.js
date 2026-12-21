@@ -76,7 +76,7 @@
   "fora.title": "Foranea",
   "fora.status": "In Entwicklung",
   "fora.units.title": "Zehn Einheiten, vom Spross bis zum Himmel",
-  "fora.units.intro": "Die Foranea baut nicht, sie pflanzt: Ihre Truppen wachsen in lebenden Gebäuden, essen und trinken nicht und zahlen ihren Unterhalt in Saft. Im Flussschleier, den ihre Rhizome ausbreiten, bremsen Dornen die feindlichen Bodentruppen und das Laub verbirgt stillstehende Foranea-Truppen.",
+  "fora.units.intro": "Die Foranea baut nicht, sie pflanzt: Ihre Truppen wachsen in lebenden Gebäuden, essen und trinken nicht und zahlen ihren Unterhalt in Saft. Ihre Rhizome breiten den Flussschleier aus, der das Netz trägt: Ein Gebäude außerhalb des Schleiers wird isoliert und stirbt irgendwann.",
   "u.f.brote": "Spross",
   "u.f.brote.tags": "Leicht · zivil",
   "u.f.brote.d": "Gärtner, der im Bienenstock geboren wird. Zu einem Saftknoten geschickt, lebt er darin und gibt den Fluss an die nächsten Knoten weiter, heilt ihn und beschleunigt sein Wachstum.",

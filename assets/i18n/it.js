@@ -76,7 +76,7 @@
   "fora.title": "Foranea",
   "fora.status": "In sviluppo",
   "fora.units.title": "Dieci unità, dal Germoglio al cielo",
-  "fora.units.intro": "La Foranea non costruisce, pianta: le sue truppe crescono in edifici viventi, non mangiano né bevono e pagano il mantenimento in Linfa. Dentro il velo di flusso che i suoi Rizomi estendono, le spine rallentano le truppe terrestri nemiche e il fogliame nasconde quelle foranee ferme.",
+  "fora.units.intro": "La Foranea non costruisce, pianta: le sue truppe crescono in edifici viventi, non mangiano né bevono e pagano il mantenimento in Linfa. I suoi Rizomi estendono il velo di flusso che sostiene la rete: un edificio fuori dal velo resta isolato e finisce per morire.",
   "u.f.brote": "Germoglio",
   "u.f.brote.tags": "Leggero · civile",
   "u.f.brote.d": "Giardiniere nato nell'Alveare. Inviato a un nodo di Linfa, vive dentro e passa il flusso ai nodi successivi, lo cura e ne accelera la crescita.",

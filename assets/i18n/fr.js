@@ -76,7 +76,7 @@
   "fora.title": "Foranea",
   "fora.status": "En développement",
   "fora.units.title": "Dix unités, de la Pousse au ciel",
-  "fora.units.intro": "La Foranea ne construit pas, elle plante : ses troupes poussent dans des bâtiments vivants, ne mangent ni ne boivent et paient leur entretien en Sève. Dans le voile de flux que ses Rhizomes étendent, les ronces ralentissent les troupes terrestres ennemies et le feuillage cache les troupes foraneas immobiles.",
+  "fora.units.intro": "La Foranea ne construit pas, elle plante : ses troupes poussent dans des bâtiments vivants, ne mangent ni ne boivent et paient leur entretien en Sève. Ses Rhizomes étendent le voile de flux qui soutient le réseau : un bâtiment hors du voile est isolé et finit par mourir.",
   "u.f.brote": "Pousse",
   "u.f.brote.tags": "Léger · civil",
   "u.f.brote.d": "Jardinier né à la Ruche. Envoyé à un nœud de Sève, il vit à l'intérieur et transmet le flux aux nœuds suivants, le soigne et accélère sa croissance.",

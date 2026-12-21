@@ -145,7 +145,7 @@
   "fora.title": "Foránea",
   "fora.status": "En desarrollo",
   "fora.units.title": "Diez unidades, del Brote al cielo",
-  "fora.units.intro": "La Foránea no construye, planta: sus tropas crecen en edificios vivos, no comen ni beben y pagan su mantenimiento en Savia. Dentro del velo de flujo que extienden sus Rizomas, las zarzas frenan a las tropas terrestres enemigas y el follaje oculta a las foráneas que se quedan quietas.",
+  "fora.units.intro": "La Foránea no construye, planta: sus tropas crecen en edificios vivos, no comen ni beben y pagan su mantenimiento en Savia. Sus Rizomas extienden el velo de flujo que sostiene la red: un edificio fuera del velo queda aislado y acaba muriendo.",
   "u.f.brote": "Brote",
   "u.f.brote.tags": "Ligera · civil",
   "u.f.brote.d": "Jardinero nacido en la Colmena. Enviado a un Nodo de savia, vive dentro y pasa el flujo a los siguientes nodos, lo cura y acelera su crecimiento.",

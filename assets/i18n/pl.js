@@ -77,7 +77,7 @@
   "fora.title": "Foranea",
   "fora.status": "W przygotowaniu",
   "fora.units.title": "Dziesięć jednostek, od Pędu po niebo",
-  "fora.units.intro": "Foranea nie buduje, tylko sadzi: jej oddziały rosną w żywych budynkach, nie jedzą ani nie piją i płacą za utrzymanie Sokiem. W zasłonie przepływu, którą rozciągają jej Kłącza, kolce spowalniają wrogie oddziały naziemne, a listowie ukrywa stojące w miejscu oddziały Foranei.",
+  "fora.units.intro": "Foranea nie buduje, tylko sadzi: jej oddziały rosną w żywych budynkach, nie jedzą ani nie piją i płacą za utrzymanie Sokiem. Jej Kłącza rozciągają zasłonę przepływu, która podtrzymuje sieć: budynek poza zasłoną zostaje odcięty i w końcu ginie.",
   "u.f.brote": "Pęd",
   "u.f.brote.tags": "Lekka · cywilna",
   "u.f.brote.d": "Ogrodnik zrodzony w Ulu. Wysłany do węzła Soku, żyje w środku i przekazuje przepływ kolejnym węzłom, leczy węzeł i przyspiesza jego wzrost.",
