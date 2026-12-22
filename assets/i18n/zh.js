@@ -284,7 +284,7 @@
   "dl.c2": "打开游戏：服务器地址已经填好。输入你的名字，然后创建房间或加入一个房间。",
   "nav.news": "新内容",
   "news.title": "新内容",
-  "news.body": "Telegram 回合通知，以及福拉尼亚在2级和3级更完整的初始基地。",
+  "news.body": "Telegram 和 Discord 回合通知、房间和对局中的 Discord 语音聊天、与盟友共享的树液网络，以及2级和3级更完整的福拉尼亚初始基地。",
   "news.all": "查看完整更新历史",
   "news.all.href": "docs/historico.zh.txt",
   "lang.eyebrow": "语言",

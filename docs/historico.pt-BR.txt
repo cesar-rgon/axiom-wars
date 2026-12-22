@@ -4,6 +4,9 @@ HISTÓRICO DE MUDANÇAS DE AXIOM WARS
 v2026.12.22 beta
     Avisos pelo Telegram: vincule sua conta no perfil e o bot escreve quando uma partida com outros jogadores estiver esperando por você (nova rodada, só falta você ou partida encerrada). Ele não envia nada enquanto a partida está aberta.
     Foranea: ao começar no nível 2, abre com 3 Colmeias, um Viveiro e 2 Nós de seiva; no nível 3, com 5 Colmeias, um Viveiro, uma Câmara de gestação e 3 Nós de seiva.
+    Discord: além do Telegram, você pode receber os avisos por mensagem direta do Discord, e salas e partidas têm um chat de voz próprio (uma sala para todos em Todos contra todos, uma por equipe no Cooperativo).
+    Foranea: os Nós de seiva se conectam aos dos aliados em uma rede comum, e um Nó mantém a cobertura enquanto é enxertado.
+    Interface: a tecla I percorre uma a uma as tropas sem ordens, a fila de produção diz por que uma unidade não sai (faltam PA ou capacidade cheia) e o mar profundo se funde com suavidade.
 
 v2026.12.21 beta
     Beta: Axiom Wars deixa de ser alfa e passa a ser beta.

@@ -4,6 +4,9 @@ AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 v2026.12.22 beta
     Telegram bildirimleri: hesabını profilinden bağla; diğer oyuncularla bir maç seni beklediğinde (yeni raunt, yalnızca sen kaldın veya maç bitti) bot sana yazar. Maç açıkken hiçbir şey göndermez.
     Foranea: 2. seviyede başlarken 3 Kovan, 1 Fidanlık ve 2 Özsu Düğümü ile; 3. seviyede 5 Kovan, 1 Fidanlık, 1 Gebelik Odası ve 3 Özsu Düğümü ile açılır.
+    Discord: Telegram'ın yanı sıra bildirimleri Discord özel mesajı olarak da alabilirsin; oda ve maçların kendi sesli sohbeti var (Herkes herkese modunda herkese bir oda, Kooperatifte takım başına bir oda).
+    Foranea: Özsu Düğümleri müttefiklerin düğümleriyle ortak bir ağda birleşir ve bir Düğüm aşılanırken kapsamasını korur.
+    Arayüz: I tuşu emri olmayan birlikleri tek tek gezer, üretim sırası bir birimin neden çıkmadığını söyler (AP yetersiz veya kapasite dolu) ve derin deniz yumuşakça geçiş yapar.
 
 v2026.12.21 beta
     Beta: Axiom Wars artık alfa değil, beta sürümünde.

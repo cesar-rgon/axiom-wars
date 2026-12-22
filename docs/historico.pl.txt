@@ -4,6 +4,9 @@ HISTORIA ZMIAN AXIOM WARS
 v2026.12.22 beta
     Powiadomienia Telegram: połącz konto w swoim profilu, a bot napisze, gdy czeka na ciebie partia z innymi graczami (nowa runda, brakuje tylko ciebie lub partia zakończona). Nic nie wysyła, dopóki masz tę partię otwartą.
     Foranea: zaczynając na poziomie 2, ma na start budynki: Ul ×3, Szkółka ×1, Węzeł soku ×2; na poziomie 3: Ul ×5, Szkółka ×1, Komora rozrodcza ×1, Węzeł soku ×3.
+    Discord: oprócz Telegrama powiadomienia mogą przychodzić jako wiadomość prywatna na Discordzie, a pokoje i partie mają własny czat głosowy (jeden dla wszystkich w trybie Każdy na każdego, po jednym na drużynę w Kooperacji).
+    Foranea: węzły soku łączą się z węzłami sojuszników we wspólną sieć, a węzeł zachowuje zasięg podczas szczepienia.
+    Interfejs: klawisz I przechodzi po kolei przez oddziały bez rozkazów, kolejka produkcji podaje, dlaczego jednostka nie powstaje (za mało PA lub pełny limit), a głębokie morze płynnie się przenika.
 
 v2026.12.21 beta
     Beta: Axiom Wars przestaje być alfą i staje się betą.

@@ -4,6 +4,9 @@ AXIOM WARS CHANGE HISTORY
 v2026.12.22 beta
     Telegram notices: link your account from your profile and the bot writes to you when a match with other players is waiting (new round, only you are left, or match over). It sends nothing while you have the match open.
     Foranea: starting at level 2 it opens with 3 Hives, a Nursery and 2 Sap Nodes; at level 3, with 5 Hives, a Nursery, a Gestation Chamber and 3 Sap Nodes.
+    Discord: besides Telegram, you can get the notices as a Discord direct message, and rooms and matches have their own voice chat (one room for everybody in Free for all, one per team in Cooperative).
+    Foranea: Sap Nodes connect with those of your allies in a shared network, and a Node keeps its coverage while it is being grafted.
+    Interface: the I key goes through the troops without orders one by one, the production queue says why a unit does not come out (not enough AP or full supply) and the deep sea blends in smoothly.
 
 v2026.12.21 beta
     Beta: Axiom Wars is no longer alpha and is now beta.

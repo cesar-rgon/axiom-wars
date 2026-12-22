@@ -310,7 +310,7 @@
   "dl.c2": "Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y crea una sala o únete a una.",
   "nav.news": "Novedades",
   "news.title": "Novedades",
-  "news.body": "Avisos de turno por Telegram y bases iniciales de la Foránea más completas en los niveles 2 y 3.",
+  "news.body": "Avisos de turno por Telegram y Discord, chat de voz de Discord en salas y partidas, red de savia compartida con los aliados y bases iniciales de la Foránea más completas en los niveles 2 y 3.",
   "news.all": "Ver el histórico completo",
   "news.all.href": "docs/historico.es.txt",
   "lang.eyebrow": "Idiomas",

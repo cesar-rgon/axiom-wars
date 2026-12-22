@@ -284,7 +284,7 @@
   "dl.c2": "Avvia il gioco: l'indirizzo del server è già compilato. Scrivi il tuo nome, poi crea una stanza o unisciti a una.",
   "nav.news": "Novità",
   "news.title": "Novità",
-  "news.body": "Avvisi di turno su Telegram e basi iniziali della Foranea più complete ai livelli 2 e 3.",
+  "news.body": "Avvisi di turno su Telegram e Discord, chat vocale di Discord in stanze e partite, rete di linfa condivisa con gli alleati e basi iniziali della Foranea più complete ai livelli 2 e 3.",
   "news.all": "Vedi tutta la cronologia",
   "news.all.href": "docs/historico.it.txt",
   "lang.eyebrow": "Lingue",

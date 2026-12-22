@@ -4,6 +4,9 @@
 v2026.12.22 beta
     Telegram-Benachrichtigungen: Verknüpfe dein Konto in deinem Profil, und der Bot schreibt dir, wenn eine Partie mit anderen Spielern auf dich wartet (neue Runde, nur du fehlst noch oder Partie beendet). Solange du die Partie geöffnet hast, sendet er nichts.
     Foranea: Beim Start auf Stufe 2 beginnt sie mit 3 × Bienenstock, 1 × Gärtnerei und 2 × Saftknoten; auf Stufe 3 mit 5 × Bienenstock, 1 × Gärtnerei, 1 × Brutkammer und 3 × Saftknoten.
+    Discord: Neben Telegram kannst du die Benachrichtigungen als Discord-Direktnachricht erhalten, und Räume und Partien haben einen eigenen Sprachchat (ein Raum für alle bei Jeder gegen jeden, einer pro Team im Kooperativmodus).
+    Foranea: Saftknoten verbinden sich mit denen der Verbündeten zu einem gemeinsamen Netz, und ein Knoten behält seine Abdeckung, während er veredelt wird.
+    Oberfläche: Die Taste I geht die Truppen ohne Befehle einzeln durch, die Produktionsschlange zeigt, warum eine Einheit nicht erscheint (zu wenig AP oder Kapazität voll), und die Tiefsee geht weich über.
 
 v2026.12.21 beta
     Beta: Axiom Wars ist nicht mehr Alpha, sondern jetzt Beta.

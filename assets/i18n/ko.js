@@ -258,7 +258,7 @@
   "mus.t16": "<strong>라운드 리플레이.</strong> 전투 위에 큰 돋보기를 씌우고 타격마다 피해량을 보여 줍니다.",
   "mus.hint": "옆으로 밀어 타임라인을 따라 이동하세요 →",
   "news.title": "새 소식",
-  "news.body": "텔레그램 턴 알림과 레벨 2·3에서 더 충실해진 포라네아 시작 기지.",
+  "news.body": "텔레그램과 Discord 턴 알림, 방과 대전의 Discord 음성 채팅, 동맹과 공유하는 수액 네트워크, 레벨 2와 3에서 더 충실해진 포라네아 시작 기지.",
   "news.all": "전체 변경 기록 보기",
   "news.all.href": "docs/historico.ko.txt",
   "join.eyebrow": "커뮤니티",

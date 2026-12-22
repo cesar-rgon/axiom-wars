@@ -4,6 +4,9 @@ CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 v2026.12.22 beta
     Avvisi su Telegram: collega il tuo account dal profilo e il bot ti scrive quando una partita con altri giocatori ti aspetta (nuovo round, manchi solo tu o partita terminata). Non invia nulla mentre hai la partita aperta.
     Foranea: iniziando al livello 2 apre con 3 Alveari, un Vivaio e 2 Nodi di linfa; al livello 3, con 5 Alveari, un Vivaio, una Camera di gestazione e 3 Nodi di linfa.
+    Discord: oltre a Telegram, puoi ricevere gli avvisi come messaggio diretto su Discord, e stanze e partite hanno una propria chat vocale (una stanza per tutti in Tutti contro tutti, una per squadra in Cooperativa).
+    Foranea: i Nodi di linfa si collegano a quelli degli alleati in una rete comune, e un Nodo mantiene la copertura mentre viene innestato.
+    Interfaccia: il tasto I scorre una a una le truppe senza ordini, la coda di produzione dice perché un'unità non esce (PA insufficienti o capienza piena) e il mare profondo sfuma dolcemente.
 
 v2026.12.21 beta
     Beta: Axiom Wars non è più alfa e passa alla beta.

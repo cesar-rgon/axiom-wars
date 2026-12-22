@@ -284,7 +284,7 @@
   "dl.c2": "Starte das Spiel: Die Serveradresse ist schon eingetragen. Gib deinen Namen ein und erstelle einen Raum oder tritt einem bei.",
   "nav.news": "Neuigkeiten",
   "news.title": "Neuigkeiten",
-  "news.body": "Zugbenachrichtigungen per Telegram und umfangreichere Startbasen der Foranea auf den Stufen 2 und 3.",
+  "news.body": "Zugbenachrichtigungen per Telegram und Discord, Discord-Sprachchat in Räumen und Partien, ein mit Verbündeten geteiltes Saftnetz und umfangreichere Startbasen der Foranea auf den Stufen 2 und 3.",
   "news.all": "Gesamten Verlauf ansehen",
   "news.all.href": "docs/historico.de.txt",
   "lang.eyebrow": "Sprachen",

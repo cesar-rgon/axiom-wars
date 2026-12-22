@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Powtórka rundy.</strong> Duża lupa nad starciem z obrażeniami każdego trafienia.",
   "mus.hint": "Przesuń palcem, aby poruszać się po osi czasu →",
   "news.title": "Nowości",
-  "news.body": "Powiadomienia o turze na Telegramie i pełniejsze bazy startowe Foranei na poziomach 2 i 3.",
+  "news.body": "Powiadomienia o turze przez Telegram i Discord, czat głosowy Discord w pokojach i partiach, sieć soku wspólna z sojusznikami oraz pełniejsze bazy startowe Foranei na poziomach 2 i 3.",
   "news.all": "Zobacz pełną historię zmian",
   "news.all.href": "docs/historico.pl.txt",
   "join.eyebrow": "Społeczność",

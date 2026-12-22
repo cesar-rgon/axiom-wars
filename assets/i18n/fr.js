@@ -284,7 +284,7 @@
   "dl.c2": "Lancez le jeu : l'adresse du serveur est déjà remplie. Saisissez votre nom, puis créez un salon ou rejoignez-en un.",
   "nav.news": "Nouveautés",
   "news.title": "Nouveautés",
-  "news.body": "Notifications de tour sur Telegram et bases de départ de la Foranea plus complètes aux niveaux 2 et 3.",
+  "news.body": "Notifications de tour par Telegram et Discord, chat vocal Discord dans les salons et parties, réseau de sève partagé avec les alliés et bases de départ de la Foranea plus complètes aux niveaux 2 et 3.",
   "news.all": "Voir tout l'historique",
   "news.all.href": "docs/historico.fr.txt",
   "lang.eyebrow": "Langues",

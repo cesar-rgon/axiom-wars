@@ -284,7 +284,7 @@
   "dl.c2": "ゲームを起動します。サーバーのアドレスはすでに入力されています。名前を入力して、ルームを作成するか、既存のルームに参加してください。",
   "nav.news": "お知らせ",
   "news.title": "お知らせ",
-  "news.body": "Telegramでのターン通知と、レベル2・3でより充実したフォラネアの初期拠点。",
+  "news.body": "TelegramとDiscordのターン通知、ルームと対戦のDiscordボイスチャット、味方と共有する樹液ネットワーク、レベル2と3で充実したフォラネアの初期基地。",
   "news.all": "更新履歴をすべて見る",
   "news.all.href": "docs/historico.ja.txt",
   "lang.eyebrow": "言語",
