@@ -196,10 +196,15 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.21 beta**.
+The latest version is **v2026.12.22 beta**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.22 beta
+
+- Telegram notices: link your account from your profile and the bot writes to you when a match with other players is waiting (new round, only you are left, or match over). It sends nothing while you have the match open.
+- Foranea: starting at level 2 it opens with 3 Hives, a Nursery and 2 Sap Nodes; at level 3, with 5 Hives, a Nursery, a Gestation Chamber and 3 Sap Nodes.
 
 ### v2026.12.21 beta
 

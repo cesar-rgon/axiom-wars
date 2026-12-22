@@ -1,6 +1,10 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.22 beta
+    Powiadomienia Telegram: połącz konto w swoim profilu, a bot napisze, gdy czeka na ciebie partia z innymi graczami (nowa runda, brakuje tylko ciebie lub partia zakończona). Nic nie wysyła, dopóki masz tę partię otwartą.
+    Foranea: zaczynając na poziomie 2, ma na start budynki: Ul ×3, Szkółka ×1, Węzeł soku ×2; na poziomie 3: Ul ×5, Szkółka ×1, Komora rozrodcza ×1, Węzeł soku ×3.
+
 v2026.12.21 beta
     Beta: Axiom Wars przestaje być alfą i staje się betą.
     Samouczek: trzy interaktywne lekcje Foranei (sok i korzenie, Kłącze i sieć przepływu, walka i obrona), które uczą tylko tego, czym różni się od Terranei.

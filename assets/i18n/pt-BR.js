@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Replay da rodada.</strong> Uma lupa grande sobre um combate, com o dano de cada golpe.",
   "mus.hint": "Deslize para percorrer a linha do tempo →",
   "news.title": "Novidades",
-  "news.body": "Axiom Wars passa a beta, tutorial interativo da Foranea, armas que nunca perdem dano ao subir de nível, edifícios mais resistentes, árvore de Sabedoria Foranea, bunkers Terranea, modo espectador e um equilíbrio Terranea–Foranea em torno de 50 %.",
+  "news.body": "Avisos de turno pelo Telegram e bases iniciais da Foranea mais completas nos níveis 2 e 3.",
   "news.all": "Ver o histórico completo de mudanças",
   "join.eyebrow": "Comunidade",
   "join.title": "Jogue com a gente",

@@ -1,6 +1,10 @@
 HISTÓRICO DE MUDANÇAS DE AXIOM WARS
 (A versão é a data da última mudança no servidor ou no cliente.)
 
+v2026.12.22 beta
+    Avisos pelo Telegram: vincule sua conta no perfil e o bot escreve quando uma partida com outros jogadores estiver esperando por você (nova rodada, só falta você ou partida encerrada). Ele não envia nada enquanto a partida está aberta.
+    Foranea: ao começar no nível 2, abre com 3 Colmeias, um Viveiro e 2 Nós de seiva; no nível 3, com 5 Colmeias, um Viveiro, uma Câmara de gestação e 3 Nós de seiva.
+
 v2026.12.21 beta
     Beta: Axiom Wars deixa de ser alfa e passa a ser beta.
     Tutorial: três lições interativas da Foranea (seiva e raízes, Rizoma e rede de fluxo, combate e defesa) que ensinam só o que difere da Terranea.

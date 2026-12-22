@@ -196,10 +196,15 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.21 beta**.
+La última versión es **v2026.12.22 beta**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.22 beta
+
+- Avisos por Telegram: vincula tu cuenta desde tu perfil y el bot te escribe cuando una partida con otros jugadores te espera (ronda nueva, solo faltas tú o partida terminada). No envía nada mientras tienes la partida abierta.
+- Foránea: al empezar en nivel 2 abre con 3 Colmenas, un Vivero y 2 Nodos de savia; en nivel 3, con 5 Colmenas, un Vivero, una Cámara de gestación y 3 Nodos de savia.
 
 ### v2026.12.21 beta
 

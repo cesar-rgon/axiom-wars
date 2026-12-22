@@ -284,7 +284,7 @@
   "dl.c2": "開啟遊戲：伺服器位址已經填好。輸入你的名字，然後建立房間或加入一個房間。",
   "nav.news": "新內容",
   "news.title": "新內容",
-  "news.body": "Axiom Wars 進入 Beta 階段，新增福拉尼亞互動教學，升級時傷害不再下降的武器、更耐打的建築、福拉尼亞智慧樹、泰拉尼亞地堡、觀戰模式，以及約50%的泰拉尼亞–福拉尼亞平衡。",
+  "news.body": "Telegram 回合通知，以及福拉尼亞在2級和3級更完整的初始基地。",
   "news.all": "檢視完整更新歷史",
   "news.all.href": "docs/historico.zh-TW.txt",
   "lang.eyebrow": "語言",

@@ -1,6 +1,10 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.22 beta
+    Telegram-Benachrichtigungen: Verknüpfe dein Konto in deinem Profil, und der Bot schreibt dir, wenn eine Partie mit anderen Spielern auf dich wartet (neue Runde, nur du fehlst noch oder Partie beendet). Solange du die Partie geöffnet hast, sendet er nichts.
+    Foranea: Beim Start auf Stufe 2 beginnt sie mit 3 × Bienenstock, 1 × Gärtnerei und 2 × Saftknoten; auf Stufe 3 mit 5 × Bienenstock, 1 × Gärtnerei, 1 × Brutkammer und 3 × Saftknoten.
+
 v2026.12.21 beta
     Beta: Axiom Wars ist nicht mehr Alpha, sondern jetzt Beta.
     Tutorial: drei interaktive Lektionen der Foranea (Saft und Wurzeln, Rhizom und Flussnetz, Kampf und Verteidigung), die nur zeigen, was sich von der Terranea unterscheidet.

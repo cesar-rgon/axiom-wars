@@ -284,7 +284,7 @@
   "dl.c2": "Starte das Spiel: Die Serveradresse ist schon eingetragen. Gib deinen Namen ein und erstelle einen Raum oder tritt einem bei.",
   "nav.news": "Neuigkeiten",
   "news.title": "Neuigkeiten",
-  "news.body": "Axiom Wars ist jetzt Beta, interaktives Foranea-Tutorial, waffen, die beim Aufstieg nie Schaden verlieren, widerstandsfähigere Gebäude, der Foranea-Weisheitsbaum, Terranea-Bunker, Zuschauermodus und eine Terranea–Foranea-Balance um 50 %.",
+  "news.body": "Zugbenachrichtigungen per Telegram und umfangreichere Startbasen der Foranea auf den Stufen 2 und 3.",
   "news.all": "Gesamten Verlauf ansehen",
   "news.all.href": "docs/historico.de.txt",
   "lang.eyebrow": "Sprachen",

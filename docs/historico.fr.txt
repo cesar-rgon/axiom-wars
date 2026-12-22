@@ -1,6 +1,10 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.22 beta
+    Notifications Telegram : associez votre compte depuis votre profil et le bot vous écrit quand une partie avec d'autres joueurs vous attend (nouvelle manche, il ne manque que vous ou partie terminée). Il n'envoie rien tant que la partie est ouverte.
+    Foranea : en commençant au niveau 2, elle débute avec 3 Ruches, une Pépinière et 2 Nœuds de sève ; au niveau 3, avec 5 Ruches, une Pépinière, une Chambre de gestation et 3 Nœuds de sève.
+
 v2026.12.21 beta
     Bêta : Axiom Wars n'est plus en alpha et passe en bêta.
     Tutoriel : trois leçons interactives de la Foranea (sève et racines, Rhizome et réseau de flux, combat et défense) qui n'enseignent que ce qui diffère de la Terranea.

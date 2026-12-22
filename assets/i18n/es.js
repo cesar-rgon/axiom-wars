@@ -310,7 +310,7 @@
   "dl.c2": "Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y crea una sala o únete a una.",
   "nav.news": "Novedades",
   "news.title": "Novedades",
-  "news.body": "Axiom Wars pasa a beta, tutorial interactivo de la Foránea, armas que nunca bajan de daño al subir de nivel, edificios más resistentes, árbol de Sabiduría Foráneo, búnkeres Terráneos, modo espectador y balance Terránea–Foránea en torno al 50 %.",
+  "news.body": "Avisos de turno por Telegram y bases iniciales de la Foránea más completas en los niveles 2 y 3.",
   "news.all": "Ver el histórico completo",
   "news.all.href": "docs/historico.es.txt",
   "lang.eyebrow": "Idiomas",

@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Powtórka rundy.</strong> Duża lupa nad starciem z obrażeniami każdego trafienia.",
   "mus.hint": "Przesuń palcem, aby poruszać się po osi czasu →",
   "news.title": "Nowości",
-  "news.body": "Axiom Wars staje się betą, interaktywny samouczek Foranei, broń, która nie traci obrażeń po awansie, wytrzymalsze budynki, drzewo Mądrości Foranea, bunkry Terranea, tryb widza i równowaga Terranea–Foranea około 50 %.",
+  "news.body": "Powiadomienia o turze na Telegramie i pełniejsze bazy startowe Foranei na poziomach 2 i 3.",
   "news.all": "Zobacz pełną historię zmian",
   "news.all.href": "docs/historico.pl.txt",
   "join.eyebrow": "Społeczność",

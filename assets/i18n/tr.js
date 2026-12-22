@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Raunt tekrarı.</strong> Bir çatışmanın üzerinde büyük bir büyüteç ve her vuruşun hasarı.",
   "mus.hint": "Zaman çizgisinde ilerlemek için kaydır →",
   "news.title": "Yenilikler",
-  "news.body": "Axiom Wars beta sürümüne geçti, Foranea için etkileşimli eğitim, seviye atlarken hasarı hiç düşmeyen silahlar, daha dayanıklı binalar, Foranea Bilgelik ağacı, Terranea sığınakları, izleyici modu ve %50 civarında Terranea–Foranea dengesi.",
+  "news.body": "Telegram üzerinden tur bildirimleri ve 2. ile 3. seviyelerde daha kapsamlı Foranea başlangıç üsleri.",
   "news.all": "Tüm değişiklik geçmişini gör",
   "news.all.href": "docs/historico.tr.txt",
   "join.eyebrow": "Topluluk",

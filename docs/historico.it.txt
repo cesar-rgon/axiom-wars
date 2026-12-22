@@ -1,6 +1,10 @@
 CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 (La versione è la data dell'ultima modifica del server o del client.)
 
+v2026.12.22 beta
+    Avvisi su Telegram: collega il tuo account dal profilo e il bot ti scrive quando una partita con altri giocatori ti aspetta (nuovo round, manchi solo tu o partita terminata). Non invia nulla mentre hai la partita aperta.
+    Foranea: iniziando al livello 2 apre con 3 Alveari, un Vivaio e 2 Nodi di linfa; al livello 3, con 5 Alveari, un Vivaio, una Camera di gestazione e 3 Nodi di linfa.
+
 v2026.12.21 beta
     Beta: Axiom Wars non è più alfa e passa alla beta.
     Tutorial: tre lezioni interattive della Foranea (linfa e radici, Rizoma e rete di flusso, combattimento e difesa) che insegnano solo ciò che differisce dalla Terranea.
