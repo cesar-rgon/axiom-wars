@@ -14,6 +14,8 @@ v2026.12.23 beta
     Twoje konto: możesz je usunąć w jego oknie, podając hasło. Dziennik serwera gry nie przechowuje już pełnego adresu IP, a strona ma informacje o prywatności.
     Grupy oddziałów: zapisane przez Ctrl+cyfra pozostają, gdy wyjdziesz z partii i wznowisz ją na tym samym urządzeniu.
     Zapisane partie: jeśli grasz Foraneą, panel pokazuje jej zasoby (Sok, Minerały, Składniki odżywcze, Woda) oraz poziom Drzewa Matki.
+    Discord: gdy aplikacja jest otwarta na komputerze, profil pokazuje, że grasz w Axiom Wars, wraz z turą, rasą i trybem. Można to wyłączyć w ustawieniach.
+    Ustawienia: tytuł nie nakłada się już na opcje podczas przewijania.
 
 v2026.12.22 beta
     Powiadomienia Telegram: połącz konto w swoim profilu, a bot napisze, gdy czeka na ciebie partia z innymi graczami (nowa runda, brakuje tylko ciebie lub partia zakończona). Nic nie wysyła, dopóki masz tę partię otwartą.

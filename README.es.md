@@ -215,6 +215,8 @@ La última versión es **v2026.12.23 beta**.
 - Tu cuenta: puedes eliminarla desde su ventana, con tu contraseña. El registro del servidor del juego ya no guarda la dirección IP completa y la web tiene página de privacidad.
 - Grupos de tropas: los que guardas con Ctrl+número siguen ahí cuando sales de una partida y la continúas en el mismo equipo.
 - Partidas guardadas: si juegas con la Foránea, el panel muestra su Savia, Minerales, Nutrientes y Agua, y el nivel del Árbol Madre.
+- Discord: con su aplicación abierta en el PC, tu perfil muestra que juegas a Axiom Wars, con el turno, tu raza y el modo. Se apaga en Configuración.
+- Configuración: el título ya no se mezcla con las opciones al desplazarte.
 
 ### v2026.12.22 beta
 

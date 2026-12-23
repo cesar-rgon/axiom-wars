@@ -14,6 +14,8 @@ v2026.12.23 beta
     Ton compte : tu peux le supprimer depuis sa fenêtre, avec ton mot de passe. Le journal du serveur de jeu ne garde plus l'adresse IP complète et le site a une page de confidentialité.
     Groupes de troupes : ceux que tu enregistres avec Ctrl+numéro sont toujours là quand tu quittes une partie et la reprends sur le même appareil.
     Parties sauvegardées : si tu joues la Foranea, le panneau affiche ta Sève, tes Minéraux, tes Nutriments et ton Eau, et le niveau de l'Arbre-Mère.
+    Discord : avec l'application ouverte sur ton PC, ton profil montre que tu joues à Axiom Wars, avec le tour, ta race et le mode. Cela se désactive dans la configuration.
+    Configuration : le titre ne se mélange plus aux options quand tu fais défiler.
 
 v2026.12.22 beta
     Notifications Telegram : associez votre compte depuis votre profil et le bot vous écrit quand une partie avec d'autres joueurs vous attend (nouvelle manche, il ne manque que vous ou partie terminée). Il n'envoie rien tant que la partie est ouverte.

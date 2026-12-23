@@ -284,7 +284,7 @@
   "dl.c2": "Lancez le jeu : l'adresse du serveur est déjà remplie. Saisissez votre nom, puis créez un salon ou rejoignez-en un.",
   "nav.news": "Nouveautés",
   "news.title": "Nouveautés",
-  "news.body": "Notifications de tour aussi par e-mail et site propre sur www.axiomwars.es, avec le jeu dans le navigateur et les directs. Messagerie, amis, invitations au salon et votes pour que l'IA remplace un absent ou que quelqu'un prenne la place d'une IA. Onglets Joueurs et Amis, avec connectés et déconnectés. Manches plus fluides et possibilité de supprimer ton compte. Les groupes Ctrl+numéro sont conservés quand tu reprends une partie.",
+  "news.body": "Notifications de tour aussi par e-mail et site propre sur www.axiomwars.es, avec le jeu dans le navigateur et les directs. Messagerie, amis, invitations au salon et votes pour que l'IA remplace un absent ou que quelqu'un prenne la place d'une IA. Onglets Joueurs et Amis, avec connectés et déconnectés. Manches plus fluides et possibilité de supprimer ton compte. Les groupes Ctrl+numéro sont conservés quand tu reprends une partie. Ton profil Discord montre que tu joues.",
   "news.all": "Voir tout l'historique",
   "news.all.href": "docs/historico.fr.txt",
   "lang.eyebrow": "Langues",

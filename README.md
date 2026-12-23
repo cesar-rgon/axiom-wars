@@ -215,6 +215,8 @@ The latest version is **v2026.12.23 beta**.
 - Your account: you can delete it from its window, with your password. The game server's log no longer keeps the full IP address, and the website has a privacy page.
 - Troop groups: the ones you save with Ctrl+number are still there when you leave a match and continue it on the same device.
 - Saved matches: if you play Foranea, the panel shows your Sap, Minerals, Nutrients and Water, and the Mother Tree's level.
+- Discord: with its app open on your PC, your profile shows you are playing Axiom Wars, with the turn, your race and the mode. You can turn it off in Settings.
+- Settings: the title no longer overlaps the options when you scroll.
 
 ### v2026.12.22 beta
 

@@ -14,6 +14,8 @@ v2026.12.23 beta
     Hesabın: penceresinden şifrenle silebilirsin. Oyun sunucusunun kaydı artık tam IP adresini tutmuyor ve sitenin bir gizlilik sayfası var.
     Birlik grupları: Ctrl+sayı ile kaydettiğin gruplar, maçtan çıkıp aynı cihazda devam ettiğinde yerinde kalır.
     Kayıtlı maçlar: Foranea ile oynuyorsan panel kaynaklarını (Özsu, Mineraller, Besinler, Su) ve Ana Ağaç'ın seviyesini gösterir.
+    Discord: uygulaması bilgisayarında açıkken profilin Axiom Wars oynadığını, turu, ırkını ve modu gösterir. Ayarlardan kapatabilirsin.
+    Ayarlar: kaydırırken başlık artık seçeneklerle üst üste binmiyor.
 
 v2026.12.22 beta
     Telegram bildirimleri: hesabını profilinden bağla; diğer oyuncularla bir maç seni beklediğinde (yeni raunt, yalnızca sen kaldın veya maç bitti) bot sana yazar. Maç açıkken hiçbir şey göndermez.

@@ -14,6 +14,8 @@ v2026.12.23 beta
     Sua conta: você pode excluí-la na janela dela, com sua senha. O registro do servidor do jogo não guarda mais o endereço IP completo e o site tem uma página de privacidade.
     Grupos de tropas: os que você salva com Ctrl+número continuam lá quando você sai de uma partida e a retoma no mesmo dispositivo.
     Partidas salvas: se você joga com a Foranea, o painel mostra Seiva, Minerais, Nutrientes e Água, e o nível da Árvore-Mãe.
+    Discord: com o aplicativo aberto no PC, seu perfil mostra que você está jogando Axiom Wars, com o turno, sua raça e o modo. Dá para desativar nas configurações.
+    Configurações: o título não se sobrepõe mais às opções ao rolar.
 
 v2026.12.22 beta
     Avisos pelo Telegram: vincule sua conta no perfil e o bot escreve quando uma partida com outros jogadores estiver esperando por você (nova rodada, só falta você ou partida encerrada). Ele não envia nada enquanto a partida está aberta.
