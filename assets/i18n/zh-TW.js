@@ -284,7 +284,7 @@
   "dl.c2": "開啟遊戲：伺服器位址已經填好。輸入你的名字，然後建立房間或加入一個房間。",
   "nav.news": "新內容",
   "news.title": "新內容",
-  "news.body": "Telegram 和 Discord 回合通知、房間和對局中的 Discord 語音聊天、與盟友共享的樹液網路，以及2級和3級更完整的福拉尼亞初始基地。",
+  "news.body": "回合通知現在也可透過郵件接收，並推出自有網站 www.axiomwars.es，提供瀏覽器版遊戲和直播。",
   "news.all": "檢視完整更新歷史",
   "news.all.href": "docs/historico.zh-TW.txt",
   "lang.eyebrow": "語言",

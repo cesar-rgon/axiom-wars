@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Raunt tekrarı.</strong> Bir çatışmanın üzerinde büyük bir büyüteç ve her vuruşun hasarı.",
   "mus.hint": "Zaman çizgisinde ilerlemek için kaydır →",
   "news.title": "Yenilikler",
-  "news.body": "Telegram ve Discord tur bildirimleri, oda ve maçlarda Discord sesli sohbeti, müttefiklerle paylaşılan özsu ağı ve 2. ve 3. seviyelerde daha dolu Foranea başlangıç üsleri.",
+  "news.body": "Sıra bildirimleri artık e-posta ile de geliyor; tarayıcıda oyun ve canlı yayınlarla kendi sitemiz www.axiomwars.es.",
   "news.all": "Tüm değişiklik geçmişini gör",
   "news.all.href": "docs/historico.tr.txt",
   "join.eyebrow": "Topluluk",

@@ -1,6 +1,10 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.23 beta
+    E-posta bildirimleri: Telegram ve Discord'un yanı sıra sıra bildirimlerini e-posta ile de alabilirsin. Adres bir kodla doğrulanır, her iletide abonelikten çıkma bağlantısı vardır ve bağlantıyı kaldırdığında adres silinir.
+    Yeni web sitesi: Axiom Wars'un artık kendi alan adı var, www.axiomwars.es; tarayıcıda oyun (/webclient) ve canlı yayınlar (/stream) burada. Canlı yayın sohbeti yeniden çalışıyor.
+
 v2026.12.22 beta
     Telegram bildirimleri: hesabını profilinden bağla; diğer oyuncularla bir maç seni beklediğinde (yeni raunt, yalnızca sen kaldın veya maç bitti) bot sana yazar. Maç açıkken hiçbir şey göndermez.
     Foranea: 2. seviyede başlarken 3 Kovan, 1 Fidanlık ve 2 Özsu Düğümü ile; 3. seviyede 5 Kovan, 1 Fidanlık, 1 Gebelik Odası ve 3 Özsu Düğümü ile açılır.

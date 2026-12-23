@@ -1,6 +1,10 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.23 beta
+    Powiadomienia e-mail: oprócz Telegrama i Discorda powiadomienia o turze mogą przychodzić e-mailem. Adres potwierdza się kodem, każda wiadomość ma link do rezygnacji, a po odłączeniu adres jest usuwany.
+    Nowa strona: Axiom Wars ma własną domenę, www.axiomwars.es, z grą w przeglądarce (/webclient) i transmisjami na żywo (/stream). Czat transmisji znów działa.
+
 v2026.12.22 beta
     Powiadomienia Telegram: połącz konto w swoim profilu, a bot napisze, gdy czeka na ciebie partia z innymi graczami (nowa runda, brakuje tylko ciebie lub partia zakończona). Nic nie wysyła, dopóki masz tę partię otwartą.
     Foranea: zaczynając na poziomie 2, ma na start budynki: Ul ×3, Szkółka ×1, Węzeł soku ×2; na poziomie 3: Ul ×5, Szkółka ×1, Komora rozrodcza ×1, Węzeł soku ×3.

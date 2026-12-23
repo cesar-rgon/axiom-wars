@@ -196,10 +196,15 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.22 beta**.
+La última versión es **v2026.12.23 beta**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.23 beta
+
+- Avisos por correo: además de Telegram y Discord, puedes recibir los avisos de turno en tu correo. Se confirma con un código, cada mensaje lleva un enlace para darse de baja y la dirección se borra al desvincularla.
+- Web nueva: Axiom Wars tiene dominio propio, www.axiomwars.es, con el juego en el navegador (/webclient) y los directos (/stream). El chat de los directos vuelve a funcionar.
 
 ### v2026.12.22 beta
 

@@ -196,10 +196,15 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.22 beta**.
+The latest version is **v2026.12.23 beta**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.23 beta
+
+- Email notices: besides Telegram and Discord, you can get the turn notices by email. A code confirms the address, every message has a link to unsubscribe and the address is deleted when you unlink it.
+- New website: Axiom Wars has its own domain, www.axiomwars.es, with the browser game (/webclient) and the live streams (/stream). The live stream chat works again.
 
 ### v2026.12.22 beta
 

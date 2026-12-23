@@ -1,6 +1,10 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.23 beta
+    Notifications par e-mail : en plus de Telegram et Discord, vous pouvez recevoir les notifications de tour par e-mail. Un code confirme l'adresse, chaque message contient un lien de désinscription et l'adresse est supprimée quand vous la dissociez.
+    Nouveau site : Axiom Wars a son propre domaine, www.axiomwars.es, avec le jeu dans le navigateur (/webclient) et les directs (/stream). Le chat des directs fonctionne à nouveau.
+
 v2026.12.22 beta
     Notifications Telegram : associez votre compte depuis votre profil et le bot vous écrit quand une partie avec d'autres joueurs vous attend (nouvelle manche, il ne manque que vous ou partie terminée). Il n'envoie rien tant que la partie est ouverte.
     Foranea : en commençant au niveau 2, elle débute avec 3 Ruches, une Pépinière et 2 Nœuds de sève ; au niveau 3, avec 5 Ruches, une Pépinière, une Chambre de gestation et 3 Nœuds de sève.
