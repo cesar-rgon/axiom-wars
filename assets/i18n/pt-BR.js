@@ -298,6 +298,7 @@
   "cred.sfx": "Efeitos sonoros",
   "cred.helpers": "Analistas colaboradores",
   "cred.testers": "Testadores",
+  "foot.privacy": "Privacidade",
   "foot.text": "Axiom Wars · jogo em desenvolvimento",
   "shots.a20": "Rodada 57: um enxame de Raptors bombardeia o Governo inimigo dentro de uma lupa de combate, com a zona da explosão e o dano de cada disparo",
   "shots.a19": "Mechas trocando fogo dentro de uma lupa de combate: a explosão e os números de dano sobre a visão de toda a ilha",

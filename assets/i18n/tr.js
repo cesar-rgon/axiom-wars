@@ -299,6 +299,7 @@
   "cred.sfx": "Ses efektleri",
   "cred.helpers": "Katkıda bulunan analistler",
   "cred.testers": "Test edenler",
+  "foot.privacy": "Gizlilik",
   "foot.text": "Axiom Wars · geliştirilmekte olan oyun",
   "shots.a20": "Tur 57: Bir Raptor sürüsü savaş merceği içinde düşman Hükümeti bombalıyor; patlama alanı ve her atışın hasarı görünüyor",
   "shots.a19": "Savaş merceği içinde ateş değiştiren Mekalar: tüm adanın görünümü üzerinde patlama ve hasar sayıları",

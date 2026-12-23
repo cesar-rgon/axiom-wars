@@ -299,6 +299,7 @@
   "cred.sfx": "音效",
   "cred.helpers": "協助分析師",
   "cred.testers": "測試員",
+  "foot.privacy": "隱私權",
   "foot.text": "Axiom Wars · 開發中的遊戲",
   "shots.a20": "第57回合:一群猛禽在戰鬥放大鏡中轟炸敵方政府,可見爆炸範圍和每次射擊的傷害",
   "shots.a19": "機甲在戰鬥放大鏡中交火:爆炸與傷害數字疊加在整座島嶼的視圖上",

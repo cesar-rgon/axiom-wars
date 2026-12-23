@@ -299,6 +299,7 @@
   "cred.sfx": "Soundeffekte",
   "cred.helpers": "Mitwirkende Analysten",
   "cred.testers": "Tester",
+  "foot.privacy": "Datenschutz",
   "foot.text": "Axiom Wars · Spiel in Entwicklung",
   "shots.a20": "Runde 57: Ein Schwarm Raptoren bombardiert die gegnerische Regierung in einer Kampflupe, mit Explosionszone und Schaden jedes Schusses",
   "shots.a19": "Mechs im Schusswechsel in einer Kampflupe: die Explosion und die Schadenszahlen über der Ansicht der ganzen Insel",

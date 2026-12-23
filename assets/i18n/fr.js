@@ -299,6 +299,7 @@
   "cred.sfx": "Effets sonores",
   "cred.helpers": "Analystes contributeurs",
   "cred.testers": "Testeurs",
+  "foot.privacy": "Confidentialité",
   "foot.text": "Axiom Wars · jeu en développement",
   "shots.a20": "Ronde 57 : un essaim de Raptors bombarde le Gouvernement ennemi dans une loupe de combat, avec la zone d'explosion et les dégâts de chaque tir",
   "shots.a19": "Des Mécas échangent des tirs dans une loupe de combat : l'explosion et les chiffres de dégâts sur la vue de toute l'île",

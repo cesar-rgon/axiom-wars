@@ -299,6 +299,7 @@
   "cred.sfx": "Effetti sonori",
   "cred.helpers": "Analisti collaboratori",
   "cred.testers": "Tester",
+  "foot.privacy": "Privacy",
   "foot.text": "Axiom Wars · gioco in sviluppo",
   "shots.a20": "Round 57: uno sciame di Raptor bombarda il Governo nemico dentro una lente di combattimento, con la zona dell'esplosione e il danno di ogni colpo",
   "shots.a19": "Mech che si scambiano colpi dentro una lente di combattimento: l'esplosione e le cifre del danno sulla vista dell'intera isola",

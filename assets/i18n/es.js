@@ -331,6 +331,7 @@
   "cred.a.suno": "Logo de Suno",
   "cred.a.gemini": "Logo de Gemini",
   "cred.a.elevenlabs": "Logo de ElevenLabs",
+  "foot.privacy": "Privacidad",
   "foot.text": "Axiom Wars · juego en desarrollo",
   "discord.href": "https://discord.gg/3rsTp3DdGh"
  }

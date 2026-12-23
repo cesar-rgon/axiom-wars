@@ -299,6 +299,7 @@
   "cred.sfx": "Efekty dźwiękowe",
   "cred.helpers": "Analitycy współpracujący",
   "cred.testers": "Testerzy",
+  "foot.privacy": "Prywatność",
   "foot.text": "Axiom Wars · gra w rozwoju",
   "shots.a20": "Runda 57: rój Raptorów bombarduje wrogi Rząd wewnątrz lupy bojowej, widać strefę wybuchu i obrażenia każdego strzału",
   "shots.a19": "Mechy wymieniają ogień w lupie bojowej: wybuch i liczby obrażeń na widoku całej wyspy",
