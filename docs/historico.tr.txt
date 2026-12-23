@@ -4,6 +4,9 @@ AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 v2026.12.23 beta
     E-posta bildirimleri: Telegram ve Discord'un yanı sıra sıra bildirimlerini e-posta ile de alabilirsin. Adres bir kodla doğrulanır, her iletide abonelikten çıkma bağlantısı vardır ve bağlantıyı kaldırdığında adres silinir.
     Yeni web sitesi: Axiom Wars'un artık kendi alan adı var, www.axiomwars.es; tarayıcıda oyun (/webclient) ve canlı yayınlar (/stream) burada. Canlı yayın sohbeti yeniden çalışıyor.
+    Mesaj kutusu, arkadaşlar ve davetler: ana ekrandaki zarf mesajlarını toplar, büyüteç arkadaş olarak eklenecek oyuncuları bulur ve bir odadaki her boş yerin davet için kendi büyüteci vardır. Arkadaşlar çevrimdışı olsa bile yeri alır; diğerleri kabul eder ya da reddeder.
+    Maç içi oylamalar: bir oyuncu bir gündür (düellolarda üç gündür) yoksa diğerleri onun yerine YZ'nin oynamasını oylayabilir; dönünce yerini geri alır. Başlamış bir maçta bir YZ'nin yerini önermek ya da istemek de mümkündür. Herkesin kabul etmesi gerekir.
+    Terranea YZ'si: Eğitim Merkezini daha erken kurar ve birlikleri daha çabuk toplar.
 
 v2026.12.22 beta
     Telegram bildirimleri: hesabını profilinden bağla; diğer oyuncularla bir maç seni beklediğinde (yeni raunt, yalnızca sen kaldın veya maç bitti) bot sana yazar. Maç açıkken hiçbir şey göndermez.

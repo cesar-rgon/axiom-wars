@@ -4,6 +4,9 @@ HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 v2026.12.23 beta
     Notifications par e-mail : en plus de Telegram et Discord, vous pouvez recevoir les notifications de tour par e-mail. Un code confirme l'adresse, chaque message contient un lien de désinscription et l'adresse est supprimée quand vous la dissociez.
     Nouveau site : Axiom Wars a son propre domaine, www.axiomwars.es, avec le jeu dans le navigateur (/webclient) et les directs (/stream). Le chat des directs fonctionne à nouveau.
+    Messagerie, amis et invitations : l'enveloppe de l'écran d'accueil réunit tes messages, la loupe trouve des joueurs à ajouter en amis et chaque place libre d'un salon a sa propre loupe pour inviter. Un ami occupe la place même hors ligne ; les autres acceptent ou refusent.
+    Votes en partie : si un joueur est absent depuis un jour (trois en duel), les autres peuvent voter pour que l'IA joue à sa place ; il retrouve sa place à son retour. On peut aussi proposer ou demander la place d'une IA dans une partie commencée. Tout le monde doit être d'accord.
+    IA Terranea : elle construit plus tôt son Centre d'entraînement et réunit des troupes plus vite.
 
 v2026.12.22 beta
     Notifications Telegram : associez votre compte depuis votre profil et le bot vous écrit quand une partie avec d'autres joueurs vous attend (nouvelle manche, il ne manque que vous ou partie terminée). Il n'envoie rien tant que la partie est ouverte.

@@ -258,7 +258,7 @@
   "mus.t16": "<strong>라운드 리플레이.</strong> 전투 위에 큰 돋보기를 씌우고 타격마다 피해량을 보여 줍니다.",
   "mus.hint": "옆으로 밀어 타임라인을 따라 이동하세요 →",
   "news.title": "새 소식",
-  "news.body": "이메일로도 받는 턴 알림, 브라우저 게임과 라이브 방송이 있는 전용 웹사이트 www.axiomwars.es.",
+  "news.body": "이메일로도 받는 턴 알림, 브라우저 게임과 라이브 방송이 있는 전용 웹사이트 www.axiomwars.es. 메시지함, 친구, 방 초대, 그리고 자리를 비운 사람을 AI가 대신하거나 누군가 AI의 자리를 맡기 위한 투표.",
   "news.all": "전체 변경 기록 보기",
   "news.all.href": "docs/historico.ko.txt",
   "join.eyebrow": "커뮤니티",

@@ -4,6 +4,9 @@
 v2026.12.23 beta
     Benachrichtigungen per E-Mail: Neben Telegram und Discord kannst du die Zugbenachrichtigungen per E-Mail erhalten. Ein Code bestätigt die Adresse, jede Nachricht enthält einen Abmeldelink, und beim Trennen wird die Adresse gelöscht.
     Neue Website: Axiom Wars hat eine eigene Domain, www.axiomwars.es, mit dem Spiel im Browser (/webclient) und den Livestreams (/stream). Der Chat der Livestreams funktioniert wieder.
+    Postfach, Freunde und Einladungen: Der Umschlag auf dem Startbildschirm sammelt deine Nachrichten, mit der Lupe findest du Spieler und fügst sie als Freunde hinzu, und jeder freie Platz in einem Raum hat eine eigene Lupe zum Einladen. Freunde belegen den Platz auch offline; alle anderen nehmen an oder lehnen ab.
+    Abstimmungen in der Partie: Fehlt ein Spieler seit einem Tag (in Duellen seit drei), können die anderen dafür stimmen, dass die KI für ihn spielt; bei der Rückkehr erhält er seinen Platz zurück. In einer laufenden Partie lässt sich auch der Platz einer KI anbieten oder anfragen. Alle müssen zustimmen.
+    Terranea-KI: Sie baut ihr Ausbildungszentrum früher und sammelt schneller Truppen.
 
 v2026.12.22 beta
     Telegram-Benachrichtigungen: Verknüpfe dein Konto in deinem Profil, und der Bot schreibt dir, wenn eine Partie mit anderen Spielern auf dich wartet (neue Runde, nur du fehlst noch oder Partie beendet). Solange du die Partie geöffnet hast, sendet er nichts.

@@ -4,6 +4,9 @@ HISTORIA ZMIAN AXIOM WARS
 v2026.12.23 beta
     Powiadomienia e-mail: oprócz Telegrama i Discorda powiadomienia o turze mogą przychodzić e-mailem. Adres potwierdza się kodem, każda wiadomość ma link do rezygnacji, a po odłączeniu adres jest usuwany.
     Nowa strona: Axiom Wars ma własną domenę, www.axiomwars.es, z grą w przeglądarce (/webclient) i transmisjami na żywo (/stream). Czat transmisji znów działa.
+    Skrzynka, znajomi i zaproszenia: koperta na ekranie głównym zbiera twoje wiadomości, lupa wyszukuje graczy, których można dodać do znajomych, a każde wolne miejsce w pokoju ma własną lupę do zapraszania. Znajomy zajmuje miejsce nawet offline; pozostali przyjmują lub odrzucają zaproszenie.
+    Głosowania w partii: jeśli gracza nie ma od doby (w pojedynkach od trzech), pozostali mogą zagłosować, by grała za niego SI; po powrocie odzyskuje swoje miejsce. W rozpoczętej partii można też zaproponować miejsce SI albo o nie poprosić. Zgodzić muszą się wszyscy.
+    SI Terranea: wcześniej buduje Centrum Szkolenia i szybciej gromadzi oddziały.
 
 v2026.12.22 beta
     Powiadomienia Telegram: połącz konto w swoim profilu, a bot napisze, gdy czeka na ciebie partia z innymi graczami (nowa runda, brakuje tylko ciebie lub partia zakończona). Nic nie wysyła, dopóki masz tę partię otwartą.
