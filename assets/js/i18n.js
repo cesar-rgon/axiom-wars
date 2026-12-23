@@ -52,7 +52,7 @@
     if (sel) sel.value = lang;
     // The browser game opens in the language the visitor picked here.
     var play = document.getElementById('play-web');
-    if (play) play.href = 'https://www.raseconline.es/axiom-wars/?lang=' + encodeURIComponent(lang);
+    if (play) play.href = 'https://www.axiomwars.es/webclient/?lang=' + encodeURIComponent(lang);
     current = lang;
     document.dispatchEvent(new CustomEvent('aw-lang', { detail: lang }));
   }

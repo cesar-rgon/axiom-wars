@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cesar-rgon.github.io/axiom-wars/">Website</a> ·
+  <a href="https://www.axiomwars.es/">Website</a> ·
   <a href="https://discord.gg/2EZAtyqtzW">Discord</a> ·
   <a href="https://github.com/cesar-rgon/axiom-wars/releases/latest">Download</a> ·
   <a href="#units-of-the-terran-faction">Units</a> ·
@@ -125,8 +125,8 @@ Ten units that live off the veil of flow: no sheets yet, and the values may chan
 Every weapon deals full damage only to the armor it was made for, and every troop takes maximum damage from three units and, once the Ground Tower is upgraded (Piercing ammo, Heavy ammo), from one tower as well, so none of them rules. Each arrow leaves the attacker and points at whoever takes 100% damage from that weapon. The border of each node is its armor.
 
 <p align="center">
-  <a href="https://cesar-rgon.github.io/axiom-wars/docs/balance/damage-graph.html"><img src="assets/img/damage-graph-en.webp" alt="Graph of maximum damage between the Terran and Foranea units and buildings: each arrow goes from the attacker to the units that take 100% damage from its weapon, and the node border shows the armor" width="100%"></a>
-  <br><sub>Click the graph to open the <a href="https://cesar-rgon.github.io/axiom-wars/docs/balance/damage-graph.html">interactive version</a>: pick a unit to light up who it beats (or, with “Takes maximum damage from”, who beats it) and fade the rest. Pick a Government level (1, 2 or 3) to see only the attacks available at it: level 1 shows the attacks of Government 1, level 2 adds those of Government 2, and level 3 shows them all.</sub>
+  <a href="https://www.axiomwars.es/docs/balance/damage-graph.html"><img src="assets/img/damage-graph-en.webp" alt="Graph of maximum damage between the Terran and Foranea units and buildings: each arrow goes from the attacker to the units that take 100% damage from its weapon, and the node border shows the armor" width="100%"></a>
+  <br><sub>Click the graph to open the <a href="https://www.axiomwars.es/docs/balance/damage-graph.html">interactive version</a>: pick a unit to light up who it beats (or, with “Takes maximum damage from”, who beats it) and fade the rest. Pick a Government level (1, 2 or 3) to see only the attacks available at it: level 1 shows the attacks of Government 1, level 2 adds those of Government 2, and level 3 shows them all.</sub>
 </p>
 
 | Weapon type | Full damage (100%) to |
@@ -928,7 +928,7 @@ The latest version is **v2026.12.22 beta**.
 This repository hosts the game's website (GitHub Pages) and the client downloads (Releases). The game's code is developed separately.
 
 ```
-index.html          website published at https://cesar-rgon.github.io/axiom-wars/
+index.html          website published at https://www.axiomwars.es/
 assets/img/         logo, units, gallery, museum and credits
 assets/js/i18n.js   language switcher of the website (English is the default)
 assets/i18n/        one file per language: es, fr, it, de, ru, zh, zh-TW, ja, ko, pl, pt-BR, tr

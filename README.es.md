@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cesar-rgon.github.io/axiom-wars/">Web</a> ·
+  <a href="https://www.axiomwars.es/">Web</a> ·
   <a href="https://discord.gg/3rsTp3DdGh">Discord</a> ·
   <a href="https://github.com/cesar-rgon/axiom-wars/releases/latest">Descargar</a> ·
   <a href="docs/unidades/README.md">Unidades</a> ·
@@ -125,8 +125,8 @@ Diez unidades que viven del velo de flujo: aún sin fichas, y los valores pueden
 Cada arma hace todo su daño solo a la armadura para la que fue pensada, y cada tropa recibe daño máximo de tres unidades y, con las mejoras de la Torre de Suelo (Munición perforante y Munición pesada), también de una torre, así que ninguna manda. Cada flecha sale del atacante y apunta a quien recibe el 100 % de daño de esa arma. El borde de cada nodo es su armadura.
 
 <p align="center">
-  <a href="https://cesar-rgon.github.io/axiom-wars/docs/balanceo/grafo-ataques.html"><img src="assets/img/damage-graph-es.webp" alt="Grafo de daño máximo entre las unidades y edificios terráneos y foráneos: cada flecha va del atacante a las unidades que reciben el 100 % de daño de su arma, y el borde del nodo indica la armadura" width="100%"></a>
-  <br><sub>Pulsa el grafo para abrir la <a href="https://cesar-rgon.github.io/axiom-wars/docs/balanceo/grafo-ataques.html">versión interactiva</a>: elige una unidad para resaltar a quién vence (o, con «Recibe daño máximo de», quién la vence) y oscurecer el resto. Elige un nivel de Gobierno (1, 2 o 3) para ver solo los ataques disponibles en él: el nivel 1 muestra los del Gobierno 1, el nivel 2 añade los del Gobierno 2 y el nivel 3 los muestra todos.</sub>
+  <a href="https://www.axiomwars.es/docs/balanceo/grafo-ataques.html"><img src="assets/img/damage-graph-es.webp" alt="Grafo de daño máximo entre las unidades y edificios terráneos y foráneos: cada flecha va del atacante a las unidades que reciben el 100 % de daño de su arma, y el borde del nodo indica la armadura" width="100%"></a>
+  <br><sub>Pulsa el grafo para abrir la <a href="https://www.axiomwars.es/docs/balanceo/grafo-ataques.html">versión interactiva</a>: elige una unidad para resaltar a quién vence (o, con «Recibe daño máximo de», quién la vence) y oscurecer el resto. Elige un nivel de Gobierno (1, 2 o 3) para ver solo los ataques disponibles en él: el nivel 1 muestra los del Gobierno 1, el nivel 2 añade los del Gobierno 2 y el nivel 3 los muestra todos.</sub>
 </p>
 
 | Tipo de arma | Daño completo (100 %) a |
@@ -928,7 +928,7 @@ La última versión es **v2026.12.22 beta**.
 Este repositorio aloja la web del juego (GitHub Pages) y las descargas del cliente (Releases). El código del juego se desarrolla aparte.
 
 ```
-index.html          web publicada en https://cesar-rgon.github.io/axiom-wars/
+index.html          web publicada en https://www.axiomwars.es/
 assets/img/         logo, unidades, galería, museo y créditos
 assets/js/i18n.js   selector de idioma de la web (por defecto, inglés)
 assets/i18n/        un fichero por idioma: es, fr, it, de, ru, zh, zh-TW, ja, ko, pl, pt-BR, tr

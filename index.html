@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Axiom Wars: free sci-fi strategy with simultaneous rounds</title>
-<link rel="canonical" href="https://cesar-rgon.github.io/axiom-wars/">
+<link rel="canonical" href="https://www.axiomwars.es/">
 <meta name="description" content="Axiom Wars: sci-fi strategy with simultaneous rounds. Plan, confirm and watch everyone's orders collide at once. Up to 8 players.">
 <meta property="og:title" content="Axiom Wars: free sci-fi strategy with simultaneous rounds">
 <meta property="og:description" content="Sci-fi strategy with simultaneous rounds. Up to 8 players, in teams or against bots.">
-<meta property="og:image" content="https://cesar-rgon.github.io/axiom-wars/assets/img/og.jpg">
+<meta property="og:image" content="https://www.axiomwars.es/assets/img/og.jpg">
 <meta property="og:type" content="website">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Axiom Wars","url":"https://cesar-rgon.github.io/axiom-wars/",
+{"@context":"https://schema.org","@type":"VideoGame","name":"Axiom Wars","url":"https://www.axiomwars.es/",
  "description":"Sci-fi strategy with simultaneous rounds: everyone gives orders at once and the round resolves all together, under fog of war. Up to 8 players, in teams or against bots.",
  "genre":["Strategy","Turn-based strategy","Science fiction"],"gamePlatform":["Web browser","Windows","macOS","Linux"],"applicationCategory":"Game",
  "operatingSystem":"Windows, macOS, Linux, Web","playMode":["MultiPlayer","SinglePlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":8},
- "inLanguage":["en","es","fr","it","de","ru","zh-Hans","zh-Hant","ja","ko","pl","pt-BR","tr"],"image":"https://cesar-rgon.github.io/axiom-wars/assets/img/og.jpg",
+ "inLanguage":["en","es","fr","it","de","ru","zh-Hans","zh-Hant","ja","ko","pl","pt-BR","tr"],"image":"https://www.axiomwars.es/assets/img/og.jpg",
  "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"rasecfight"}}
 </script>
 <meta name="twitter:card" content="summary_large_image">
@@ -632,7 +632,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <h1 class="hero-h1 sr-only" data-i18n="hero.h1">Nobody waits for their turn.</h1>
       <p class="hero-lede" data-i18n="hero.pitch">Everyone gives orders at once; nobody waits.</p>
       <div class="cta-row">
-        <a class="btn btn-play" id="play-web" href="https://www.raseconline.es/axiom-wars/" target="_blank" rel="noopener">&#9654; <span class="t-pc" data-i18n="hero.play2">Play now, no install</span><span class="t-mob" data-i18n="hero.play2m">Play now from a PC</span></a>
+        <a class="btn btn-play" id="play-web" href="https://www.axiomwars.es/webclient/" target="_blank" rel="noopener">&#9654; <span class="t-pc" data-i18n="hero.play2">Play now, no install</span><span class="t-mob" data-i18n="hero.play2m">Play now from a PC</span></a>
         <a class="btn btn-download" href="#descargas" data-i18n="hero.download">Download</a>
       </div>
       <ul class="chips">
@@ -1492,8 +1492,8 @@ window.addEventListener('message', function (ev) {
 // seconds; a file older than 30 s counts as offline). Video comes from MediaMTX over WHEP (WebRTC).
 // Preview: add ?stream=online or ?stream=offline to the URL to force the state.
 (function () {
-  var STATUS = 'https://www.raseconline.es/axiom-wars/stream-status.json';
-  var WHEP = 'https://www.raseconline.es:8889/rasecfight/whep';
+  var STATUS = 'https://www.axiomwars.es/stream/status.json';
+  var WHEP = 'https://www.axiomwars.es/stream/whep';
   var box = document.getElementById('stream-box'), wrap = document.getElementById('stream-wrap'); if (!box || !wrap) return;
   var video = document.getElementById('sv-video'), msg = document.getElementById('sv-msg');
   var vol = document.getElementById('sv-vol'), muteB = document.getElementById('sv-mute'), muteI = document.getElementById('sv-mute-ico');
@@ -1595,10 +1595,10 @@ window.addEventListener('message', function (ev) {
 </script>
 <script>
 // Live chat (own WebSocket hub on the VPS, see axiomwars-srv/cmd/webchat). It connects only while
-// the stream is ONLINE and disconnects when it ends. Preview locally with ?chat=ws://127.0.0.1:4002
+// the stream is ONLINE and disconnects when it ends. Preview locally with ?chat=ws://127.0.0.1:4005
 (function () {
   var URL_ = (location.search.match(/[?&]chat=([^&]+)/) || [])[1];
-  URL_ = URL_ ? decodeURIComponent(URL_) : 'wss://www.raseconline.es/axiom-wars/chat';
+  URL_ = URL_ ? decodeURIComponent(URL_) : 'wss://www.axiomwars.es/chat';
   var log = document.getElementById('chat-log'), form = document.getElementById('chat-form'), inp = document.getElementById('chat-text');
   var nickB = document.getElementById('chat-nick'), countEl = document.getElementById('chat-count');
   if (!log) return;
