@@ -213,6 +213,8 @@ The latest version is **v2026.12.23 beta**.
 - Performance: rounds with many Foranea buildings and roots run more smoothly, with fewer stutters.
 - Allied AI: in matches it responds again when you ask for help or order a retreat in the chat.
 - Your account: you can delete it from its window, with your password. The game server's log no longer keeps the full IP address, and the website has a privacy page.
+- Troop groups: the ones you save with Ctrl+number are still there when you leave a match and continue it on the same device.
+- Saved matches: if you play Foranea, the panel shows your Sap, Minerals, Nutrients and Water, and the Mother Tree's level.
 
 ### v2026.12.22 beta
 

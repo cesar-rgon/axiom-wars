@@ -12,6 +12,8 @@ v2026.12.23 beta
     Leistung: Runden mit vielen Foranea-Gebäuden und Wurzeln laufen flüssiger und ruckeln weniger.
     Verbündete KI: In Partien reagiert sie wieder, wenn du im Chat um Hilfe bittest oder den Rückzug befiehlst.
     Dein Konto: Du kannst es in seinem Fenster mit deinem Passwort löschen. Das Protokoll des Spielservers speichert nicht mehr die vollständige IP-Adresse, und die Website hat eine Datenschutzseite.
+    Truppengruppen: Mit Strg+Zahl gespeicherte Gruppen bleiben erhalten, wenn du eine Partie verlässt und sie auf demselben Gerät fortsetzt.
+    Gespeicherte Partien: Spielst du die Foranea, zeigt die Übersicht Saft, Mineralien, Nährstoffe und Wasser sowie die Stufe des Mutterbaums.
 
 v2026.12.22 beta
     Telegram-Benachrichtigungen: Verknüpfe dein Konto in deinem Profil, und der Bot schreibt dir, wenn eine Partie mit anderen Spielern auf dich wartet (neue Runde, nur du fehlst noch oder Partie beendet). Solange du die Partie geöffnet hast, sendet er nichts.

@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Raunt tekrarı.</strong> Bir çatışmanın üzerinde büyük bir büyüteç ve her vuruşun hasarı.",
   "mus.hint": "Zaman çizgisinde ilerlemek için kaydır →",
   "news.title": "Yenilikler",
-  "news.body": "Sıra bildirimleri artık e-posta ile de geliyor; tarayıcıda oyun ve canlı yayınlarla kendi sitemiz www.axiomwars.es. Mesaj kutusu, arkadaşlar, oda davetleri ve bulunmayan birinin yerine YZ'nin oynaması ya da birinin YZ'nin yerini alması için oylamalar. Çevrimiçi ve çevrimdışı olanlarla Oyuncular ve Arkadaşlar sekmeleri. Daha akıcı rauntlar ve hesabını silme seçeneği.",
+  "news.body": "Sıra bildirimleri artık e-posta ile de geliyor; tarayıcıda oyun ve canlı yayınlarla kendi sitemiz www.axiomwars.es. Mesaj kutusu, arkadaşlar, oda davetleri ve bulunmayan birinin yerine YZ'nin oynaması ya da birinin YZ'nin yerini alması için oylamalar. Çevrimiçi ve çevrimdışı olanlarla Oyuncular ve Arkadaşlar sekmeleri. Daha akıcı rauntlar ve hesabını silme seçeneği. Ctrl+sayı grupları maça devam ettiğinde korunur.",
   "news.all": "Tüm değişiklik geçmişini gör",
   "news.all.href": "docs/historico.tr.txt",
   "join.eyebrow": "Topluluk",

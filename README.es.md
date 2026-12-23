@@ -213,6 +213,8 @@ La última versión es **v2026.12.23 beta**.
 - Rendimiento: las rondas con muchos edificios y raíces Foráneas se ven más fluidas, con menos tirones.
 - IA aliada: en las partidas vuelve a responder cuando le pides ayuda o le ordenas la retirada por el chat.
 - Tu cuenta: puedes eliminarla desde su ventana, con tu contraseña. El registro del servidor del juego ya no guarda la dirección IP completa y la web tiene página de privacidad.
+- Grupos de tropas: los que guardas con Ctrl+número siguen ahí cuando sales de una partida y la continúas en el mismo equipo.
+- Partidas guardadas: si juegas con la Foránea, el panel muestra su Savia, Minerales, Nutrientes y Agua, y el nivel del Árbol Madre.
 
 ### v2026.12.22 beta
 

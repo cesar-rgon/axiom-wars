@@ -12,6 +12,8 @@ v2026.12.23 beta
     Wydajność: rundy z wieloma budynkami i korzeniami Foranea działają płynniej, z mniejszą liczbą przycięć.
     Sojusznicza SI: w partiach znów reaguje, gdy na czacie prosisz o pomoc lub nakazujesz odwrót.
     Twoje konto: możesz je usunąć w jego oknie, podając hasło. Dziennik serwera gry nie przechowuje już pełnego adresu IP, a strona ma informacje o prywatności.
+    Grupy oddziałów: zapisane przez Ctrl+cyfra pozostają, gdy wyjdziesz z partii i wznowisz ją na tym samym urządzeniu.
+    Zapisane partie: jeśli grasz Foraneą, panel pokazuje jej zasoby (Sok, Minerały, Składniki odżywcze, Woda) oraz poziom Drzewa Matki.
 
 v2026.12.22 beta
     Powiadomienia Telegram: połącz konto w swoim profilu, a bot napisze, gdy czeka na ciebie partia z innymi graczami (nowa runda, brakuje tylko ciebie lub partia zakończona). Nic nie wysyła, dopóki masz tę partię otwartą.

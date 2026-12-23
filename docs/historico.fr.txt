@@ -12,6 +12,8 @@ v2026.12.23 beta
     Performances : les manches avec beaucoup de bâtiments et de racines Foranea sont plus fluides, avec moins de saccades.
     IA alliée : en partie, elle répond de nouveau quand tu demandes de l'aide ou ordonnes la retraite dans le chat.
     Ton compte : tu peux le supprimer depuis sa fenêtre, avec ton mot de passe. Le journal du serveur de jeu ne garde plus l'adresse IP complète et le site a une page de confidentialité.
+    Groupes de troupes : ceux que tu enregistres avec Ctrl+numéro sont toujours là quand tu quittes une partie et la reprends sur le même appareil.
+    Parties sauvegardées : si tu joues la Foranea, le panneau affiche ta Sève, tes Minéraux, tes Nutriments et ton Eau, et le niveau de l'Arbre-Mère.
 
 v2026.12.22 beta
     Notifications Telegram : associez votre compte depuis votre profil et le bot vous écrit quand une partie avec d'autres joueurs vous attend (nouvelle manche, il ne manque que vous ou partie terminée). Il n'envoie rien tant que la partie est ouverte.
