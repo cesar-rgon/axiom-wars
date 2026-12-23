@@ -7,6 +7,8 @@ v2026.12.23 beta
     Caixa de mensagens, amigos e convites: o envelope da tela inicial reúne suas mensagens, a lupa encontra jogadores para adicionar como amigos e cada vaga livre de uma sala tem a própria lupa para convidar. Um amigo ocupa a vaga mesmo desconectado; os demais aceitam ou recusam.
     Votações na partida: se um jogador está ausente há um dia (três nos duelos), os outros podem votar para que a IA jogue por ele; ao voltar, ele recupera o lugar. Também dá para oferecer ou pedir o lugar de uma IA em uma partida já iniciada. Todos precisam concordar.
     IA Terranea: constrói antes o Centro de Treinamento e reúne tropas mais cedo.
+    Lista de jogadores: a aba "Jogadores" mostra todos, primeiro os conectados e com seus amigos na frente; a nova aba "Amigos", só eles. A busca mostra todos os jogadores sem digitar nada e filtra desde a primeira letra.
+    Tutorial: as lições 6, 7, 8, 10 e 17 não ficam mais sem tropas quando a base tem pouco espaço ao redor.
 
 v2026.12.22 beta
     Avisos pelo Telegram: vincule sua conta no perfil e o bot escreve quando uma partida com outros jogadores estiver esperando por você (nova rodada, só falta você ou partida encerrada). Ele não envia nada enquanto a partida está aberta.

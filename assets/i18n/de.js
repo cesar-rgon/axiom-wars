@@ -284,7 +284,7 @@
   "dl.c2": "Starte das Spiel: Die Serveradresse ist schon eingetragen. Gib deinen Namen ein und erstelle einen Raum oder tritt einem bei.",
   "nav.news": "Neuigkeiten",
   "news.title": "Neuigkeiten",
-  "news.body": "Zugbenachrichtigungen auch per E-Mail und eine eigene Website unter www.axiomwars.es mit dem Spiel im Browser und den Livestreams. Postfach, Freunde, Einladungen in den Raum und Abstimmungen, damit die KI für Abwesende spielt oder jemand den Platz einer KI übernimmt.",
+  "news.body": "Zugbenachrichtigungen auch per E-Mail und eine eigene Website unter www.axiomwars.es mit dem Spiel im Browser und den Livestreams. Postfach, Freunde, Einladungen in den Raum und Abstimmungen, damit die KI für Abwesende spielt oder jemand den Platz einer KI übernimmt. Reiter Spieler und Freunde, mit Verbundenen und Abwesenden.",
   "news.all": "Gesamten Verlauf ansehen",
   "news.all.href": "docs/historico.de.txt",
   "lang.eyebrow": "Sprachen",

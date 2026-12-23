@@ -7,6 +7,8 @@ v2026.12.23 beta
     Inbox, friends and invitations: the envelope on the home screen holds your messages, the magnifier finds players to add as friends, and every free slot in a room has its own magnifier to invite someone. A friend takes the seat even while offline; anyone else accepts or declines.
     Votes during a match: if a player has been away for a day (three in duels), the others can vote for the AI to play for them; they get their seat back when they return. You can also offer or ask for an AI's seat in a match already under way. Everyone has to agree.
     Terranea AI: it builds its Training Center sooner and gathers troops earlier.
+    Player list: the "Players" tab shows everyone, those online first and your friends ahead of the rest; the new "Friends" tab shows only them. The search lists all players without typing anything and filters from the first letter.
+    Tutorial: lessons 6, 7, 8, 10 and 17 no longer run without troops when the base has little room around it.
 
 v2026.12.22 beta
     Telegram notices: link your account from your profile and the bot writes to you when a match with other players is waiting (new round, only you are left, or match over). It sends nothing while you have the match open.

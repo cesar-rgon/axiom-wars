@@ -7,6 +7,8 @@ v2026.12.23 beta
     Mesaj kutusu, arkadaşlar ve davetler: ana ekrandaki zarf mesajlarını toplar, büyüteç arkadaş olarak eklenecek oyuncuları bulur ve bir odadaki her boş yerin davet için kendi büyüteci vardır. Arkadaşlar çevrimdışı olsa bile yeri alır; diğerleri kabul eder ya da reddeder.
     Maç içi oylamalar: bir oyuncu bir gündür (düellolarda üç gündür) yoksa diğerleri onun yerine YZ'nin oynamasını oylayabilir; dönünce yerini geri alır. Başlamış bir maçta bir YZ'nin yerini önermek ya da istemek de mümkündür. Herkesin kabul etmesi gerekir.
     Terranea YZ'si: Eğitim Merkezini daha erken kurar ve birlikleri daha çabuk toplar.
+    Oyuncu listesi: "Oyuncular" sekmesi önce çevrimiçi olanları, arkadaşlarını öne alarak herkesi gösterir; yeni "Arkadaşlar" sekmesi yalnızca onları. Arama hiçbir şey yazmadan tüm oyuncuları listeler ve ilk harften itibaren süzer.
+    Eğitim: üssün çevresinde az yer olduğunda 6, 7, 8, 10 ve 17. dersler artık birliksiz kalmaz.
 
 v2026.12.22 beta
     Telegram bildirimleri: hesabını profilinden bağla; diğer oyuncularla bir maç seni beklediğinde (yeni raunt, yalnızca sen kaldın veya maç bitti) bot sana yazar. Maç açıkken hiçbir şey göndermez.

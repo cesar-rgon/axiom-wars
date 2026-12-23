@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Replay da rodada.</strong> Uma lupa grande sobre um combate, com o dano de cada golpe.",
   "mus.hint": "Deslize para percorrer a linha do tempo →",
   "news.title": "Novidades",
-  "news.body": "Avisos de turno também por e-mail e site próprio em www.axiomwars.es, com o jogo no navegador e as transmissões ao vivo. Caixa de mensagens, amigos, convites para a sala e votações para que a IA cubra um ausente ou alguém assuma o lugar de uma IA.",
+  "news.body": "Avisos de turno também por e-mail e site próprio em www.axiomwars.es, com o jogo no navegador e as transmissões ao vivo. Caixa de mensagens, amigos, convites para a sala e votações para que a IA cubra um ausente ou alguém assuma o lugar de uma IA. Abas Jogadores e Amigos, com conectados e desconectados.",
   "news.all": "Ver o histórico completo de mudanças",
   "join.eyebrow": "Comunidade",
   "join.title": "Jogue com a gente",
