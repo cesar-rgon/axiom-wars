@@ -210,6 +210,9 @@ La última versión es **v2026.12.23 beta**.
 - IA Terránea: levanta antes el Centro de entrenamiento y reúne tropas más pronto.
 - Lista de jugadores: la pestaña «Jugadores» muestra a todos, primero los conectados y con tus amigos delante; la nueva pestaña «Amigos», solo a ellos. El buscador enseña a todos los jugadores sin escribir nada y filtra desde la primera letra.
 - Tutorial: las lecciones 6, 7, 8, 10 y 17 ya no se quedan sin tropas cuando la base tiene poco sitio alrededor.
+- Rendimiento: las rondas con muchos edificios y raíces Foráneas se ven más fluidas, con menos tirones.
+- IA aliada: en las partidas vuelve a responder cuando le pides ayuda o le ordenas la retirada por el chat.
+- Tu cuenta: puedes eliminarla desde su ventana, con tu contraseña. El registro del servidor del juego ya no guarda la dirección IP completa y la web tiene página de privacidad.
 
 ### v2026.12.22 beta
 

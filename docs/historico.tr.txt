@@ -9,6 +9,9 @@ v2026.12.23 beta
     Terranea YZ'si: Eğitim Merkezini daha erken kurar ve birlikleri daha çabuk toplar.
     Oyuncu listesi: "Oyuncular" sekmesi önce çevrimiçi olanları, arkadaşlarını öne alarak herkesi gösterir; yeni "Arkadaşlar" sekmesi yalnızca onları. Arama hiçbir şey yazmadan tüm oyuncuları listeler ve ilk harften itibaren süzer.
     Eğitim: üssün çevresinde az yer olduğunda 6, 7, 8, 10 ve 17. dersler artık birliksiz kalmaz.
+    Performans: çok sayıda Foranea binası ve kökü olan rauntlar daha akıcı, takılmalar daha az.
+    Müttefik YZ: maçlarda sohbetten yardım istediğinde ya da geri çekilme emri verdiğinde yeniden karşılık verir.
+    Hesabın: penceresinden şifrenle silebilirsin. Oyun sunucusunun kaydı artık tam IP adresini tutmuyor ve sitenin bir gizlilik sayfası var.
 
 v2026.12.22 beta
     Telegram bildirimleri: hesabını profilinden bağla; diğer oyuncularla bir maç seni beklediğinde (yeni raunt, yalnızca sen kaldın veya maç bitti) bot sana yazar. Maç açıkken hiçbir şey göndermez.

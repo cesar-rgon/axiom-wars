@@ -9,6 +9,9 @@ v2026.12.23 beta
     Terranea AI: it builds its Training Center sooner and gathers troops earlier.
     Player list: the "Players" tab shows everyone, those online first and your friends ahead of the rest; the new "Friends" tab shows only them. The search lists all players without typing anything and filters from the first letter.
     Tutorial: lessons 6, 7, 8, 10 and 17 no longer run without troops when the base has little room around it.
+    Performance: rounds with many Foranea buildings and roots run more smoothly, with fewer stutters.
+    Allied AI: in matches it responds again when you ask for help or order a retreat in the chat.
+    Your account: you can delete it from its window, with your password. The game server's log no longer keeps the full IP address, and the website has a privacy page.
 
 v2026.12.22 beta
     Telegram notices: link your account from your profile and the bot writes to you when a match with other players is waiting (new round, only you are left, or match over). It sends nothing while you have the match open.

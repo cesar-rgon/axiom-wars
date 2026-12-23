@@ -9,6 +9,9 @@ v2026.12.23 beta
     Terranea-KI: Sie baut ihr Ausbildungszentrum früher und sammelt schneller Truppen.
     Spielerliste: Der Reiter „Spieler“ zeigt alle, zuerst die Verbundenen und deine Freunde vorneweg; der neue Reiter „Freunde“ zeigt nur sie. Die Suche listet alle Spieler ohne Eingabe auf und filtert ab dem ersten Buchstaben.
     Tutorial: Die Lektionen 6, 7, 8, 10 und 17 stehen nicht mehr ohne Truppen da, wenn um die Basis wenig Platz ist.
+    Leistung: Runden mit vielen Foranea-Gebäuden und Wurzeln laufen flüssiger und ruckeln weniger.
+    Verbündete KI: In Partien reagiert sie wieder, wenn du im Chat um Hilfe bittest oder den Rückzug befiehlst.
+    Dein Konto: Du kannst es in seinem Fenster mit deinem Passwort löschen. Das Protokoll des Spielservers speichert nicht mehr die vollständige IP-Adresse, und die Website hat eine Datenschutzseite.
 
 v2026.12.22 beta
     Telegram-Benachrichtigungen: Verknüpfe dein Konto in deinem Profil, und der Bot schreibt dir, wenn eine Partie mit anderen Spielern auf dich wartet (neue Runde, nur du fehlst noch oder Partie beendet). Solange du die Partie geöffnet hast, sendet er nichts.

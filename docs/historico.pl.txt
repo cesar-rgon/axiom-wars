@@ -9,6 +9,9 @@ v2026.12.23 beta
     SI Terranea: wcześniej buduje Centrum Szkolenia i szybciej gromadzi oddziały.
     Lista graczy: zakładka „Gracze” pokazuje wszystkich, najpierw połączonych i ze znajomymi na przodzie; nowa zakładka „Znajomi” tylko ich. Wyszukiwarka pokazuje wszystkich graczy bez wpisywania czegokolwiek i filtruje od pierwszej litery.
     Samouczek: lekcje 6, 7, 8, 10 i 17 nie zostają już bez oddziałów, gdy wokół bazy jest mało miejsca.
+    Wydajność: rundy z wieloma budynkami i korzeniami Foranea działają płynniej, z mniejszą liczbą przycięć.
+    Sojusznicza SI: w partiach znów reaguje, gdy na czacie prosisz o pomoc lub nakazujesz odwrót.
+    Twoje konto: możesz je usunąć w jego oknie, podając hasło. Dziennik serwera gry nie przechowuje już pełnego adresu IP, a strona ma informacje o prywatności.
 
 v2026.12.22 beta
     Powiadomienia Telegram: połącz konto w swoim profilu, a bot napisze, gdy czeka na ciebie partia z innymi graczami (nowa runda, brakuje tylko ciebie lub partia zakończona). Nic nie wysyła, dopóki masz tę partię otwartą.

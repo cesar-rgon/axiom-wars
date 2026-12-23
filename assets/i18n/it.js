@@ -284,7 +284,7 @@
   "dl.c2": "Avvia il gioco: l'indirizzo del server è già compilato. Scrivi il tuo nome, poi crea una stanza o unisciti a una.",
   "nav.news": "Novità",
   "news.title": "Novità",
-  "news.body": "Avvisi di turno anche via e-mail e sito proprio su www.axiomwars.es, con il gioco nel browser e le dirette. Messaggi, amici, inviti alla stanza e votazioni perché l'IA sostituisca un assente o qualcuno prenda il posto di un'IA. Schede Giocatori e Amici, con connessi e disconnessi.",
+  "news.body": "Avvisi di turno anche via e-mail e sito proprio su www.axiomwars.es, con il gioco nel browser e le dirette. Messaggi, amici, inviti alla stanza e votazioni perché l'IA sostituisca un assente o qualcuno prenda il posto di un'IA. Schede Giocatori e Amici, con connessi e disconnessi. Round più fluidi e possibilità di eliminare il tuo account.",
   "news.all": "Vedi tutta la cronologia",
   "news.all.href": "docs/historico.it.txt",
   "lang.eyebrow": "Lingue",

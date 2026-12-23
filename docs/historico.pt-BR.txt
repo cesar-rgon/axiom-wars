@@ -9,6 +9,9 @@ v2026.12.23 beta
     IA Terranea: constrói antes o Centro de Treinamento e reúne tropas mais cedo.
     Lista de jogadores: a aba "Jogadores" mostra todos, primeiro os conectados e com seus amigos na frente; a nova aba "Amigos", só eles. A busca mostra todos os jogadores sem digitar nada e filtra desde a primeira letra.
     Tutorial: as lições 6, 7, 8, 10 e 17 não ficam mais sem tropas quando a base tem pouco espaço ao redor.
+    Desempenho: as rodadas com muitas construções e raízes Foranea ficam mais fluidas, com menos travadas.
+    IA aliada: nas partidas ela volta a responder quando você pede ajuda ou ordena a retirada pelo chat.
+    Sua conta: você pode excluí-la na janela dela, com sua senha. O registro do servidor do jogo não guarda mais o endereço IP completo e o site tem uma página de privacidade.
 
 v2026.12.22 beta
     Avisos pelo Telegram: vincule sua conta no perfil e o bot escreve quando uma partida com outros jogadores estiver esperando por você (nova rodada, só falta você ou partida encerrada). Ele não envia nada enquanto a partida está aberta.
