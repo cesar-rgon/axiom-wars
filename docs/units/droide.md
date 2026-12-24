@@ -18,7 +18,7 @@ _New unit · Terran Faction_
 
 ### Fuel
 
-| Fuel / tile | Energía / turno | Water / turn | Satisfaction | Without fuel | Desertion |
+| Fuel / tile | Energy / turn | Water / turn | Satisfaction | Without fuel | Desertion |
 |---|---|---|---|---|---|
 | 1 | 10 | — | — | cannot move | — |
 
@@ -47,7 +47,7 @@ _Not available: The Droid is built at the Launch Pad, which requires Government 
 | | Name | Details |
 |---|---|---|
 | ⚔️ Weapon | _not applicable_ |  |
-| ✨ Active | **Clone** | Cost 2 AP and 200 energy · Cooldown Once every 6 turns · Effect Copies every allied troop in 3x3: decoys with 50% health, 3 turns, no damage and no cupo. 200 energy per troop copied. Range 4. · Purchase 5000 energy |
+| ✨ Active | **Clone** | Cost 2 AP and 200 energy · Cooldown Once every 6 turns · Effect Copies every allied troop in 3x3: decoys with 50% health, 3 turns, no damage and no cupo. 200 energy per troop copied. Range 5. · Purchase 5000 energy |
 | ✨ Active | **Designate Target** | Cost 2 AP and 100 energy · Cooldown Once every 4 turns · Effect Marks an enemy troop or building for 2 turns: your side's attacks deal +30% damage to it. Range 5. · Purchase 2500 energy |
 | ✨ Active | **Smoke Grenades** | Cost 2 AP and 150 energy · Cooldown Once every 5 turns · Effect Throws 3 grenades: one where you aim and two at random within range. Each cloud (5x5) lasts 2 turns: nobody outside sees into it and whoever is inside only sees the adjacent tiles. Range 5. · Purchase 4000 energy |
 | 🛡️ Passive | **Reboot** | Condition Always · Effect -1 turn of cooldown on the weapons and abilities of adjacent allies (minimum 1, does not stack). · Purchase 5000 energy |

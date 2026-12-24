@@ -14,7 +14,7 @@ _Infantry unit · Terran Faction_
 
 | Building | Min. Government | Cost | Time | AP cost | Cap |
 |---|---|---|---|---|---|
-| Training Ctr. | Level 1 | 100 Energy | 1 turn | 1 AP / indiv. | 1 (military) |
+| Training Ctr. | Level 1 | 135 Energy | 1 turn | 1 AP / indiv. | 1 (military) |
 
 ### Upkeep
 
@@ -26,7 +26,7 @@ _Infantry unit · Terran Faction_
 
 | Health (HP) | Max. shield | Shield regen. | Absorption | Target class | Nature |
 |---|---|---|---|---|---|
-| 56 | 29 | +5 / turn | 80% shield | Light | Organic |
+| 86 | 44 | +5 / turn | 80% shield | Light | Organic |
 
 ### Movement and troop
 
@@ -38,7 +38,7 @@ _Infantry unit · Terran Faction_
 
 | | Name | Details |
 |---|---|---|
-| ⚔️ Weapon | **Laser machine gun** | Mode Ground-to-Air · Damage 20 × individual · Type/range Ranged · 5 · Profile AntiLight 100/70/40/40% · Effect Damage by Government level: G1 20 · G2 13 · G3 12. Against aircraft 30% of the shots hit. · Attacks/turn Every turn · AP cost 1 AP per individual · Purchase Included with the unit |
+| ⚔️ Weapon | **Laser machine gun** | Mode Ground-to-Air · Damage 28 × individual · Type/range Ranged · 5 · Profile AntiLight 100/70/40/40% · Effect Against aircraft 30% of the shots hit. · Attacks/turn Every turn · AP cost 1 AP per individual · Purchase Included with the unit |
 | ✨ Active | **Sprint** | Cost 20 energy per individual · Cooldown Once every 3 turns · Effect One more tile of movement this turn with its current AP. · Purchase 1000 energy |
 | 🛡️ Passive | _not applicable_ |  |
 
@@ -46,18 +46,18 @@ _Infantry unit · Terran Faction_
 
 | | Name | Details |
 |---|---|---|
-| ⚔️ Weapon | **Rifle** | Mode Ground-to-Air · Damage 20 × individual · Type/range Ranged · 5 · Profile AntiMedium 70/100/70/70% · Effect Damage by Government level: G2 20 · G3 18. Against aircraft 50% of the shots hit. Precision: half the damage ignores the shield. · Attacks/turn Every turn · AP cost 2 AP per individual · Purchase 2000 energy |
+| ⚔️ Weapon | **Rifle** | Mode Ground-to-Air · Damage 28 × individual · Type/range Ranged · 5 · Profile AntiMedium 70/100/70/70% · Effect Against aircraft 50% of the shots hit. Precision: half the damage ignores the shield. · Attacks/turn Every turn · AP cost 2 AP per individual · Purchase 2000 energy |
 | ✨ Active | **Extra counterattack** | Cost 30 energy per individual · Cooldown Once every 3 turns · Effect This turn the troop counter-attacks a second time, at 25% damage. · Purchase 2500 energy |
-| 🛡️ Passive | **Strength+** | Condition Always · Effect +25 health (75), also for units already created. · Purchase 2500 energy |
+| 🛡️ Passive | **Strength+** | Condition Always · Effect +25 health (111), also for units already created. · Purchase 2500 energy |
 | 🛡️ Passive | **Training+** | Condition Always · Effect +1 own AP per individual for Military and Scientists. · Purchase 2500 energy |
 
 ## Government 3
 
 | | Name | Details |
 |---|---|---|
-| ⚔️ Weapon | **Grenade launcher** | Mode Ground · Damage 30 × individual · Type/range Ranged · 4 · Profile AntiMedium 70/100/70/70% · Attacks/turn Every turn · AP cost 2 AP per individual · Purchase 4000 energy |
+| ⚔️ Weapon | **Grenade launcher** | Mode Ground · Damage 44 × individual · Type/range Ranged · 4 · Profile AntiMedium 70/100/70/70% · Attacks/turn Every turn · AP cost 2 AP per individual · Purchase 4000 energy |
 | ✨ Active | **Camouflage** | Cost 2 AP + 10 energy per individual and turn · Cooldown Every 3 turns after breaking · Effect Invisible until it attacks, runs out of energy or cancels. · Purchase 4000 energy |
-| 🛡️ Passive | **Strength++** | Condition Always · Effect +25 more health (100 in total). · Purchase 5000 energy (requires Strength+) |
+| 🛡️ Passive | **Strength++** | Condition Always · Effect +25 more health (136 in total). · Purchase 5000 energy (requires Strength+) |
 | 🛡️ Passive | **Training++** | Condition Always · Effect Another +1 own AP per individual for Military and Scientists. · Purchase 5000 energy (requires Training+) |
 
 ---

@@ -94,7 +94,7 @@ Nine units, from the mine to the sky. Each sheet covers production, upkeep, defe
 | <img src="assets/img/units/trabajador.png" width="48" alt=""> | [Worker](docs/units/trabajador.md) | Civilian, inside its building | 50 | — | — |
 | <img src="assets/img/units/constructor.png" width="48" alt=""> | [Constructor](docs/units/constructor.md) | Light · civilian | 50 | 50 | 4 |
 | <img src="assets/img/units/explorador.png" width="48" alt=""> | [Explorer](docs/units/explorador.md) | Medium · melee | 88 | 40 | 10 |
-| <img src="assets/img/units/militar.png" width="48" alt=""> | [Military](docs/units/militar.md) | Light · ranged | 56 | 29 | 7 |
+| <img src="assets/img/units/militar.png" width="48" alt=""> | [Military](docs/units/militar.md) | Light · ranged | 86 | 44 | 7 |
 | <img src="assets/img/units/cientifico.png" width="48" alt=""> | [Scientist](docs/units/cientifico.md) | Light · support | 40 | 40 | 5 |
 | <img src="assets/img/units/transporte_apc.png" width="48" alt=""> | [APC Transport](docs/units/transporte_apc.md) | Heavy · transport | 117 | 85 | 6 |
 | <img src="assets/img/units/meca.png" width="48" alt=""> | [Mech](docs/units/meca.md) | Heavy · area | 130 | 89 | 7 |

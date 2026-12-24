@@ -14,7 +14,7 @@ _Nueva unidad · Facción Terránea_
 
 | Edificio | Gobierno mín. | Coste | Tiempo | Coste PA | Cupo |
 |---|---|---|---|---|---|
-| Gobierno | Nivel 2 | 120 En. · 20 Acero | 1 turno | 1 PA / indiv. | 1 (militar) |
+| Gobierno | Nivel 2 | 146 En. · 25 Acero | 1 turno | 1 PA / indiv. | 1 (militar) |
 
 ### Mantenimiento
 

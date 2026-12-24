@@ -14,11 +14,11 @@ _Troop transport vehicle · Terran Faction_
 
 | Building | Min. Government | Cost | Time | AP cost | Cap |
 |---|---|---|---|---|---|
-| Ground Fac. | Level 2 | 213 En. · 51 Steel | 2 turns | 2 AP / indiv. | 2 (military) |
+| Ground Fac. | Level 2 | 158 En. · 38 Steel | 2 turns | 2 AP / indiv. | 2 (military) |
 
 ### Fuel
 
-| Fuel / tile | Energía / turno | Water / turn | Satisfaction | Without fuel | Desertion |
+| Fuel / tile | Energy / turn | Water / turn | Satisfaction | Without fuel | Desertion |
 |---|---|---|---|---|---|
 | 1.5 | 5 | — | — | cannot move | — |
 
@@ -42,7 +42,7 @@ _Not available: The APC Transport is built at the Ground Factory, which requires
 
 | | Name | Details |
 |---|---|---|
-| ⚔️ Weapon | **Turret** | Mode Ground-to-Air · Damage 38 × individual · Type/range Ranged · 5 · Profile AntiMedium 70/100/70/70% · Effect Damage by Government level: G2 38 · G3 53. · Attacks/turn Every turn · AP cost 1 AP per individual · Purchase Included with the unit |
+| ⚔️ Weapon | **Turret** | Mode Ground-to-Air · Damage 38 × individual · Type/range Ranged · 5 · Profile AntiMedium 70/100/70/70% · Effect Damage by Government level: G2 38 · G3 46. · Attacks/turn Every turn · AP cost 1 AP per individual · Purchase Included with the unit |
 | ✨ Active | **Load** | Cost 1 AP per individual boarded · Cooldown Every turn · Effect 6 Light ground individuals: they pay no movement and cannot shoot. If it is destroyed, all of them die. · Purchase 1500 energy (includes Unload) |
 | 🛡️ Passive | **Capacity+** | Condition Always · Effect Increases capacity to 9 individuals. · Purchase 2500 energy |
 | 🛡️ Passive | **Tuned engines+** | Condition Always · Effect +1 own AP per individual for Mechs and APC Transports. · Purchase 2500 energy |

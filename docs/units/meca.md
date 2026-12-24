@@ -14,11 +14,11 @@ _Mechanized assault unit · Terran Faction_
 
 | Building | Min. Government | Cost | Time | AP cost | Cap |
 |---|---|---|---|---|---|
-| Ground Fac. | Level 2 | 298 En. · 68 Steel | 2 turns | 2 AP / indiv. | 2 (military) |
+| Ground Fac. | Level 2 | 227 En. · 52 Steel | 2 turns | 2 AP / indiv. | 2 (military) |
 
 ### Fuel
 
-| Fuel/tile per indiv. | Energía / turno | Water / turn | Satisfaction | Without fuel | Desertion |
+| Fuel/tile per indiv. | Energy / turn | Water / turn | Satisfaction | Without fuel | Desertion |
 |---|---|---|---|---|---|
 | 2 | 10 | — | — | cannot move | — |
 

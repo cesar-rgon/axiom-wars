@@ -14,11 +14,11 @@ _Air unit · Terran Faction_
 
 | Building | Min. Government | Cost | Time | AP cost | Cap |
 |---|---|---|---|---|---|
-| Launch Pad | Level 3 | 500 En. · 120 Steel | 3 turns | 2 AP / indiv. | 3 (military) |
+| Launch Pad | Level 3 | 475 En. · 114 Steel | 3 turns | 2 AP / indiv. | 3 (military) |
 
 ### Fuel
 
-| Fuel/tile per indiv. | Energía / turno | Water / turn | Satisfaction | Without fuel | Desertion |
+| Fuel/tile per indiv. | Energy / turn | Water / turn | Satisfaction | Without fuel | Desertion |
 |---|---|---|---|---|---|
 | 2.5 | 15 | — | — | cannot move | — |
 

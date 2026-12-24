@@ -94,7 +94,7 @@ Nueve unidades, de la mina al cielo. Cada ficha detalla producción, mantenimien
 | <img src="assets/img/units/trabajador.png" width="48" alt=""> | [Trabajador](docs/unidades/trabajador.md) | Civil, en su edificio | 50 | — | — |
 | <img src="assets/img/units/constructor.png" width="48" alt=""> | [Constructor](docs/unidades/constructor.md) | Ligera · civil | 50 | 50 | 4 |
 | <img src="assets/img/units/explorador.png" width="48" alt=""> | [Explorador](docs/unidades/explorador.md) | Media · cuerpo a cuerpo | 88 | 40 | 10 |
-| <img src="assets/img/units/militar.png" width="48" alt=""> | [Militar](docs/unidades/militar.md) | Ligera · a distancia | 56 | 29 | 7 |
+| <img src="assets/img/units/militar.png" width="48" alt=""> | [Militar](docs/unidades/militar.md) | Ligera · a distancia | 86 | 44 | 7 |
 | <img src="assets/img/units/cientifico.png" width="48" alt=""> | [Científico](docs/unidades/cientifico.md) | Ligera · apoyo | 40 | 40 | 5 |
 | <img src="assets/img/units/transporte_apc.png" width="48" alt=""> | [Transporte APC](docs/unidades/transporte_apc.md) | Pesada · transporte | 117 | 85 | 6 |
 | <img src="assets/img/units/meca.png" width="48" alt=""> | [Meca](docs/unidades/meca.md) | Pesada · área | 130 | 89 | 7 |

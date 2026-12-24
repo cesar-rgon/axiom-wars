@@ -47,7 +47,7 @@ _No disponible: El Droide se fabrica en la Lanzadera, que requiere Gobierno nive
 | | Nombre | Detalles |
 |---|---|---|
 | ⚔️ Arma | _no aplica_ |  |
-| ✨ Activa | **Clonar** | Coste 2 PA y 200 energía · Recarga 1 vez cada 6 turnos · Efecto Copia todas las tropas aliadas del 3x3: señuelos con el 50% de vida, 3 turnos, sin daño ni cupo. 200 de energía por tropa copiada. Alcance 4. · Compra 5000 energía |
+| ✨ Activa | **Clonar** | Coste 2 PA y 200 energía · Recarga 1 vez cada 6 turnos · Efecto Copia todas las tropas aliadas del 3x3: señuelos con el 50% de vida, 3 turnos, sin daño ni cupo. 200 de energía por tropa copiada. Alcance 5. · Compra 5000 energía |
 | ✨ Activa | **Designar objetivo** | Coste 2 PA y 100 energía · Recarga 1 vez cada 4 turnos · Efecto Marca una tropa o edificio enemigo durante 2 turnos: los ataques de tu bando le hacen +30% de daño. Alcance 5. · Compra 2500 energía |
 | ✨ Activa | **Granadas de humo** | Coste 2 PA y 150 energía · Recarga 1 vez cada 5 turnos · Efecto Lanza 3 granadas: una donde apuntas y dos al azar dentro del alcance. Cada nube (5x5) dura 2 turnos: nadie ve su interior desde fuera y quien está dentro solo ve las casillas adyacentes. Alcance 5. · Compra 4000 energía |
 | 🛡️ Pasiva | **Reinicio** | Condición Siempre · Efecto -1 turno de enfriamiento en las armas y habilidades de los aliados adyacentes (mínimo 1, no se acumula). · Compra 5000 energía |

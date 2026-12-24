@@ -14,7 +14,7 @@ _Unidad aérea · Facción Terránea_
 
 | Edificio | Gobierno mín. | Coste | Tiempo | Coste PA | Cupo |
 |---|---|---|---|---|---|
-| Lanzadera | Nivel 3 | 500 En. · 120 Acero | 3 turnos | 2 PA / indiv. | 3 (militar) |
+| Lanzadera | Nivel 3 | 475 En. · 114 Acero | 3 turnos | 2 PA / indiv. | 3 (militar) |
 
 ### Combustible
 

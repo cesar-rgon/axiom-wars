@@ -32,7 +32,7 @@ _Construction unit · Terran Faction_
 
 | Movement | Move energy | Blocked by | Vision | Max. troop | AP contributed |
 |---|---|---|---|---|---|
-| 0.8 AP/tile | 5 / tile | Water, Mountain | 4 tiles | 1 / 1 / 1 | 0 |
+| 0.8 AP/tile | 5 / tile | Water, Mountain | 4 tiles | 1 / 1 / 1 | 5 / 6 / 7 / indiv. |
 
 ## Government 1
 
@@ -48,7 +48,7 @@ _Construction unit · Terran Faction_
 |---|---|---|
 | ⚔️ Weapon | _not applicable_ |  |
 | ✨ Active | **Repair** | Cost 1 AP + 25% of the building cost per 25% of health repaired · Cooldown No cooldown · Effect Repairs a building structure (it moves to the site first). From Government level 2. |
-| 🛡️ Passive | **Administration** | Condition Always · Effect +4 common AP every round. · Purchase 2500 energy |
+| 🛡️ Passive | **Administration** | Condition Always · Effect +4 common AP every round. · Purchase 2500 energy (requires Bureaucracy) |
 
 ## Government 3
 
@@ -56,7 +56,7 @@ _Construction unit · Terran Faction_
 |---|---|---|
 | ⚔️ Weapon | _not applicable_ |  |
 | ✨ Active | **Repair+** | Cost 1 AP + 20% of the building cost per 25% of health repaired · Cooldown No cooldown · Effect Repairs a building structure and shield (it moves to the site first). |
-| 🛡️ Passive | **Central planning** | Condition Always · Effect +6 common AP every round. · Purchase 5000 energy |
+| 🛡️ Passive | **Central planning** | Condition Always · Effect +6 common AP every round. · Purchase 5000 energy (requires Administration) |
 
 ---
 

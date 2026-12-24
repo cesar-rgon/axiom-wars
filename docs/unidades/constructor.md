@@ -32,7 +32,7 @@ _Unidad de construcción · Facción Terránea_
 
 | Movimiento | Energía mov. | Bloqueado | Visión | Tropa máx. | PA que aporta |
 |---|---|---|---|---|---|
-| 0,8 PA/casilla | 5 / casilla | Agua, Montaña | 4 casillas | 1 / 1 / 1 | 0 |
+| 0,8 PA/casilla | 5 / casilla | Agua, Montaña | 4 casillas | 1 / 1 / 1 | 5 / 6 / 7 / indiv. |
 
 ## Gobierno 1
 
@@ -48,7 +48,7 @@ _Unidad de construcción · Facción Terránea_
 |---|---|---|
 | ⚔️ Arma | _no aplica_ |  |
 | ✨ Activa | **Reparar** | Coste 1 PA + 25% del coste del edificio por cada 25% de vida reparada · Recarga Sin recarga · Efecto Reparar estructura de edificio (primero se mueve al lugar). Desde Gobierno nivel 2. |
-| 🛡️ Pasiva | **Administración** | Condición Siempre · Efecto +4 PA comunes cada ronda. · Compra 2500 energía |
+| 🛡️ Pasiva | **Administración** | Condición Siempre · Efecto +4 PA comunes cada ronda. · Compra 2500 energía (requiere Burocracia) |
 
 ## Gobierno 3
 
@@ -56,7 +56,7 @@ _Unidad de construcción · Facción Terránea_
 |---|---|---|
 | ⚔️ Arma | _no aplica_ |  |
 | ✨ Activa | **Reparar+** | Coste 1 PA + 20% del coste del edificio por cada 25% de vida reparada · Recarga Sin recarga · Efecto Reparar estructura y escudo de edificio (primero se mueve al lugar). |
-| 🛡️ Pasiva | **Planificación central** | Condición Siempre · Efecto +6 PA comunes cada ronda. · Compra 5000 energía |
+| 🛡️ Pasiva | **Planificación central** | Condición Siempre · Efecto +6 PA comunes cada ronda. · Compra 5000 energía (requiere Administración) |
 
 ---
 

@@ -14,7 +14,7 @@ _Unidad mecanizada de asalto · Facción Terránea_
 
 | Edificio | Gobierno mín. | Coste | Tiempo | Coste PA | Cupo |
 |---|---|---|---|---|---|
-| F. Terrestre | Nivel 2 | 298 En. · 68 Acero | 2 turnos | 2 PA / indiv. | 2 (militar) |
+| F. Terrestre | Nivel 2 | 227 En. · 52 Acero | 2 turnos | 2 PA / indiv. | 2 (militar) |
 
 ### Combustible
 

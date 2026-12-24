@@ -14,11 +14,11 @@ _New unit · Terran Faction_
 
 | Building | Min. Government | Cost | Time | AP cost | Cap |
 |---|---|---|---|---|---|
-| Government | Level 2 | 120 En. · 20 Steel | 1 turn | 1 AP / indiv. | 1 (military) |
+| Government | Level 2 | 146 En. · 25 Steel | 1 turn | 1 AP / indiv. | 1 (military) |
 
 ### Upkeep
 
-| Energy/tile per indiv. | Energía / turno | Water / turn | Satisfaction | Without energy | Desertion |
+| Energy/tile per indiv. | Energy / turn | Water / turn | Satisfaction | Without energy | Desertion |
 |---|---|---|---|---|---|
 | 1 | 2 | — | — | disabled | — |
 

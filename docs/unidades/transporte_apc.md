@@ -14,7 +14,7 @@ _Vehículo de transporte de tropas · Facción Terránea_
 
 | Edificio | Gobierno mín. | Coste | Tiempo | Coste PA | Cupo |
 |---|---|---|---|---|---|
-| F. Terrestre | Nivel 2 | 213 En. · 51 Acero | 2 turnos | 2 PA / indiv. | 2 (militar) |
+| F. Terrestre | Nivel 2 | 158 En. · 38 Acero | 2 turnos | 2 PA / indiv. | 2 (militar) |
 
 ### Combustible
 
@@ -42,7 +42,7 @@ _No disponible: El Transporte APC se fabrica en la Fábrica Terrestre, que requi
 
 | | Nombre | Detalles |
 |---|---|---|
-| ⚔️ Arma | **Torreta** | Modalidad Tierra-Aire · Daño 38 × individuo · Tipo/alcance Distancia · 5 · Perfil AntiMedia 70/100/70/70% · Efecto Daño según Gobierno: G2 38 · G3 53. · Ataques/turno Cada turno · Coste PA 1 PA por individuo · Compra Incluida con la unidad |
+| ⚔️ Arma | **Torreta** | Modalidad Tierra-Aire · Daño 38 × individuo · Tipo/alcance Distancia · 5 · Perfil AntiMedia 70/100/70/70% · Efecto Daño según Gobierno: G2 38 · G3 46. · Ataques/turno Cada turno · Coste PA 1 PA por individuo · Compra Incluida con la unidad |
 | ✨ Activa | **Cargar** | Coste 1 PA por individuo embarcado · Recarga Cada turno · Efecto 6 individuos Ligeros terrestres: no pagan movimiento ni disparan. Si lo destruyen, mueren todos. · Compra 1500 energía (incluye Descargar) |
 | 🛡️ Pasiva | **Capacidad+** | Condición Siempre · Efecto Aumenta la capacidad a 9 individuos. · Compra 2500 energía |
 | 🛡️ Pasiva | **Motores optimizados+** | Condición Siempre · Efecto +1 PA propio por individuo a Mecas y Transportes APC. · Compra 2500 energía |
