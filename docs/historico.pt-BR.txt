@@ -6,6 +6,7 @@ v2026.12.24 beta
     Ícone: o jogo tem ícone próprio na barra de tarefas do Windows e do Linux e no Dock do Mac.
     Natal: de 20 de dezembro a 6 de janeiro neva nas telas iniciais, com luzes, aurora boreal, fogos de artifício no Ano-Novo e a Estrela de Belém no Dia de Reis. Pode ser desativado nas configurações.
     Retirada: quando você a pede, o exército da IA aliada fica na base até você colocar uma marca ou dizer “Pronto” ou “Preciso de ajuda”, por no máximo 10 rodadas. A IA também escolhe melhor os alvos quando enfrenta as duas facções ao mesmo tempo.
+    Atualização automática: ao iniciar, antes do login, o jogo procura uma nova versão, baixa, instala e reinicia sozinho. Com Esc você joga sem atualizar.
 
 v2026.12.23 beta
     Avisos por e-mail: além do Telegram e do Discord, você pode receber os avisos de turno por e-mail. Um código confirma o endereço, cada mensagem traz um link para cancelar e o endereço é apagado quando você o desvincula.

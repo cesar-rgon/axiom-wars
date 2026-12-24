@@ -6,6 +6,7 @@ v2026.12.24 beta
     Symbol: das Spiel hat ein eigenes Symbol in der Taskleiste von Windows und Linux und im Dock des Mac.
     Weihnachten: Vom 20. Dezember bis 6. Januar schneit es auf den Startbildschirmen, mit Lichterkette, Polarlicht, Feuerwerk zu Silvester und dem Stern von Bethlehem zu Dreikönig. In den Einstellungen abschaltbar.
     Rückzug: Wenn du ihn rufst, bleibt die Armee der verbündeten KI zu Hause, bis du eine Markierung setzt oder „Bereit“ oder „Brauche Hilfe“ meldest, höchstens 10 Runden lang. Außerdem wählt die KI ihre Ziele besser, wenn sie gegen beide Fraktionen zugleich spielt.
+    Automatisches Update: Beim Start, noch vor der Anmeldung, sucht das Spiel nach einer neuen Version, lädt sie herunter, installiert sie und startet von selbst neu. Mit Esc spielst du ohne Update.
 
 v2026.12.23 beta
     Benachrichtigungen per E-Mail: Neben Telegram und Discord kannst du die Zugbenachrichtigungen per E-Mail erhalten. Ein Code bestätigt die Adresse, jede Nachricht enthält einen Abmeldelink, und beim Trennen wird die Adresse gelöscht.

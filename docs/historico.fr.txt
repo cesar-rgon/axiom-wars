@@ -6,6 +6,7 @@ v2026.12.24 beta
     Icône : le jeu a sa propre icône dans la barre des tâches de Windows et Linux et dans le Dock du Mac.
     Noël : du 20 décembre au 6 janvier, il neige sur les écrans d'accueil, avec guirlande, aurore boréale, feux d'artifice au Nouvel An et l'étoile de Bethléem à l'Épiphanie. Désactivable dans la configuration.
     Repli : quand vous le demandez, l'armée de l'IA alliée reste à sa base jusqu'à ce que vous placiez un repère ou disiez « Prêt » ou « Besoin d'aide », pendant 10 manches au maximum. L'IA choisit aussi mieux ses cibles quand elle affronte les deux factions à la fois.
+    Mise à jour automatique : au démarrage, avant la connexion, le jeu cherche une nouvelle version, la télécharge, l'installe et redémarre tout seul. Échap permet de jouer sans mettre à jour.
 
 v2026.12.23 beta
     Notifications par e-mail : en plus de Telegram et Discord, vous pouvez recevoir les notifications de tour par e-mail. Un code confirme l'adresse, chaque message contient un lien de désinscription et l'adresse est supprimée quand vous la dissociez.
