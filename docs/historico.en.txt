@@ -1,6 +1,10 @@
 AXIOM WARS CHANGE HISTORY
 (The version is the date of the latest change to the server or the client.)
 
+v2026.12.24 beta
+    Returning to a match: if a round was resolved while you were away, you watch its replay and its report when you come in. The marks your allies placed on the map and your unread chat messages are waiting for you too.
+    Icon: the game has its own icon in the Windows and Linux taskbar and in the Mac Dock.
+
 v2026.12.23 beta
     Email notices: besides Telegram and Discord, you can get the turn notices by email. A code confirms the address, every message has a link to unsubscribe and the address is deleted when you unlink it.
     New website: Axiom Wars has its own domain, www.axiomwars.es, with the browser game (/webclient) and the live streams (/stream). The live stream chat works again.

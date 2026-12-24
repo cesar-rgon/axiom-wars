@@ -196,10 +196,15 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.23 beta**.
+La última versión es **v2026.12.24 beta**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.24 beta
+
+- Volver a una partida: si una ronda se resolvió mientras no estabas, al entrar ves su repetición y su informe. También te esperan las marcas que tus aliados pusieron en el mapa y los mensajes de chat sin leer.
+- Icono: el juego tiene icono propio en la barra de tareas de Windows y Linux y en el Dock de Mac.
 
 ### v2026.12.23 beta
 

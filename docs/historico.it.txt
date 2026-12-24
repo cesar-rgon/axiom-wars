@@ -1,6 +1,10 @@
 CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 (La versione è la data dell'ultima modifica del server o del client.)
 
+v2026.12.24 beta
+    Ritorno in una partita: se un round si è risolto mentre non c'eri, entrando ne vedi la replica e il rapporto. Ti aspettano anche i segnali messi dagli alleati sulla mappa e i messaggi di chat non letti.
+    Icona: il gioco ha una propria icona nella barra delle applicazioni di Windows e Linux e nel Dock del Mac.
+
 v2026.12.23 beta
     Avvisi via e-mail: oltre a Telegram e Discord, puoi ricevere gli avvisi di turno via e-mail. Un codice conferma l'indirizzo, ogni messaggio ha un link per annullare l'iscrizione e l'indirizzo viene eliminato quando lo scolleghi.
     Nuovo sito: Axiom Wars ha un dominio proprio, www.axiomwars.es, con il gioco nel browser (/webclient) e le dirette (/stream). La chat delle dirette funziona di nuovo.

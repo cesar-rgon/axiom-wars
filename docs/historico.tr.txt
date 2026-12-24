@@ -1,6 +1,10 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.24 beta
+    Maça dönüş: sen yokken bir tur sonuçlandıysa, girdiğinde tekrarını ve raporunu görürsün. Müttefiklerinin haritaya koyduğu işaretler ve okunmamış sohbet mesajları da seni bekler.
+    Simge: oyunun Windows ve Linux görev çubuğunda ve Mac Dock'unda kendi simgesi var.
+
 v2026.12.23 beta
     E-posta bildirimleri: Telegram ve Discord'un yanı sıra sıra bildirimlerini e-posta ile de alabilirsin. Adres bir kodla doğrulanır, her iletide abonelikten çıkma bağlantısı vardır ve bağlantıyı kaldırdığında adres silinir.
     Yeni web sitesi: Axiom Wars'un artık kendi alan adı var, www.axiomwars.es; tarayıcıda oyun (/webclient) ve canlı yayınlar (/stream) burada. Canlı yayın sohbeti yeniden çalışıyor.

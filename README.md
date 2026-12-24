@@ -196,10 +196,15 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.23 beta**.
+The latest version is **v2026.12.24 beta**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.24 beta
+
+- Returning to a match: if a round was resolved while you were away, you watch its replay and its report when you come in. The marks your allies placed on the map and your unread chat messages are waiting for you too.
+- Icon: the game has its own icon in the Windows and Linux taskbar and in the Mac Dock.
 
 ### v2026.12.23 beta
 
