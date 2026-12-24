@@ -258,7 +258,7 @@
   "mus.t16": "<strong>Powtórka rundy.</strong> Duża lupa nad starciem z obrażeniami każdego trafienia.",
   "mus.hint": "Przesuń palcem, aby poruszać się po osi czasu →",
   "news.title": "Nowości",
-  "news.body": "Efekty świąteczne na ekranach startowych do 6 stycznia. Po powrocie do rozgrywki widzisz rundę rozstrzygniętą bez ciebie, znaczniki sojuszników i nieprzeczytane wiadomości. Nowa ikona gry. Powiadomienia o turze także e-mailem i własna strona www.axiomwars.es z grą w przeglądarce i transmisjami na żywo. Skrzynka, znajomi, zaproszenia do pokoju i głosowania, by SI zastąpiła nieobecnego lub ktoś zajął miejsce SI. Zakładki Gracze i Znajomi, z połączonymi i niepołączonymi. Płynniejsze rundy i możliwość usunięcia konta. Grupy Ctrl+cyfra pozostają po wznowieniu partii. Twój profil na Discordzie pokazuje, że grasz.",
+  "news.body": "Efekty świąteczne na ekranach startowych do 6 stycznia. Po powrocie do rozgrywki widzisz rundę rozstrzygniętą bez ciebie, znaczniki sojuszników i nieprzeczytane wiadomości. Nowa ikona gry. Powiadomienia o turze także e-mailem i własna strona www.axiomwars.es z grą w przeglądarce i transmisjami na żywo. Skrzynka, znajomi, zaproszenia do pokoju i głosowania, by SI zastąpiła nieobecnego lub ktoś zajął miejsce SI. Zakładki Gracze i Znajomi, z połączonymi i niepołączonymi. Płynniejsze rundy i możliwość usunięcia konta. Grupy Ctrl+cyfra pozostają po wznowieniu partii. Twój profil na Discordzie pokazuje, że grasz. Sojusznicze SI utrzymują odwrót do 10 rund.",
   "news.all": "Zobacz pełną historię zmian",
   "news.all.href": "docs/historico.pl.txt",
   "join.eyebrow": "Społeczność",
