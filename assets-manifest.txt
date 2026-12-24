@@ -1,6 +1,7 @@
 ec952368af39ca50dfc2e0abca3501976e52c3c8	99117	assets/branding/asesora-campo.png
 3cec8b7499602d832267ac5174c2237f4d6429f8	8127	assets/branding/discord.png
 9afdaba6cea0215a16dd5ae67ae81444ba74b1e8	2558	assets/branding/email.png
+0b831a308c851b6678308a386fd491e7a8c709ce	366595	assets/branding/icono.png
 6755fb9b40a8db1183c7afe6faac2d573cff7db3	70028	assets/branding/logo.png
 fbbe962421b7aea1b4322e94116c094f3f91463f	114480	assets/branding/mentor.png
 d91151e08fd42d788229711dbd5e79f77b8bdbf6	9723	assets/branding/telegram.png
