@@ -4,6 +4,7 @@ CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 v2026.12.24 beta
     Ritorno in una partita: se un round si è risolto mentre non c'eri, entrando ne vedi la replica e il rapporto. Ti aspettano anche i segnali messi dagli alleati sulla mappa e i messaggi di chat non letti.
     Icona: il gioco ha una propria icona nella barra delle applicazioni di Windows e Linux e nel Dock del Mac.
+    Natale: dal 20 dicembre al 6 gennaio nevica nelle schermate iniziali, con luci, aurora boreale, fuochi d'artificio a Capodanno e la stella cometa all'Epifania. Si può disattivare nelle impostazioni.
 
 v2026.12.23 beta
     Avvisi via e-mail: oltre a Telegram e Discord, puoi ricevere gli avvisi di turno via e-mail. Un codice conferma l'indirizzo, ogni messaggio ha un link per annullare l'iscrizione e l'indirizzo viene eliminato quando lo scolleghi.

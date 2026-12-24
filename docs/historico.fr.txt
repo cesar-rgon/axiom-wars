@@ -4,6 +4,7 @@ HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 v2026.12.24 beta
     Retour dans une partie : si une manche a été résolue en votre absence, vous voyez sa rediffusion et son rapport en entrant. Les repères placés par vos alliés sur la carte et les messages non lus vous attendent aussi.
     Icône : le jeu a sa propre icône dans la barre des tâches de Windows et Linux et dans le Dock du Mac.
+    Noël : du 20 décembre au 6 janvier, il neige sur les écrans d'accueil, avec guirlande, aurore boréale, feux d'artifice au Nouvel An et l'étoile de Bethléem à l'Épiphanie. Désactivable dans la configuration.
 
 v2026.12.23 beta
     Notifications par e-mail : en plus de Telegram et Discord, vous pouvez recevoir les notifications de tour par e-mail. Un code confirme l'adresse, chaque message contient un lien de désinscription et l'adresse est supprimée quand vous la dissociez.

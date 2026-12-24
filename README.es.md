@@ -205,6 +205,7 @@ La última versión es **v2026.12.24 beta**.
 
 - Volver a una partida: si una ronda se resolvió mientras no estabas, al entrar ves su repetición y su informe. También te esperan las marcas que tus aliados pusieron en el mapa y los mensajes de chat sin leer.
 - Icono: el juego tiene icono propio en la barra de tareas de Windows y Linux y en el Dock de Mac.
+- Navidad: del 20 de diciembre al 6 de enero nieva en las pantallas de inicio, con guirnalda, aurora, fuegos artificiales en Nochevieja y la estrella de Oriente en Reyes. Se puede desactivar en Configuración.
 
 ### v2026.12.23 beta
 

@@ -4,6 +4,7 @@
 v2026.12.24 beta
     Rückkehr in eine Partie: wurde eine Runde in deiner Abwesenheit ausgewertet, siehst du beim Betreten ihre Wiederholung und ihren Bericht. Auch die Markierungen deiner Verbündeten auf der Karte und ungelesene Chatnachrichten warten auf dich.
     Symbol: das Spiel hat ein eigenes Symbol in der Taskleiste von Windows und Linux und im Dock des Mac.
+    Weihnachten: Vom 20. Dezember bis 6. Januar schneit es auf den Startbildschirmen, mit Lichterkette, Polarlicht, Feuerwerk zu Silvester und dem Stern von Bethlehem zu Dreikönig. In den Einstellungen abschaltbar.
 
 v2026.12.23 beta
     Benachrichtigungen per E-Mail: Neben Telegram und Discord kannst du die Zugbenachrichtigungen per E-Mail erhalten. Ein Code bestätigt die Adresse, jede Nachricht enthält einen Abmeldelink, und beim Trennen wird die Adresse gelöscht.

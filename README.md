@@ -205,6 +205,7 @@ The latest version is **v2026.12.24 beta**.
 
 - Returning to a match: if a round was resolved while you were away, you watch its replay and its report when you come in. The marks your allies placed on the map and your unread chat messages are waiting for you too.
 - Icon: the game has its own icon in the Windows and Linux taskbar and in the Mac Dock.
+- Christmas: from 20 December to 6 January it snows on the start screens, with a string of lights, northern lights, fireworks on New Year's Eve and the Star of Bethlehem at Epiphany. You can switch it off in Settings.
 
 ### v2026.12.23 beta
 

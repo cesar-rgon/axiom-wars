@@ -310,7 +310,7 @@
   "dl.c2": "Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y crea una sala o únete a una.",
   "nav.news": "Novedades",
   "news.title": "Novedades",
-  "news.body": "Al volver a una partida ves la ronda que se resolvió sin ti, las marcas de tus aliados y los mensajes sin leer. Icono nuevo del juego. Avisos de turno también por correo y web propia en www.axiomwars.es, con el juego en el navegador y los directos. Buzón de mensajes, amigos, invitaciones a la sala y votaciones para que la IA cubra a un ausente o alguien ocupe el puesto de una IA. Pestañas Jugadores y Amigos, con conectados y desconectados. Rondas más fluidas y opción de eliminar tu cuenta. Los grupos de Ctrl+número se conservan al continuar una partida. Tu perfil de Discord muestra que estás jugando.",
+  "news.body": "Efectos navideños en las pantallas de inicio hasta el 6 de enero. Al volver a una partida ves la ronda que se resolvió sin ti, las marcas de tus aliados y los mensajes sin leer. Icono nuevo del juego. Avisos de turno también por correo y web propia en www.axiomwars.es, con el juego en el navegador y los directos. Buzón de mensajes, amigos, invitaciones a la sala y votaciones para que la IA cubra a un ausente o alguien ocupe el puesto de una IA. Pestañas Jugadores y Amigos, con conectados y desconectados. Rondas más fluidas y opción de eliminar tu cuenta. Los grupos de Ctrl+número se conservan al continuar una partida. Tu perfil de Discord muestra que estás jugando.",
   "news.all": "Ver el histórico completo",
   "news.all.href": "docs/historico.es.txt",
   "lang.eyebrow": "Idiomas",
