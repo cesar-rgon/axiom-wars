@@ -69,7 +69,7 @@
   "mech.bank": "Banka",
   "mech.bankt": "Kaynak takası ve oyun içi birkaç haftada geri ödenen krediler. Sıkışık anlardan kurtulmak için kullanışlı; borç yığarsan tehlikeli.",
   "mech.players": "8 oyuncuya kadar",
-  "mech.playerst": "Herkes herkese ya da takımlar, 4'e 4'e kadar. Boş koltukları evrimsel arama ile planlayan botlar doldurur.",
+  "mech.playerst": "Herkes herkese ya da takımlar, 4'e 4'e kadar. Boş koltukları, iki fraksiyondan herhangi biriyle oynayan yapay zekâ doldurur.",
   "fac.eyebrow": "Terran Cephesi",
   "fac.label": "Fraksiyon",
   "fac.name": "Terran",

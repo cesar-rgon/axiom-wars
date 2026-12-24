@@ -69,7 +69,7 @@
   "mech.bank": "Bank",
   "mech.bankt": "Wymiana zasobów i pożyczki spłacane w ciągu kilku tygodni w grze. Przydatne, by wyjść z opresji; niebezpieczne, jeśli nagromadzisz długi.",
   "mech.players": "Do 8 graczy",
-  "mech.playerst": "Każdy na każdego lub drużyny, do 4 na 4. Puste miejsca zajmują boty, które planują za pomocą wyszukiwania ewolucyjnego.",
+  "mech.playerst": "Każdy na każdego lub drużyny, do 4 na 4. Puste miejsca zajmuje SI, grająca dowolną z dwóch frakcji.",
   "fac.eyebrow": "Frakcja Terran",
   "fac.label": "Frakcja",
   "fac.name": "Terranie",

@@ -68,7 +68,7 @@
   "mech.bank": "Banque",
   "mech.bankt": "Troc de ressources et prêts remboursés en quelques semaines de jeu. Pratique pour se sortir d'un mauvais pas ; dangereux si vous accumulez les dettes.",
   "mech.players": "Jusqu'à 8 joueurs",
-  "mech.playerst": "Chacun pour soi ou par équipes, jusqu'à 4 contre 4. Les places vides sont occupées par des bots qui planifient par recherche évolutionnaire.",
+  "mech.playerst": "Chacun pour soi ou par équipes, jusqu'à 4 contre 4. L'IA occupe les places vides, avec l'une ou l'autre des deux factions.",
   "fac.eyebrow": "Faction terrane",
   "fac.label": "Faction",
   "fac.name": "Terrane",

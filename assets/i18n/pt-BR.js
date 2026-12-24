@@ -69,7 +69,7 @@
   "mech.bank": "Banco",
   "mech.bankt": "Troca de recursos e empréstimos pagos ao longo de algumas semanas do jogo. Útil para sair de apuros; perigoso se você acumular dívidas.",
   "mech.players": "Até 8 jogadores",
-  "mech.playerst": "Todos contra todos ou em equipes, até 4 contra 4. As vagas vazias são ocupadas por robôs que planejam com busca evolutiva.",
+  "mech.playerst": "Todos contra todos ou em equipes, até 4 contra 4. A IA ocupa as vagas vazias, com qualquer uma das duas facções.",
   "fac.eyebrow": "Facção Terrana",
   "fac.label": "Facção",
   "fac.name": "Terrana",

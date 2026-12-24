@@ -68,7 +68,7 @@
   "mech.bank": "Banca",
   "mech.bankt": "Baratto di risorse e prestiti restituiti nell'arco di alcune settimane di gioco. Utile per uscire da un momento difficile; pericoloso se accumuli debiti.",
   "mech.players": "Fino a 8 giocatori",
-  "mech.playerst": "Tutti contro tutti o a squadre, fino a 4 contro 4. I posti vuoti sono occupati da bot che pianificano con la ricerca evolutiva.",
+  "mech.playerst": "Tutti contro tutti o a squadre, fino a 4 contro 4. L'IA occupa i posti vuoti, con una qualsiasi delle due fazioni.",
   "fac.eyebrow": "Fazione Terrana",
   "fac.label": "Fazione",
   "fac.name": "Terrana",

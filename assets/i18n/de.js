@@ -68,7 +68,7 @@
   "mech.bank": "Bank",
   "mech.bankt": "Ressourcentausch und Kredite, die über einige Spielwochen zurückgezahlt werden. Praktisch, um aus der Klemme zu kommen; gefährlich, wenn du Schulden anhäufst.",
   "mech.players": "Bis zu 8 Spieler",
-  "mech.playerst": "Jeder gegen jeden oder in Teams, bis zu 4 gegen 4. Leere Plätze füllen Bots, die mit evolutionärer Suche planen.",
+  "mech.playerst": "Jeder gegen jeden oder in Teams, bis zu 4 gegen 4. Leere Plätze übernimmt die KI, mit jeder der beiden Fraktionen.",
   "fac.eyebrow": "Terranische Fraktion",
   "fac.label": "Fraktion",
   "fac.name": "Terraner",

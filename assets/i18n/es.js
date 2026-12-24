@@ -130,7 +130,7 @@
   "mech.bank": "Banco",
   "mech.bankt": "Trueque de recursos y préstamos a devolver en unas semanas de juego. Útil para salir de un apuro; peligroso si encadenas deudas.",
   "mech.players": "Hasta 8 jugadores",
-  "mech.playerst": "Todos contra todos o por equipos, hasta 4 contra 4. Los huecos se rellenan con bots que planifican con búsqueda evolutiva.",
+  "mech.playerst": "Todos contra todos o por equipos, hasta 4 contra 4. La IA ocupa los huecos, con cualquiera de las dos facciones.",
   "dmg.eyebrow": "Balance",
   "dmg.title": "Balance de daños",
   "dmg.intro": "Cada arma hace todo su daño solo a la armadura para la que fue pensada. Un único grafo muestra las dos facciones: pulsa una unidad para ver a quién vence y quién la vence, y elige un nivel de Gobierno para ver solo los ataques disponibles en él.",
