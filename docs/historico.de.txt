@@ -1,6 +1,13 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.25 beta
+    Partie beenden: Jeder Spieler, auch der Gastgeber, kann eine Partie verlassen, ohne sie für die anderen zu schließen; die KI übernimmt den Platz, und zurück geht es nur per Abstimmung der anderen. Eine gespeicherte Partie zu löschen bewirkt dasselbe. Sind nur noch Abwesende übrig, pausiert die Partie.
+    Spielerliste: Neben einem Spieler, der noch überlegt, steht, wie lange es dauert, bis ihr abstimmen könnt, dass die KI für ihn spielt.
+    Benachrichtigungen: Auch aus der Zugbenachrichtigung per Telegram, Discord oder E-Mail kannst du die Partie mit Bestätigung aufgeben.
+    Flussleinen: Das Foranea-Netz ist kein Gewirr mehr. Liegt ein anderer Knoten zwischen zweien, wird ihre Verbindung nicht gezeichnet, und alle verlaufen unter Gebäuden und Truppen. Zeigst du auf einen Knoten oder wählst ihn aus, leuchten alle seine Verbindungen auf.
+    Texte: Der Kratzer des Fährtenlesers zeigt seinen echten Schaden (34), und die Namen und Beschreibungen des Dornengestrüpps sind übersetzt.
+
 v2026.12.24 beta
     Rückkehr in eine Partie: wurde eine Runde in deiner Abwesenheit ausgewertet, siehst du beim Betreten ihre Wiederholung und ihren Bericht. Auch die Markierungen deiner Verbündeten auf der Karte und ungelesene Chatnachrichten warten auf dich.
     Symbol: das Spiel hat ein eigenes Symbol in der Taskleiste von Windows und Linux und im Dock des Mac.

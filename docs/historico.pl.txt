@@ -1,6 +1,13 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.25 beta
+    Zakończ partię: każdy gracz, także gospodarz, może opuścić partię, nie zamykając jej innym; jego miejsce zajmuje SI, a wrócić można tylko, jeśli pozostali za tym zagłosują. Usunięcie zapisanej partii działa tak samo. Jeśli zostaną sami nieobecni, partia jest wstrzymana.
+    Panel graczy: obok gracza, który jeszcze decyduje, widać, ile zostało do głosowania, by SI zagrała za niego.
+    Powiadomienia: z powiadomienia o turze w Telegramie, Discordzie lub e-mailu możesz też porzucić partię, po potwierdzeniu.
+    Nici przepływu: sieć Foranei nie jest już plątaniną. Jeśli między dwoma węzłami leży inny, ich nić nie jest rysowana, a wszystkie biegną pod budynkami i oddziałami. Wskaż lub zaznacz węzeł, by podświetlić wszystkie jego połączenia.
+    Teksty: Zadrapanie Tropiciela podaje prawdziwe obrażenia (34), a nazwy i opisy Jeżyn są przetłumaczone.
+
 v2026.12.24 beta
     Powrót do rozgrywki: jeśli runda rozstrzygnęła się pod twoją nieobecność, po wejściu zobaczysz jej powtórkę i raport. Czekają też znaczniki sojuszników na mapie i nieprzeczytane wiadomości na czacie.
     Ikona: gra ma własną ikonę na pasku zadań w Windows i Linux oraz w Docku na Macu.

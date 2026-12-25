@@ -1,6 +1,13 @@
 AXIOM WARS CHANGE HISTORY
 (The version is the date of the latest change to the server or the client.)
 
+v2026.12.25 beta
+    End match: any player, the host included, can leave a match without closing it for the others; the AI takes the seat and you only return if the others vote for it. Deleting a saved match does the same. If only absent players are left, the match is paused.
+    Players panel: next to “Deciding...” you see how long until you can vote for the AI to play for someone who is not showing up.
+    Notices: you can also abandon the match from the turn notice on Telegram, Discord or email, with a confirmation.
+    Flow cords: the Foranea network is no longer a tangle. If another node lies between two, their cord is not drawn, and all cords run under buildings and troops. Point at or select a node to light up all its links.
+    Texts: the Tracker's Scratch shows its real damage (34).
+
 v2026.12.24 beta
     Returning to a match: if a round was resolved while you were away, you watch its replay and its report when you come in. The marks your allies placed on the map and your unread chat messages are waiting for you too.
     Icon: the game has its own icon in the Windows and Linux taskbar and in the Mac Dock.

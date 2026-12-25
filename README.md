@@ -196,10 +196,18 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.24 beta**.
+The latest version is **v2026.12.25 beta**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.25 beta
+
+- End match: any player, the host included, can leave a match without closing it for the others; the AI takes the seat and you only return if the others vote for it. Deleting a saved match does the same. If only absent players are left, the match is paused.
+- Players panel: next to “Deciding...” you see how long until you can vote for the AI to play for someone who is not showing up.
+- Notices: you can also abandon the match from the turn notice on Telegram, Discord or email, with a confirmation.
+- Flow cords: the Foranea network is no longer a tangle. If another node lies between two, their cord is not drawn, and all cords run under buildings and troops. Point at or select a node to light up all its links.
+- Texts: the Tracker's Scratch shows its real damage (34).
 
 ### v2026.12.24 beta
 

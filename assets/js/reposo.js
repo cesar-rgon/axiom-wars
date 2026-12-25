@@ -5,6 +5,8 @@
    reposo» (idleanim.json e idleanim_criaturas.json del cliente, embebidos
    abajo). Las coordenadas de las criaturas son fracciones de su arte original
    completo; FRAME dice dónde cae ese cuadro dentro de cada webp recortado.
+   Las tropas Foráneas (2026-12-25) llevan su propio reposo, el «reposo.<tipo>»
+   de foranim.json (foranim_unit.go): más abajo, CFGF y drawForanea.
    Sin JS, con prefers-reduced-motion o si el sprite no carga, queda la
    <img> estática de siempre. Sólo se anima lo que está en pantalla. */
 (function () {
@@ -29,9 +31,10 @@
      con rampa de entrada y salida para empezar y acabar en reposo. */
   function Unit(canvas, img, type) {
     this.c = canvas; this.ctx = canvas.getContext('2d'); this.img = img; this.type = type;
-    this.fx = CFG.unidades[type]; this.r = rng(hash(type + canvas.id));
+    this.fora = Object.prototype.hasOwnProperty.call(CFGF, type); this.fx = this.fora ? CFGF[type] : CFG.unidades[type]; this.r = rng(hash(type + canvas.id));
     this.clock = 0; this.last = 0; this.acting = false; this.nextAt = (PLAY.desfase ? this.r() * PLAY.pausaMax : PLAY.pausaMin);
     this.gStart = 0; this.puffs = []; this.due = []; this.visible = false;
+    this.t0 = 10 + this.r() * 10; /* Foránea: cada tropa a su aire */
   }
   Unit.prototype.step = function (dt) {
     this.clock += dt; var t = this.clock, newG = false;
@@ -79,6 +82,7 @@
     c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill();
   }
   Unit.prototype.draw = function (e) {
+    if (this.fora) { drawForanea(this, e); return; }
     var c = this.ctx, cw = this.c.width, ch = this.c.height, fx = this.fx, i, v;
     var fr = hasFrame(this.type) ? FRAME[this.type] : [0, 0, 1, 1], W = fr[2] * cw, H = fr[3] * ch, X0 = fr[0] * cw, Y0 = fr[1] * ch;
     var p = pose(this.type, fx, e, W, H);
@@ -119,6 +123,73 @@
   };
 
 
+  /* ---- Foránea: port de faComputePose/faDrawPosed (foranim_unit.go) ----
+     Mismos valores que foranim.json. Dos salvedades: la Semilla no tiene reposo
+     propio en el juego y aquí sólo flota; y los puntos del Espinoso (gas y
+     vainas) son los del arte de la web, que está encuadrado de otra forma. */
+  var CFGF = {"semilla":{"flotar":{"altura":0.02,"periodo":2.6},"balanceo":{"grados":1.2,"periodo":3.8}},"brote":{"respirar":{"cantidad":0.03,"periodo":2.4},"copa":{"amplitud":0.02,"zona":0.45,"periodo":2.6}},"espinoso":{"gas":{"x":0.685,"y":0.33,"color":"#d0ff70","color2":"#9be36b","ritmo":3,"tamano":0.05,"vida":1.4,"subida":0.6,"burbujas":"si"},"brillo_vainas":{"color":"#e6ff7a","intens":0.7,"periodo":1.8,"radio":0.07},"respirar":{"cantidad":0.03,"periodo":2}},"rizoma":{"respirar":{"cantidad":0.03,"periodo":2.4}},"rastreador":{"respirar":{"cantidad":0.02,"periodo":2.4},"gesto":{"tipo":"mirar","cada":3,"duracion":1}},"druida":{"flotar":{"altura":0.02,"periodo":2.4},"polen":{"ritmo":2,"color":"#ffe680","tamano":0.025,"vida":1.4}},"oso":{"respirar":{"cantidad":0.02,"periodo":2.4},"gesto":{"tipo":"sacudir","cada":5,"duracion":1}},"tronco":{"copa":{"amplitud":0.03,"zona":0.45,"periodo":3},"hojas":{"ritmo":0.5,"color":"#7fc35a","color2":"#c9a13b","tamano":0.07,"vida":1.6}},"libelula":{"flotar":{"altura":0.04,"periodo":2.6},"aleteo":{"frecuencia":6,"intensidad":0.07,"zona":0.5,"opacidad":0.35}},"polinizador":{"flotar":{"altura":0.03,"periodo":1.8},"aleteo":{"frecuencia":20,"intensidad":0.05,"zona":0.5,"opacidad":0.35},"polen":{"ritmo":4,"color":"#ffe680","tamano":0.025,"vida":1.4}}};
+  var FBASE = 0.97, FSTRIPS = 44;
+  var FTILES = { druida: 2, espinoso: 2, polinizador: 2, tronco: 3 }; /* casillas de lado del cuadro: las partículas se miden en casillas */
+  var FPODS = { espinoso: [[0.29, 0.31], [0.305, 0.26], [0.46, 0.16]] };
+  function frnd(i, s) { var x = Math.sin(i * 127.1 + s * 311.7 + 13.13) * 43758.5453; return x - Math.floor(x); }
+  function wave(t, per) { return Math.sin(TAU * t / Math.max(0.05, per)); }
+  function stream(t, rate, life, fn) { for (var i = Math.max(0, Math.ceil((t - life) * rate)); i <= Math.floor(t * rate); i++) fn(i, t - i / rate); }
+  function leaf(c, x, y, s, rot, col, a) {
+    c.save(); c.translate(x, y); c.rotate(rot); c.globalCompositeOperation = 'source-over'; c.fillStyle = 'rgba(' + rgb(col) + ',' + a + ')';
+    c.beginPath(); c.moveTo(-s, 0); c.quadraticCurveTo(0, -s * 0.62, s, 0); c.quadraticCurveTo(0, s * 0.62, -s, 0); c.fill(); c.restore();
+  }
+  function drawForanea(u, e) {
+    var c = u.ctx, S = u.c.width, t = e.t + u.t0, fx = u.fx, img = u.img, iw = img.naturalWidth, ih = img.naturalHeight, v, i;
+    var p = { dx: 0, dy: 0, rot: 0, sx: 1, sy: 1, flip: 1 }, ts = S / (FTILES[u.type] || 1);
+    if ((v = fx.flotar)) p.dy -= (1 + 0.5 * wave(t, v.periodo)) * v.altura * S;
+    if ((v = fx.balanceo)) p.rot += wave(t, v.periodo) * v.grados * Math.PI / 180;
+    if ((v = fx.respirar)) { var k = wave(t, v.periodo) * v.cantidad; p.sy *= 1 + k; p.sx *= 1 - k * 0.5; }
+    if ((v = fx.gesto)) {
+      var g = (t + 1.3) % v.cada;
+      if (g < v.duracion) {
+        if (v.tipo === 'mirar') { if (g > v.duracion * 0.25 && g < v.duracion * 0.75) p.flip = -1; }
+        else if (v.tipo === 'sacudir') { var q = Math.sin(Math.PI * g / v.duracion); p.dx += Math.sin(g * 45) * q * 0.035 * S; p.rot += Math.sin(g * 38) * q * 3 * Math.PI / 180; }
+      }
+    }
+    c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'source-over'; c.globalAlpha = 1; c.clearRect(0, 0, S, S);
+    /* el cuerpo, girado y estirado sobre los pies */
+    c.save(); c.translate(S / 2 + p.dx, S * FBASE + p.dy); c.rotate(p.rot * p.flip); c.scale(p.flip * p.sx, p.sy); c.translate(-S / 2, -S * FBASE);
+    if ((v = fx.copa)) {
+      var amp = wave(t, v.periodo) * v.amplitud * S, bh = ih / FSTRIPS, dh = S / FSTRIPS;
+      for (i = 0; i < FSTRIPS; i++) {
+        var f = (i + 0.5) / FSTRIPS;
+        c.drawImage(img, 0, i * bh, iw, Math.min(bh + 0.6, ih - i * bh), f < v.zona ? amp * (v.zona - f) / v.zona : 0, i * dh, S, dh * Math.min(bh + 0.6, ih - i * bh) / bh);
+      }
+    } else c.drawImage(img, 0, 0, S, S);
+    if ((v = fx.aleteo)) {
+      var d = (0.5 + 0.5 * Math.sin(t * v.frecuencia * TAU)) * v.intensidad * S;
+      c.globalAlpha = v.opacidad;
+      [-d, d].forEach(function (o) { c.drawImage(img, 0, 0, iw, ih * v.zona, 0, o, S, S * v.zona); });
+    }
+    c.restore();
+    function at(x, y) { var lx = (x - 0.5) * S * p.flip * p.sx, ly = (y - FBASE) * S * p.sy, r = p.rot * p.flip; return [S / 2 + p.dx + lx * Math.cos(r) - ly * Math.sin(r), S * FBASE + p.dy + lx * Math.sin(r) + ly * Math.cos(r)]; }
+    if ((v = fx.brillo_vainas)) (FPODS[u.type] || []).forEach(function (q, j) {
+      var k = 0.55 + 0.45 * Math.sin(TAU * t / v.periodo + j * 1.3), m = at(q[0], q[1]);
+      disc(c, m[0], m[1], v.radio * S * (1 + 0.3 * k) * 1.4, rgb(v.color), v.intens * k, true);
+    });
+    if ((v = fx.hojas)) stream(t, v.ritmo, v.vida, function (i, age) {
+      var pr = age / v.vida, y0 = S * FBASE * (1 - (0.4 + frnd(i, 2) * 0.5)), x = S / 2 + (frnd(i, 1) - 0.5) * S * 0.7;
+      leaf(c, x + Math.sin(age * 4 + i) * ts * 0.12, y0 + pr * (S * FBASE - y0), v.tamano * ts, age * 3 + i, frnd(i, 3) >= 0.5 ? v.color2 : v.color, 1 - Math.max(0, (pr - 0.7) / 0.3));
+    });
+    if ((v = fx.polen)) stream(t, v.ritmo, v.vida, function (i, age) {
+      var pr = age / v.vida, x = S / 2 + (frnd(i, 4) - 0.5) * S * 0.9, y = S * FBASE * (1 - (0.2 + frnd(i, 5) * 0.7));
+      disc(c, x + Math.sin(age * 3 + i) * ts * 0.06, y - pr * ts * 0.45, v.tamano * ts * (1 + frnd(i, 6)), rgb(v.color), (1 - pr) * 0.9, false);
+    });
+    if ((v = fx.gas)) stream(t, v.ritmo, v.vida, function (i, age) {
+      var pr = age / v.vida, m = at(v.x, v.y), a = 1 - pr, r = v.tamano * ts * (0.6 + pr * 1.4), col = rgb(frnd(i, 8) >= 0.5 ? v.color2 : v.color);
+      var x = m[0] + pr * ts * 0.25 + Math.sin(age * 4 + i) * ts * 0.05, y = m[1] - pr * v.subida * ts;
+      if (v.burbujas === 'si' && frnd(i, 9) < 0.35) { c.globalCompositeOperation = 'source-over'; c.strokeStyle = 'rgba(' + col + ',' + a * 0.9 + ')'; c.lineWidth = Math.max(1, ts * 0.012); c.beginPath(); c.arc(x, y, r * 0.7, 0, TAU); c.stroke(); }
+      else disc(c, x, y, r * 1.6, col, a * 0.75, false);
+    });
+    c.globalCompositeOperation = 'source-over';
+  }
+
+
   var units = [], io = null, running = false, lastT = 0, acc = 0;
   function loop(ts) {
     var dt = Math.min(0.1, (ts - lastT) / 1000); lastT = ts; acc += dt;
@@ -154,6 +225,10 @@
   document.querySelectorAll('#faccion .units:not(.compact) .unit img').forEach(function (img) {
     var m = /\/units\/([a-z_]+)\.png/.exec(img.getAttribute('src') || '');
     if (m && CFG.unidades[m[1]]) setup(img, m[1]);
+  });
+  document.querySelectorAll('#faccion-foranea .units:not(.compact) .unit img').forEach(function (img) {
+    var m = /\/units\/([a-z_]+)\.png/.exec(img.getAttribute('src') || '');
+    if (m && Object.prototype.hasOwnProperty.call(CFGF, m[1])) setup(img, m[1]);
   });
   document.querySelectorAll('#criaturas .unit img').forEach(function (img) {
     var m = /\/creatures\/([a-z_]+)\.webp/.exec(img.getAttribute('src') || '');

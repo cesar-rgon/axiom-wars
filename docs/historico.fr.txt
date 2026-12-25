@@ -1,6 +1,13 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.25 beta
+    Terminer la partie : tout joueur, hôte compris, peut quitter une partie sans la fermer pour les autres ; l'IA prend sa place et on ne revient que si les autres votent pour. Supprimer une partie sauvegardée revient au même. S'il ne reste que des absents, la partie est mise en pause.
+    Panneau des joueurs : à côté d'un joueur qui décide encore, on voit le temps restant avant de pouvoir voter pour que l'IA joue à sa place.
+    Avis : depuis l'avis de tour sur Telegram, Discord ou par e-mail, vous pouvez aussi abandonner la partie, avec confirmation.
+    Cordons de flux : le réseau Foranea n'est plus un enchevêtrement. Si un autre nœud se trouve entre deux nœuds, leur cordon n'est pas dessiné, et tous passent sous les bâtiments et les troupes. Pointez ou sélectionnez un nœud pour allumer tous ses liens.
+    Textes : la Griffure du Pisteur indique ses dégâts réels (34), et les noms et descriptions des Ronces sont traduits.
+
 v2026.12.24 beta
     Retour dans une partie : si une manche a été résolue en votre absence, vous voyez sa rediffusion et son rapport en entrant. Les repères placés par vos alliés sur la carte et les messages non lus vous attendent aussi.
     Icône : le jeu a sa propre icône dans la barre des tâches de Windows et Linux et dans le Dock du Mac.

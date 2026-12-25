@@ -1,6 +1,13 @@
 CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 (La versione è la data dell'ultima modifica del server o del client.)
 
+v2026.12.25 beta
+    Termina partita: qualsiasi giocatore, anche l'host, può lasciare una partita senza chiuderla agli altri; l'IA prende il suo posto e si torna solo se gli altri lo votano. Eliminare una partita salvata equivale a questo. Se restano solo assenti, la partita va in pausa.
+    Pannello dei giocatori: accanto a chi sta ancora decidendo si vede quanto manca per poter votare che l'IA giochi al suo posto.
+    Avvisi: dall'avviso di turno su Telegram, Discord o e-mail puoi anche abbandonare la partita, con conferma.
+    Cordoni di flusso: la rete Foranea non è più un groviglio. Se c'è un altro nodo tra due nodi, il loro cordone non si disegna, e tutti passano sotto edifici e truppe. Indicando o selezionando un nodo si accendono tutti i suoi collegamenti.
+    Testi: il Graffio del Segugio indica il suo danno reale (34) e i nomi e le descrizioni dei Rovi sono tradotti.
+
 v2026.12.24 beta
     Ritorno in una partita: se un round si è risolto mentre non c'eri, entrando ne vedi la replica e il rapporto. Ti aspettano anche i segnali messi dagli alleati sulla mappa e i messaggi di chat non letti.
     Icona: il gioco ha una propria icona nella barra delle applicazioni di Windows e Linux e nel Dock del Mac.

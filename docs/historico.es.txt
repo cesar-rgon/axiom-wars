@@ -1,6 +1,13 @@
 HISTÓRICO DE CAMBIOS DE AXIOM WARS
 (La versión es la fecha de la última modificación del servidor o del cliente.)
 
+v2026.12.25 beta
+    Finalizar partida: cualquier jugador, también el anfitrión, puede dejar la partida sin cerrársela a los demás; la IA ocupa su puesto y solo se vuelve si los demás lo votan. Borrar una partida guardada equivale a lo mismo. Si solo quedan jugadores ausentes, la partida se queda en pausa.
+    Panel de jugadores: junto a «Decidiendo...» se ve cuánto falta para poder votar que la IA juegue por quien no aparece.
+    Avisos: desde el aviso de turno de Telegram, Discord o correo también puedes abandonar la partida, con confirmación.
+    Cuerdas de flujo: la red Foránea ya no forma un enramado. Si hay otro nodo entre dos, su cuerda no se dibuja, y todas pasan por debajo de edificios y tropas. Al señalar o seleccionar un nodo se encienden todos sus enlaces.
+    Textos: el Arañazo del Rastreador indica su daño real (34).
+
 v2026.12.24 beta
     Volver a una partida: si una ronda se resolvió mientras no estabas, al entrar ves su repetición y su informe. También te esperan las marcas que tus aliados pusieron en el mapa y los mensajes de chat sin leer.
     Icono: el juego tiene icono propio en la barra de tareas de Windows y Linux y en el Dock de Mac.

@@ -1,6 +1,13 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.25 beta
+    Maçı bitir: ev sahibi dahil her oyuncu, maçı diğerlerine kapatmadan ayrılabilir; yerini yapay zekâ alır ve yalnızca diğerleri oylarsa geri dönülür. Kayıtlı bir maçı silmek de aynı sonucu verir. Yalnızca gelmeyen oyuncular kalırsa maç duraklar.
+    Oyuncu paneli: hâlâ karar veren oyuncunun yanında, yerine yapay zekânın oynaması için oylama yapılabilmesine ne kadar kaldığı görünür.
+    Bildirimler: Telegram, Discord veya e-posta sıra bildiriminden de onaylayarak maçı terk edebilirsin.
+    Akış ipleri: Foranea ağı artık birbirine dolanmıyor. İki düğümün arasında başka bir düğüm varsa ipleri çizilmez ve bütün ipler binaların ve birliklerin altından geçer. Bir düğümü gösterince ya da seçince tüm bağlantıları aydınlanır.
+    Metinler: İzcinin Tırmığı gerçek hasarını (34) gösterir, Çalıların adları ve açıklamaları çevrildi.
+
 v2026.12.24 beta
     Maça dönüş: sen yokken bir tur sonuçlandıysa, girdiğinde tekrarını ve raporunu görürsün. Müttefiklerinin haritaya koyduğu işaretler ve okunmamış sohbet mesajları da seni bekler.
     Simge: oyunun Windows ve Linux görev çubuğunda ve Mac Dock'unda kendi simgesi var.
