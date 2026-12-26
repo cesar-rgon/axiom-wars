@@ -1,6 +1,14 @@
 HISTORIA ZMIAN AXIOM WARS
 (Wersja to data ostatniej zmiany serwera lub klienta.)
 
+v2026.12.26 beta
+    Android: możesz już grać na telefonie lub tablecie (Android 8 lub nowszy, 64 bity). Aplikację pobierzesz ze strony lub z GitHuba, ma własne przyciski i gesty dotykowe i za twoją zgodą sama się aktualizuje.
+    Wydajność: mapa i rundy zaawansowanych partii działają płynniej, także na komputerze.
+    Znajomi: w kartach „Gracze” i „Znajomi” przy każdym graczu jest przycisk, by go dodać, przyjąć jego zaproszenie lub usunąć.
+    Telegram: polecenie /abandon pozwala wybrać jedną z twoich partii i porzucić ją, po potwierdzeniu.
+    Zapisane partie: miejsce gracza, który porzucił partię, widnieje jako „SI” z jego imieniem w nawiasie.
+    Samouczek: lekcję 19 można już ukończyć, w lekcji 20 wróg zawsze się pojawia, a kilka lekcji nie zacina się już po utracie oddziału lub zaznaczenia.
+
 v2026.12.25 beta
     Zakończ partię: każdy gracz, także gospodarz, może opuścić partię, nie zamykając jej innym; jego miejsce zajmuje SI, a wrócić można tylko, jeśli pozostali za tym zagłosują. Usunięcie zapisanej partii działa tak samo. Jeśli zostaną sami nieobecni, partia jest wstrzymana.
     Panel graczy: obok gracza, który jeszcze decyduje, widać, ile zostało do głosowania, by SI zagrała za niego.

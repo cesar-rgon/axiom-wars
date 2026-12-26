@@ -1,6 +1,14 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.26 beta
+    Android : vous pouvez désormais jouer sur téléphone ou tablette (Android 8 ou plus récent, 64 bits). L'application se télécharge depuis le site ou GitHub, a ses propres boutons et gestes tactiles et se met à jour toute seule, avec votre accord.
+    Performances : la carte et les manches des parties avancées sont plus fluides, sur ordinateur aussi.
+    Amis : dans les onglets « Joueurs » et « Amis », chaque joueur a un bouton pour l'ajouter, accepter sa demande ou le retirer.
+    Telegram : avec la commande /abandon, vous choisissez une de vos parties et l'abandonnez, avec confirmation.
+    Parties sauvegardées : la place de celui qui a abandonné la partie apparaît comme « IA » avec son nom entre parenthèses.
+    Tutoriel : la leçon 19 peut maintenant être terminée, l'ennemi apparaît toujours dans la 20 et plusieurs leçons ne se bloquent plus si vous perdez une troupe ou la sélection.
+
 v2026.12.25 beta
     Terminer la partie : tout joueur, hôte compris, peut quitter une partie sans la fermer pour les autres ; l'IA prend sa place et on ne revient que si les autres votent pour. Supprimer une partie sauvegardée revient au même. S'il ne reste que des absents, la partie est mise en pause.
     Panneau des joueurs : à côté d'un joueur qui décide encore, on voit le temps restant avant de pouvoir voter pour que l'IA joue à sa place.

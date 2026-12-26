@@ -1,6 +1,14 @@
 AXIOM WARS CHANGE HISTORY
 (The version is the date of the latest change to the server or the client.)
 
+v2026.12.26 beta
+    Android: you can now play on your phone or tablet (Android 8 or later, 64-bit). The app is downloaded from the website or GitHub, has its own touch buttons and gestures, and updates itself with your permission.
+    Performance: the map and the rounds of advanced matches run more smoothly, on computers too.
+    Friends: in the “Players” and “Friends” tabs, each player has a button to add them, accept their request or remove them.
+    Telegram: the /abandon command lets you pick one of your matches and abandon it, with a confirmation.
+    Saved matches: the seat of someone who abandoned the match is shown as “AI” with their name in brackets.
+    Tutorial: lesson 19 can be finished now, the enemy always appears in lesson 20, and several lessons no longer get stuck if you lose a troop or the selection.
+
 v2026.12.25 beta
     End match: any player, the host included, can leave a match without closing it for the others; the AI takes the seat and you only return if the others vote for it. Deleting a saved match does the same. If only absent players are left, the match is paused.
     Players panel: next to “Deciding...” you see how long until you can vote for the AI to play for someone who is not showing up.

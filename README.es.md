@@ -170,7 +170,7 @@ Criaturas neutrales que no pertenecen a ningún jugador. Las dóciles deambulan 
 
 ## Descargar y jugar
 
-Descarga el paquete de tu sistema desde la [última release](https://github.com/cesar-rgon/axiom-wars/releases/latest). Lleva solo el programa, sin los ficheros del juego (la carpeta `assets`, unos 190 MB): la primera vez que abras el juego los descarga él solo, y en cada versión nueva solo lo que cambia.
+Descarga el paquete de tu sistema desde la [última release](https://github.com/cesar-rgon/axiom-wars/releases/latest). Lleva solo el programa, sin los ficheros del juego (la carpeta `assets`, unos 230 MB): la primera vez que abras el juego los descarga él solo, y en cada versión nueva solo lo que cambia.
 
 **Windows**
 
@@ -190,16 +190,31 @@ Descarga el paquete de tu sistema desde la [última release](https://github.com/
 2. Descomprímelo en una terminal: `tar -xzf ~/Downloads/AxiomWars-Linux-x64.tar.gz` (cambia la ruta si tu carpeta de descargas tiene otro nombre). No hay nada que desbloquear.
 3. Ejecuta `~/Downloads/AxiomWars/AxiomWars`.
 
-Después, abre **AxiomWars.exe** (Windows) o **AxiomWars** (Linux/Mac) dentro de la carpeta `AxiomWars`.
+**Android (móvil y tableta)**
+
+1. Descarga [`AxiomWars-Android.apk`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Android.apk) desde el móvil o la tableta. Hace falta Android 8 o posterior y un procesador de 64 bits.
+2. Ábrelo. La primera vez, Android te pedirá permitir que el navegador instale aplicaciones: acéptalo y pulsa «Instalar».
+3. Abre Axiom Wars. La primera vez descarga los ficheros del juego (mejor con wifi). Cuando haya una versión nueva, el propio juego te ofrecerá instalarla.
+
+En el ordenador, después, abre **AxiomWars.exe** (Windows) o **AxiomWars** (Linux/Mac) dentro de la carpeta `AxiomWars`.
 
 Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y crea una sala o únete a una.
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.25 beta**.
+La última versión es **v2026.12.26 beta**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.26 beta
+
+- Android: ya puedes jugar desde el móvil o la tableta (Android 8 o posterior, 64 bits). La aplicación se descarga desde la web o GitHub, tiene botones y gestos propios para la pantalla táctil y se actualiza sola, con tu permiso.
+- Rendimiento: el mapa y las rondas de las partidas avanzadas se mueven con más fluidez, también en el ordenador.
+- Amigos: en las pestañas «Jugadores» y «Amigos», cada jugador tiene un botón para agregarlo, aceptar su solicitud o quitarlo.
+- Telegram: con la orden /abandonar eliges una de tus partidas y la abandonas, con confirmación.
+- Partidas guardadas: el puesto de quien abandonó la partida aparece como «IA» con su nombre entre paréntesis.
+- Tutorial: la lección 19 ya se puede terminar, en la 20 siempre aparece el enemigo y varias lecciones no se atascan si pierdes una tropa o la selección.
 
 ### v2026.12.25 beta
 
@@ -972,4 +987,4 @@ docs/balance/       el mismo grafo en inglés
 tools/make_logo.py  recorta el logo original a PNG transparente
 ```
 
-Cada release contiene sólo los binarios del cliente para Windows, Linux y Mac (Apple Silicon e Intel); el servidor no se distribuye.
+Cada release contiene sólo los binarios del cliente para Windows, Linux, Mac (Apple Silicon e Intel) y Android; el servidor no se distribuye.

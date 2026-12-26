@@ -170,7 +170,7 @@ Neutral creatures that belong to no player. The docile ones wander their own hab
 
 ## Download and play
 
-Download the package for your system from the [latest release](https://github.com/cesar-rgon/axiom-wars/releases/latest). It carries only the program, without the game files (the `assets` folder, about 190 MB): the first time you open the game it downloads them by itself, and on each new version only what changes.
+Download the package for your system from the [latest release](https://github.com/cesar-rgon/axiom-wars/releases/latest). It carries only the program, without the game files (the `assets` folder, about 230 MB): the first time you open the game it downloads them by itself, and on each new version only what changes.
 
 **Windows**
 
@@ -190,16 +190,31 @@ Download the package for your system from the [latest release](https://github.co
 2. Extract it in a terminal: `tar -xzf ~/Downloads/AxiomWars-Linux-x64.tar.gz` (change the path if your downloads folder has another name). There is nothing to unblock.
 3. Run `~/Downloads/AxiomWars/AxiomWars`.
 
-Later, open **AxiomWars.exe** (Windows) or **AxiomWars** (Linux/Mac) inside the `AxiomWars` folder.
+**Android (phone and tablet)**
+
+1. Download [`AxiomWars-Android.apk`](https://github.com/cesar-rgon/axiom-wars/releases/latest/download/AxiomWars-Android.apk) on your phone or tablet. You need Android 8 or later and a 64-bit processor.
+2. Open it. The first time, Android asks you to let the browser install apps: allow it and press "Install".
+3. Open Axiom Wars. The first time it downloads the game files (better on Wi-Fi). When there is a new version, the game itself offers to install it.
+
+On a computer, later, open **AxiomWars.exe** (Windows) or **AxiomWars** (Linux/Mac) inside the `AxiomWars` folder.
 
 Open the game: the server address is already filled in. Type your name, then create a lobby or join one.
 
 ## Change history
 
-The latest version is **v2026.12.25 beta**.
+The latest version is **v2026.12.26 beta**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.26 beta
+
+- Android: you can now play on your phone or tablet (Android 8 or later, 64-bit). The app is downloaded from the website or GitHub, has its own touch buttons and gestures, and updates itself with your permission.
+- Performance: the map and the rounds of advanced matches run more smoothly, on computers too.
+- Friends: in the “Players” and “Friends” tabs, each player has a button to add them, accept their request or remove them.
+- Telegram: the /abandon command lets you pick one of your matches and abandon it, with a confirmation.
+- Saved matches: the seat of someone who abandoned the match is shown as “AI” with their name in brackets.
+- Tutorial: lesson 19 can be finished now, the enemy always appears in lesson 20, and several lessons no longer get stuck if you lose a troop or the selection.
 
 ### v2026.12.25 beta
 
@@ -972,4 +987,4 @@ docs/balanceo/      the same graph in Spanish
 tools/make_logo.py  cuts the original logo out to a transparent PNG
 ```
 
-Each release contains only the client binaries for Windows, Linux and Mac (Apple Silicon and Intel); the server is not distributed.
+Each release contains only the client binaries for Windows, Linux, Mac (Apple Silicon and Intel) and Android; the server is not distributed.
