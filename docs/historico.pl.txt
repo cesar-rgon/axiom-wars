@@ -8,6 +8,9 @@ v2026.12.26 beta
     Telegram: polecenie /abandon pozwala wybrać jedną z twoich partii i porzucić ją, po potwierdzeniu.
     Zapisane partie: miejsce gracza, który porzucił partię, widnieje jako „SI” z jego imieniem w nawiasie.
     Samouczek: lekcję 19 można już ukończyć, w lekcji 20 wróg zawsze się pojawia, a kilka lekcji nie zacina się już po utracie oddziału lub zaznaczenia.
+    Nazwy partii: każda partia nazywa się tak samo w zapisach, powtórkach i powiadomieniach, na przykład „Mecz gracza Lucía #3”: czyja jest i która z kolei.
+    Czat: możesz pisać do graczy, którzy są offline, a przeczytają to po połączeniu, zarówno szepty, jak i wiadomości do wszystkich. Wiadomości sprzed dzisiaj mają datę.
+    Pole czatu: ma dwa wiersze, a długi tekst przewija się w środku i nie wychodzi poza nie.
 
 v2026.12.25 beta
     Zakończ partię: każdy gracz, także gospodarz, może opuścić partię, nie zamykając jej innym; jego miejsce zajmuje SI, a wrócić można tylko, jeśli pozostali za tym zagłosują. Usunięcie zapisanej partii działa tak samo. Jeśli zostaną sami nieobecni, partia jest wstrzymana.

@@ -215,6 +215,9 @@ The latest version is **v2026.12.26 beta**.
 - Telegram: the /abandon command lets you pick one of your matches and abandon it, with a confirmation.
 - Saved matches: the seat of someone who abandoned the match is shown as “AI” with their name in brackets.
 - Tutorial: lesson 19 can be finished now, the enemy always appears in lesson 20, and several lessons no longer get stuck if you lose a troop or the selection.
+- Match names: each match has the same name in the saves, the replays and the notices, such as “Lucía's match #3”: whose it is and which one of theirs.
+- Chat: you can write to players who are offline and they will read it when they connect, both whispers and messages to everyone. Messages that are not from today show their date.
+- Chat box: it has two rows, and long text scrolls inside it instead of running out.
 
 ### v2026.12.25 beta
 

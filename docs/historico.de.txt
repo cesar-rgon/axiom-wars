@@ -8,6 +8,9 @@ v2026.12.26 beta
     Telegram: Mit dem Befehl /abandon wählst du eine deiner Partien und gibst sie mit Bestätigung auf.
     Gespeicherte Partien: Der Platz eines Spielers, der aufgegeben hat, erscheint als „KI“ mit seinem Namen in Klammern.
     Tutorial: Lektion 19 lässt sich jetzt abschließen, in Lektion 20 erscheint der Gegner immer, und mehrere Lektionen bleiben nicht mehr hängen, wenn du eine Truppe oder die Auswahl verlierst.
+    Partienamen: Jede Partie heißt bei den gespeicherten Partien, den Replays und den Benachrichtigungen gleich, zum Beispiel „Partie von Lucía #3“: wem sie gehört und die wievielte es ist.
+    Chat: Du kannst auch Spielern schreiben, die offline sind; sie lesen es, sobald sie sich verbinden, ob geflüstert oder an alle. Nachrichten, die nicht von heute sind, zeigen ihr Datum.
+    Chatfeld: Es hat zwei Zeilen, und langer Text scrollt darin, statt herauszulaufen.
 
 v2026.12.25 beta
     Partie beenden: Jeder Spieler, auch der Gastgeber, kann eine Partie verlassen, ohne sie für die anderen zu schließen; die KI übernimmt den Platz, und zurück geht es nur per Abstimmung der anderen. Eine gespeicherte Partie zu löschen bewirkt dasselbe. Sind nur noch Abwesende übrig, pausiert die Partie.

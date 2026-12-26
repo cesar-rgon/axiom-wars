@@ -8,6 +8,9 @@ v2026.12.26 beta
     Telegram: con il comando /abandon scegli una delle tue partite e la abbandoni, con conferma.
     Partite salvate: il posto di chi ha abbandonato la partita appare come «IA» con il suo nome tra parentesi.
     Tutorial: la lezione 19 ora si può completare, nella 20 il nemico appare sempre e varie lezioni non si bloccano più se perdi una truppa o la selezione.
+    Nomi delle partite: ogni partita ha lo stesso nome nei salvataggi, nei replay e negli avvisi, per esempio «Partita di Lucía #3»: di chi è e che numero ha tra le sue.
+    Chat: puoi scrivere a giocatori disconnessi, che lo leggeranno quando si collegano, sia i sussurri sia i messaggi per tutti. I messaggi che non sono di oggi mostrano la data.
+    Casella della chat: ha due righe e il testo lungo scorre al suo interno senza uscire.
 
 v2026.12.25 beta
     Termina partita: qualsiasi giocatore, anche l'host, può lasciare una partita senza chiuderla agli altri; l'IA prende il suo posto e si torna solo se gli altri lo votano. Eliminare una partita salvata equivale a questo. Se restano solo assenti, la partita va in pausa.

@@ -8,6 +8,9 @@ v2026.12.26 beta
     Telegram : avec la commande /abandon, vous choisissez une de vos parties et l'abandonnez, avec confirmation.
     Parties sauvegardées : la place de celui qui a abandonné la partie apparaît comme « IA » avec son nom entre parenthèses.
     Tutoriel : la leçon 19 peut maintenant être terminée, l'ennemi apparaît toujours dans la 20 et plusieurs leçons ne se bloquent plus si vous perdez une troupe ou la sélection.
+    Noms des parties : chaque partie porte le même nom dans les sauvegardes, les replays et les notifications, par exemple « Partie de Lucía #3 » : à qui elle est et son numéro parmi les siennes.
+    Chat : vous pouvez écrire à des joueurs déconnectés, qui le liront en se connectant, en chuchotant ou à tous. Les messages qui ne sont pas du jour affichent leur date.
+    Zone de saisie du chat : elle a deux lignes et le texte long y défile sans en sortir.
 
 v2026.12.25 beta
     Terminer la partie : tout joueur, hôte compris, peut quitter une partie sans la fermer pour les autres ; l'IA prend sa place et on ne revient que si les autres votent pour. Supprimer une partie sauvegardée revient au même. S'il ne reste que des absents, la partie est mise en pause.

@@ -8,6 +8,9 @@ v2026.12.26 beta
     Telegram: com o comando /abandon você escolhe uma das suas partidas e a abandona, com confirmação.
     Partidas salvas: o lugar de quem abandonou a partida aparece como «IA» com o nome dele entre parênteses.
     Tutorial: a lição 19 já pode ser concluída, na 20 o inimigo sempre aparece e várias lições não travam mais se você perder uma tropa ou a seleção.
+    Nomes das partidas: cada partida tem o mesmo nome nas partidas salvas, nas repetições e nos avisos, por exemplo «Partida de Lucía #3»: de quem é e qual o número dela entre as suas.
+    Chat: você pode escrever para jogadores desconectados, e eles leem ao se conectar, tanto sussurros quanto mensagens para todos. As mensagens que não são de hoje mostram a data.
+    Caixa do chat: tem duas linhas e o texto longo rola dentro dela, sem sair.
 
 v2026.12.25 beta
     Finalizar partida: qualquer jogador, inclusive o anfitrião, pode deixar a partida sem fechá-la para os demais; a IA ocupa o lugar e só se volta se os outros votarem a favor. Apagar uma partida salva equivale ao mesmo. Se só restarem ausentes, a partida fica em pausa.

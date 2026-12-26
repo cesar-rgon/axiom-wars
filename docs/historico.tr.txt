@@ -8,6 +8,9 @@ v2026.12.26 beta
     Telegram: /abandon komutuyla maçlarından birini seçip onaylayarak terk edersin.
     Kayıtlı maçlar: maçı terk eden oyuncunun yeri, adı parantez içinde olmak üzere “YZ” olarak görünür.
     Eğitim: 19. ders artık bitirilebiliyor, 20. derste düşman her zaman çıkıyor ve bir birliği ya da seçimi kaybedince birçok ders artık takılmıyor.
+    Maç adları: her maçın adı kayıtlarda, tekrarlarda ve bildirimlerde aynıdır, örneğin “Lucía maçı #3”: kimin olduğu ve onun kaçıncı maçı olduğu.
+    Sohbet: çevrimdışı oyunculara yazabilirsin; fısıltıları da herkese yazılanları da bağlandıklarında okurlar. Bugünden olmayan mesajlarda tarih görünür.
+    Sohbet kutusu: iki satırlıdır ve uzun metin dışarı taşmadan içinde kayar.
 
 v2026.12.25 beta
     Maçı bitir: ev sahibi dahil her oyuncu, maçı diğerlerine kapatmadan ayrılabilir; yerini yapay zekâ alır ve yalnızca diğerleri oylarsa geri dönülür. Kayıtlı bir maçı silmek de aynı sonucu verir. Yalnızca gelmeyen oyuncular kalırsa maç duraklar.
