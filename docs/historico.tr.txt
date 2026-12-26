@@ -15,6 +15,8 @@ v2026.12.26 beta
     Seviye: avatarın çerçevesi deneyime göre doluyor, sayı ise köşedeki küçük bir plakada duruyor ve resmi çok daha az kapatıyor.
     Tekrarlar: panel, kayıtlı maçlar panelindeki gibi her maçın haritasını gösteriyor.
     Maç içi sohbet: sunucu sohbeti sekmesi yeniden açılabiliyor.
+    Telefonda kurulumsuz oyna: iPhone ve iPad dahil her telefon ve tablette tarayıcı oyunu artık Android uygulamasıyla aynı dokunmatik arayüzü gösterir: büyük düğmeler, hareketler ve klavye.
+    Sistem: avatardaki seviyenin yanındaki simge, her oyuncunun neyle oynadığını gösterir: Windows, Linux, Mac, Android, iOS veya web. Çevrimdışı oyuncularda son kullandıkları görünür.
 
 v2026.12.25 beta
     Maçı bitir: ev sahibi dahil her oyuncu, maçı diğerlerine kapatmadan ayrılabilir; yerini yapay zekâ alır ve yalnızca diğerleri oylarsa geri dönülür. Kayıtlı bir maçı silmek de aynı sonucu verir. Yalnızca gelmeyen oyuncular kalırsa maç duraklar.

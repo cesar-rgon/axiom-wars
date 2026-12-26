@@ -222,6 +222,8 @@ The latest version is **v2026.12.26 beta**.
 - Level: the avatar's frame fills up with your experience, and the number sits on a small plate in the corner that covers much less of the picture.
 - Replays: the panel shows the map of each match, like the saved matches panel.
 - Chat during a match: the server chat tab can be opened again.
+- Play on your phone without installing: on any phone or tablet, iPhone and iPad included, the browser game now shows the same touch interface as the Android app: big buttons, gestures and keyboard.
+- System: next to the avatar's level, an icon shows what each player is playing on: Windows, Linux, Mac, Android, iOS or web. For offline players it is the last one they used.
 
 ### v2026.12.25 beta
 

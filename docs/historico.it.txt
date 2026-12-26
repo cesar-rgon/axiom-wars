@@ -15,6 +15,8 @@ v2026.12.26 beta
     Livello: la cornice dell'avatar si riempie con l'esperienza e il numero sta su una piccola targhetta nell'angolo, che copre molto meno l'immagine.
     Replay: il pannello mostra la mappa di ogni partita, come quello delle partite salvate.
     Chat in partita: la scheda della chat del server si può di nuovo aprire.
+    Giocare dal telefono senza installare: su qualsiasi telefono o tablet, iPhone e iPad compresi, il gioco nel browser mostra ora la stessa interfaccia touch dell'app Android: pulsanti grandi, gesti e tastiera.
+    Sistema: accanto al livello dell'avatar, un'icona indica da dove gioca ogni giocatore: Windows, Linux, Mac, Android, iOS o web. Per chi è disconnesso è l'ultimo usato.
 
 v2026.12.25 beta
     Termina partita: qualsiasi giocatore, anche l'host, può lasciare una partita senza chiuderla agli altri; l'IA prende il suo posto e si torna solo se gli altri lo votano. Eliminare una partita salvata equivale a questo. Se restano solo assenti, la partita va in pausa.

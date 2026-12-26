@@ -222,6 +222,8 @@ La última versión es **v2026.12.26 beta**.
 - Nivel: el marco del avatar se llena según la experiencia y el número va en una chapa pequeña en la esquina, que tapa mucho menos la imagen.
 - Repeticiones: el panel muestra el mapa de cada partida, como el de partidas guardadas.
 - Chat en partida: la pestaña «Chat de servidor» se puede volver a abrir.
+- Jugar desde el móvil sin instalar: la web del juego muestra ya en cualquier móvil o tableta, también iPhone y iPad, la misma interfaz táctil que la aplicación de Android: botones grandes, gestos y teclado.
+- Sistema: junto al nivel del avatar, un icono indica desde dónde juega cada jugador: Windows, Linux, Mac, Android, iOS o web. En los desconectados es el último que usaron.
 
 ### v2026.12.25 beta
 

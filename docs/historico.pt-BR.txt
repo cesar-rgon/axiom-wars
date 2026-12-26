@@ -15,6 +15,8 @@ v2026.12.26 beta
     Nível: a moldura do avatar se enche conforme a experiência, e o número fica em uma plaquinha no canto, que cobre bem menos a imagem.
     Repetições: o painel mostra o mapa de cada partida, como o de partidas salvas.
     Chat na partida: a aba do chat do servidor pode ser aberta de novo.
+    Jogar no celular sem instalar: em qualquer celular ou tablet, inclusive iPhone e iPad, o jogo no navegador agora mostra a mesma interface de toque do aplicativo Android: botões grandes, gestos e teclado.
+    Sistema: ao lado do nível do avatar, um ícone indica de onde cada jogador joga: Windows, Linux, Mac, Android, iOS ou web. Nos desconectados, é o último que usaram.
 
 v2026.12.25 beta
     Finalizar partida: qualquer jogador, inclusive o anfitrião, pode deixar a partida sem fechá-la para os demais; a IA ocupa o lugar e só se volta se os outros votarem a favor. Apagar uma partida salva equivale ao mesmo. Se só restarem ausentes, a partida fica em pausa.

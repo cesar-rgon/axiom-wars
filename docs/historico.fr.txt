@@ -15,6 +15,8 @@ v2026.12.26 beta
     Niveau : le cadre de l'avatar se remplit selon l'expérience, et le numéro figure sur une petite plaque dans le coin, qui cache beaucoup moins l'image.
     Replays : le panneau affiche la carte de chaque partie, comme celui des parties sauvegardées.
     Chat en partie : l'onglet du chat du serveur peut de nouveau être ouvert.
+    Jouer sur mobile sans installer : sur tout téléphone ou tablette, iPhone et iPad compris, le jeu dans le navigateur affiche désormais la même interface tactile que l'application Android : grands boutons, gestes et clavier.
+    Système : à côté du niveau de l'avatar, une icône indique sur quoi joue chaque joueur : Windows, Linux, Mac, Android, iOS ou web. Pour les joueurs déconnectés, c'est le dernier utilisé.
 
 v2026.12.25 beta
     Terminer la partie : tout joueur, hôte compris, peut quitter une partie sans la fermer pour les autres ; l'IA prend sa place et on ne revient que si les autres votent pour. Supprimer une partie sauvegardée revient au même. S'il ne reste que des absents, la partie est mise en pause.

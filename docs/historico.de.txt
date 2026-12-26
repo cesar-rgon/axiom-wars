@@ -15,6 +15,8 @@ v2026.12.26 beta
     Stufe: Der Rahmen des Avatars füllt sich mit der Erfahrung, und die Zahl steht auf einem kleinen Schild in der Ecke, das viel weniger vom Bild verdeckt.
     Replays: Das Fenster zeigt die Karte jeder Partie, wie bei den gespeicherten Partien.
     Chat in der Partie: Der Reiter für den Serverchat lässt sich wieder öffnen.
+    Ohne Installation auf dem Smartphone spielen: Das Browserspiel zeigt jetzt auf jedem Smartphone oder Tablet, auch auf iPhone und iPad, dieselbe Touch-Oberfläche wie die Android-App: große Schaltflächen, Gesten und Tastatur.
+    System: Neben der Stufe am Avatar zeigt ein Symbol, womit jeder Spieler spielt: Windows, Linux, Mac, Android, iOS oder Web. Wer offline ist, zeigt das zuletzt genutzte.
 
 v2026.12.25 beta
     Partie beenden: Jeder Spieler, auch der Gastgeber, kann eine Partie verlassen, ohne sie für die anderen zu schließen; die KI übernimmt den Platz, und zurück geht es nur per Abstimmung der anderen. Eine gespeicherte Partie zu löschen bewirkt dasselbe. Sind nur noch Abwesende übrig, pausiert die Partie.
