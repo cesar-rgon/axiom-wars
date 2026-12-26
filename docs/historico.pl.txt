@@ -11,6 +11,10 @@ v2026.12.26 beta
     Nazwy partii: każda partia nazywa się tak samo w zapisach, powtórkach i powiadomieniach, na przykład „Mecz gracza Lucía #3”: czyja jest i która z kolei.
     Czat: możesz pisać do graczy, którzy są offline, a przeczytają to po połączeniu, zarówno szepty, jak i wiadomości do wszystkich. Wiadomości sprzed dzisiaj mają datę.
     Pole czatu: ma dwa wiersze, a długi tekst przewija się w środku i nie wychodzi poza nie.
+    Awatary: ikony graczy teraz się poruszają: oddychają, mrugają, a ich oczy świecą. Doradca polowy i Mentor także, a gdy pojawia się nowy tekst, mówią.
+    Poziom: ramka awatara wypełnia się wraz z doświadczeniem, a numer jest na małej plakietce w rogu, która zasłania znacznie mniej obrazka.
+    Powtórki: panel pokazuje mapę każdej partii, tak jak panel zapisanych partii.
+    Czat w trakcie partii: kartę czatu serwera znów można otworzyć.
 
 v2026.12.25 beta
     Zakończ partię: każdy gracz, także gospodarz, może opuścić partię, nie zamykając jej innym; jego miejsce zajmuje SI, a wrócić można tylko, jeśli pozostali za tym zagłosują. Usunięcie zapisanej partii działa tak samo. Jeśli zostaną sami nieobecni, partia jest wstrzymana.

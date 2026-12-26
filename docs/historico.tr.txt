@@ -11,6 +11,10 @@ v2026.12.26 beta
     Maç adları: her maçın adı kayıtlarda, tekrarlarda ve bildirimlerde aynıdır, örneğin “Lucía maçı #3”: kimin olduğu ve onun kaçıncı maçı olduğu.
     Sohbet: çevrimdışı oyunculara yazabilirsin; fısıltıları da herkese yazılanları da bağlandıklarında okurlar. Bugünden olmayan mesajlarda tarih görünür.
     Sohbet kutusu: iki satırlıdır ve uzun metin dışarı taşmadan içinde kayar.
+    Avatarlar: oyuncu simgeleri artık hareket ediyor: nefes alıyor, göz kırpıyor ve gözleri parlıyor. Saha danışmanı ve Akıl Hocası da öyle; yeni bir metin çıktığında konuşuyorlar.
+    Seviye: avatarın çerçevesi deneyime göre doluyor, sayı ise köşedeki küçük bir plakada duruyor ve resmi çok daha az kapatıyor.
+    Tekrarlar: panel, kayıtlı maçlar panelindeki gibi her maçın haritasını gösteriyor.
+    Maç içi sohbet: sunucu sohbeti sekmesi yeniden açılabiliyor.
 
 v2026.12.25 beta
     Maçı bitir: ev sahibi dahil her oyuncu, maçı diğerlerine kapatmadan ayrılabilir; yerini yapay zekâ alır ve yalnızca diğerleri oylarsa geri dönülür. Kayıtlı bir maçı silmek de aynı sonucu verir. Yalnızca gelmeyen oyuncular kalırsa maç duraklar.

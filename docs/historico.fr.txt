@@ -11,6 +11,10 @@ v2026.12.26 beta
     Noms des parties : chaque partie porte le même nom dans les sauvegardes, les replays et les notifications, par exemple « Partie de Lucía #3 » : à qui elle est et son numéro parmi les siennes.
     Chat : vous pouvez écrire à des joueurs déconnectés, qui le liront en se connectant, en chuchotant ou à tous. Les messages qui ne sont pas du jour affichent leur date.
     Zone de saisie du chat : elle a deux lignes et le texte long y défile sans en sortir.
+    Avatars : les icônes des joueurs bougent désormais : elles respirent, clignent des yeux et leur regard brille. Le Conseiller de terrain et le Mentor aussi, et ils parlent quand un nouveau texte apparaît.
+    Niveau : le cadre de l'avatar se remplit selon l'expérience, et le numéro figure sur une petite plaque dans le coin, qui cache beaucoup moins l'image.
+    Replays : le panneau affiche la carte de chaque partie, comme celui des parties sauvegardées.
+    Chat en partie : l'onglet du chat du serveur peut de nouveau être ouvert.
 
 v2026.12.25 beta
     Terminer la partie : tout joueur, hôte compris, peut quitter une partie sans la fermer pour les autres ; l'IA prend sa place et on ne revient que si les autres votent pour. Supprimer une partie sauvegardée revient au même. S'il ne reste que des absents, la partie est mise en pause.

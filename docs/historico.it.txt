@@ -11,6 +11,10 @@ v2026.12.26 beta
     Nomi delle partite: ogni partita ha lo stesso nome nei salvataggi, nei replay e negli avvisi, per esempio «Partita di Lucía #3»: di chi è e che numero ha tra le sue.
     Chat: puoi scrivere a giocatori disconnessi, che lo leggeranno quando si collegano, sia i sussurri sia i messaggi per tutti. I messaggi che non sono di oggi mostrano la data.
     Casella della chat: ha due righe e il testo lungo scorre al suo interno senza uscire.
+    Avatar: le icone dei giocatori ora si muovono: respirano, sbattono le palpebre e i loro occhi brillano. Anche il Consigliere sul campo e il Mentore, che parlano quando appare un nuovo testo.
+    Livello: la cornice dell'avatar si riempie con l'esperienza e il numero sta su una piccola targhetta nell'angolo, che copre molto meno l'immagine.
+    Replay: il pannello mostra la mappa di ogni partita, come quello delle partite salvate.
+    Chat in partita: la scheda della chat del server si può di nuovo aprire.
 
 v2026.12.25 beta
     Termina partita: qualsiasi giocatore, anche l'host, può lasciare una partita senza chiuderla agli altri; l'IA prende il suo posto e si torna solo se gli altri lo votano. Eliminare una partita salvata equivale a questo. Se restano solo assenti, la partita va in pausa.

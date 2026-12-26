@@ -218,6 +218,10 @@ La última versión es **v2026.12.26 beta**.
 - Nombres de partida: cada partida se llama igual en las guardadas, las repeticiones y los avisos, por ejemplo «Partida de Lucía #3»: de quién es y qué número hace entre las suyas.
 - Chat: puedes escribir a jugadores desconectados y lo leerán al conectarse, tanto los susurros como los mensajes para todos. Los mensajes que no son de hoy llevan su fecha.
 - Caja del chat: tiene dos filas y el texto largo se desplaza dentro, sin salirse.
+- Avatares: los iconos de los jugadores ahora se mueven: respiran, parpadean y les brillan los ojos. La Asesora de campo y el Mentor también, y hablan cuando sale un texto nuevo.
+- Nivel: el marco del avatar se llena según la experiencia y el número va en una chapa pequeña en la esquina, que tapa mucho menos la imagen.
+- Repeticiones: el panel muestra el mapa de cada partida, como el de partidas guardadas.
+- Chat en partida: la pestaña «Chat de servidor» se puede volver a abrir.
 
 ### v2026.12.25 beta
 

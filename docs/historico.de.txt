@@ -11,6 +11,10 @@ v2026.12.26 beta
     Partienamen: Jede Partie heißt bei den gespeicherten Partien, den Replays und den Benachrichtigungen gleich, zum Beispiel „Partie von Lucía #3“: wem sie gehört und die wievielte es ist.
     Chat: Du kannst auch Spielern schreiben, die offline sind; sie lesen es, sobald sie sich verbinden, ob geflüstert oder an alle. Nachrichten, die nicht von heute sind, zeigen ihr Datum.
     Chatfeld: Es hat zwei Zeilen, und langer Text scrollt darin, statt herauszulaufen.
+    Avatare: Die Symbole der Spieler bewegen sich jetzt: Sie atmen, blinzeln und ihre Augen leuchten. Auch der Feldberater und der Mentor sind animiert und sprechen, wenn ein neuer Text erscheint.
+    Stufe: Der Rahmen des Avatars füllt sich mit der Erfahrung, und die Zahl steht auf einem kleinen Schild in der Ecke, das viel weniger vom Bild verdeckt.
+    Replays: Das Fenster zeigt die Karte jeder Partie, wie bei den gespeicherten Partien.
+    Chat in der Partie: Der Reiter für den Serverchat lässt sich wieder öffnen.
 
 v2026.12.25 beta
     Partie beenden: Jeder Spieler, auch der Gastgeber, kann eine Partie verlassen, ohne sie für die anderen zu schließen; die KI übernimmt den Platz, und zurück geht es nur per Abstimmung der anderen. Eine gespeicherte Partie zu löschen bewirkt dasselbe. Sind nur noch Abwesende übrig, pausiert die Partie.

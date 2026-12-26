@@ -218,6 +218,10 @@ The latest version is **v2026.12.26 beta**.
 - Match names: each match has the same name in the saves, the replays and the notices, such as “Lucía's match #3”: whose it is and which one of theirs.
 - Chat: you can write to players who are offline and they will read it when they connect, both whispers and messages to everyone. Messages that are not from today show their date.
 - Chat box: it has two rows, and long text scrolls inside it instead of running out.
+- Avatars: player icons now move: they breathe, blink and their eyes glow. So do the Field advisor and the Mentor, who also speak when a new text appears.
+- Level: the avatar's frame fills up with your experience, and the number sits on a small plate in the corner that covers much less of the picture.
+- Replays: the panel shows the map of each match, like the saved matches panel.
+- Chat during a match: the server chat tab can be opened again.
 
 ### v2026.12.25 beta
 
