@@ -7,6 +7,7 @@ v2026.12.27 beta
     Auswahlfenster: Truppen und Gebäude haben denselben Aufbau und dieselbe Höhe, die Aktionen stehen unter den Befehlen. Ohne Auswahl zeigt es deine Truppen und die Gebäude, die sie produzieren, und die Karte nutzt die ganze Breite.
     Details mit Alt: Es öffnet sich nur ein Detail, nämlich zu dem, worauf du zeigst; gibt es dort keines, das der Auswahl, das die ganze Breite des Fensters nutzt.
     Ansicht: Unter Menü > Oberfläche wählst du zwischen Desktop und Mobil. Standardmäßig gilt die Ansicht, die zu deinem Gerät passt.
+    Smartphones und Tablets: Die Schaltflächen „Armee“ und „Ohne Befehl“ und sechs statt drei Truppenspeicher stehen links in zwei Spalten. Die Pfeile zum Blättern durch Befehle, Aktionen und Gruppen sind breiter, und das Auswahlfenster kann die ganze Breite nutzen.
 
 v2026.12.26 beta
     Android: Du kannst jetzt auf dem Smartphone oder Tablet spielen (Android 8 oder neuer, 64 Bit). Die App gibt es auf der Website oder bei GitHub, sie hat eigene Tasten und Gesten für den Touchscreen und aktualisiert sich mit deiner Erlaubnis selbst.

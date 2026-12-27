@@ -7,6 +7,7 @@ v2026.12.27 beta
     Pannello di selezione: truppe ed edifici hanno la stessa disposizione e la stessa altezza, con le azioni sotto gli ordini. Senza nulla di selezionato mostra le tue truppe e gli edifici che le producono, e la mappa occupa tutta la larghezza.
     Dettagli con Alt: si apre un solo dettaglio, quello di ciò che indichi; se non ne ha, quello della selezione, che sfrutta tutta la larghezza del pannello.
     Vista: in Menu > Interfaccia scegli tra Desktop e Mobile. Di norma si usa quella adatta al tuo dispositivo.
+    Telefoni e tablet: i pulsanti «Esercito», «Senza ordini» e sei memorie di truppe, prima tre, stanno a sinistra in due colonne. Le frecce per scorrere ordini, azioni e gruppi sono più larghe, e il pannello di selezione può occupare tutta la larghezza.
 
 v2026.12.26 beta
     Android: ora puoi giocare da telefono o tablet (Android 8 o successivo, 64 bit). L'app si scarica dal sito o da GitHub, ha pulsanti e gesti propri per lo schermo tattile e si aggiorna da sola, con il tuo permesso.

@@ -7,6 +7,7 @@ v2026.12.27 beta
     Seçim paneli: birlikler ve binalar aynı düzeni ve yüksekliği paylaşır, eylemler emirlerin altındadır. Hiçbir şey seçili değilken birliklerini ve onları üreten binaları gösterir, harita da tüm genişliği kaplar.
     Alt ile ayrıntılar: yalnızca işaret ettiğin şeyin ayrıntısı açılır; ayrıntısı yoksa seçimin ayrıntısı panelin tüm genişliğini kullanarak açılır.
     Görünüm: Menü > Arayüz bölümünde Masaüstü ile Mobil arasında seçim yaparsın. Varsayılan olarak cihazına uygun olan kullanılır.
+    Telefonlar ve tabletler: “Ordu” ve “Emirsiz” düğmeleri ile üç yerine altı birlik belleği solda iki sütunda yer alır. Emirleri, eylemleri ve grupları kaydıran oklar daha geniş, seçim paneli de tüm genişliği kaplayabilir.
 
 v2026.12.26 beta
     Android: artık telefonundan veya tabletinden oynayabilirsin (Android 8 veya üzeri, 64 bit). Uygulama web sitesinden ya da GitHub'dan indirilir, dokunmatik ekran için kendi düğmeleri ve hareketleri vardır ve izninle kendini günceller.

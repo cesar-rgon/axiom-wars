@@ -214,6 +214,7 @@ The latest version is **v2026.12.27 beta**.
 - Selection panel: troops and buildings share the same layout and height, with the actions below the orders. With nothing selected it shows your troops and the buildings that produce them, and the map takes the full width.
 - Details with Alt: a single detail opens, that of whatever you point at; if it has none, that of the selection, which uses the panel's full width.
 - View: in Menu > Interface you choose between Desktop and Mobile. By default the game uses the one that suits your device.
+- Phones and tablets: the “Army” and “No orders” buttons and six troop memories, up from three, sit on the left in two columns. The arrows that scroll orders, actions and groups are wider, and the selection panel can take the full width.
 
 ### v2026.12.26 beta
 

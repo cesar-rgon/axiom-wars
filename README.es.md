@@ -214,6 +214,7 @@ La última versión es **v2026.12.27 beta**.
 - Panel de selección: tropas y edificios comparten distribución y altura, con las acciones debajo de las órdenes. Sin nada seleccionado muestra tus tropas y los edificios que las producen, y el mapa ocupa todo el ancho.
 - Detalles con Alt: se abre un solo detalle, el de lo que señalas; si no tiene, el de la selección, que aprovecha todo el ancho del panel.
 - Vista: en Menú > Interfaz eliges entre Escritorio y Móvil. De serie se usa la que corresponde a tu dispositivo.
+- Móviles y tabletas: los botones «Ejército», «Sin órdenes» y seis memorias de tropas, antes tres, van a la izquierda en dos columnas. Las flechas para desplazar órdenes, acciones y grupos son más anchas, y el panel de selección puede ocupar todo el ancho.
 
 ### v2026.12.26 beta
 

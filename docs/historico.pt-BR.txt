@@ -7,6 +7,7 @@ v2026.12.27 beta
     Painel de seleção: tropas e edifícios têm a mesma disposição e altura, com as ações abaixo das ordens. Sem nada selecionado, mostra suas tropas e os edifícios que as produzem, e o mapa ocupa toda a largura.
     Detalhes com Alt: abre-se um só detalhe, o do que você aponta; se não houver, o da seleção, que aproveita toda a largura do painel.
     Visualização: em Menu > Interface você escolhe entre Computador e Celular. Por padrão, o jogo usa a que combina com seu dispositivo.
+    Celulares e tablets: os botões “Exército” e “Sem ordens” e seis memórias de tropas, antes três, ficam à esquerda em duas colunas. As setas para percorrer ordens, ações e grupos são mais largas, e o painel de seleção pode ocupar toda a largura.
 
 v2026.12.26 beta
     Android: agora você pode jogar no celular ou tablet (Android 8 ou mais recente, 64 bits). O aplicativo é baixado do site ou do GitHub, tem botões e gestos próprios para a tela sensível ao toque e se atualiza sozinho, com a sua permissão.
