@@ -8,6 +8,9 @@ v2026.12.27 beta
     Détails avec Alt : un seul détail s'ouvre, celui de l'élément pointé ; s'il n'en a pas, celui de la sélection, qui profite de toute la largeur du panneau.
     Affichage : dans Menu > Interface, vous choisissez entre Bureau et Mobile. Par défaut, le jeu utilise celui qui convient à votre appareil.
     Téléphones et tablettes : les boutons « Armée », « Sans ordre » et six mémoires de troupes, au lieu de trois, sont à gauche sur deux colonnes. Les flèches qui font défiler les ordres, les actions et les groupes sont plus larges, et le panneau de sélection peut occuper toute la largeur.
+    Salon : repensé, avec des places plus grandes sur deux colonnes, les chats en onglets et une carte plus grande.
+    Spectateurs : jusqu'à deux personnes peuvent regarder en plus des huit joueurs. Leur place se libère pour un autre joueur ou une IA et, s'ils rejouent, ils la retrouvent si personne ne l'a prise ; sinon, ils vont à la première libre.
+    Jouer au doigt : le panneau de sélection, l'écran d'accueil et celui de connexion ont des boutons plus grands, les bâtiments se placent en les faisant glisser du doigt et le bouton « Vigilance » s'appelle désormais « Attaquer ».
 
 v2026.12.26 beta
     Android : vous pouvez désormais jouer sur téléphone ou tablette (Android 8 ou plus récent, 64 bits). L'application se télécharge depuis le site ou GitHub, a ses propres boutons et gestes tactiles et se met à jour toute seule, avec votre accord.

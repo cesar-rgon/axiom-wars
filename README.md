@@ -215,6 +215,9 @@ The latest version is **v2026.12.27 beta**.
 - Details with Alt: a single detail opens, that of whatever you point at; if it has none, that of the selection, which uses the panel's full width.
 - View: in Menu > Interface you choose between Desktop and Mobile. By default the game uses the one that suits your device.
 - Phones and tablets: the “Army” and “No orders” buttons and six troop memories, up from three, sit on the left in two columns. The arrows that scroll orders, actions and groups are wider, and the selection panel can take the full width.
+- Room: redesigned, with bigger seats in two columns, the chats in tabs and a larger map.
+- Spectators: up to two people can watch on top of the eight players. Their seat becomes free for another player or an AI and, when they play again, they get it back if nobody has taken it; otherwise they go to the first free one.
+- Touch play: the selection panel, the start screen and the sign-in screen have bigger buttons, buildings are placed by dragging them with your finger, and the “Watch” button is now called “Attack”.
 
 ### v2026.12.26 beta
 

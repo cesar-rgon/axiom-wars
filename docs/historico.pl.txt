@@ -8,6 +8,9 @@ v2026.12.27 beta
     Szczegóły z Alt: otwiera się tylko jeden opis, tego, co wskazujesz; jeśli go nie ma, opis zaznaczenia, który wykorzystuje całą szerokość panelu.
     Widok: w Menu > Interfejs wybierasz między Komputer a Telefon. Domyślnie gra używa widoku pasującego do twojego urządzenia.
     Telefony i tablety: przyciski „Armia” i „Bez rozkazu” oraz sześć pamięci oddziałów, wcześniej trzy, są po lewej stronie w dwóch kolumnach. Strzałki do przewijania rozkazów, akcji i grup są szersze, a panel zaznaczenia może zająć całą szerokość.
+    Pokój: nowy wygląd, z większymi miejscami w dwóch kolumnach, czatami w zakładkach i większą mapą.
+    Widzowie: oprócz ośmiu graczy partię mogą oglądać maksymalnie dwie osoby. Ich miejsce zwalnia się dla innego gracza lub SI, a po powrocie do gry odzyskują je, jeśli nikt go nie zajął; w przeciwnym razie trafiają na pierwsze wolne.
+    Gra palcem: panel zaznaczenia, ekran startowy i ekran logowania mają większe przyciski, budynki ustawia się, przeciągając je palcem, a przycisk „Czujność” nazywa się teraz „Atak”.
 
 v2026.12.26 beta
     Android: możesz już grać na telefonie lub tablecie (Android 8 lub nowszy, 64 bity). Aplikację pobierzesz ze strony lub z GitHuba, ma własne przyciski i gesty dotykowe i za twoją zgodą sama się aktualizuje.

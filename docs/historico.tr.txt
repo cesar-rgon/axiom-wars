@@ -8,6 +8,9 @@ v2026.12.27 beta
     Alt ile ayrıntılar: yalnızca işaret ettiğin şeyin ayrıntısı açılır; ayrıntısı yoksa seçimin ayrıntısı panelin tüm genişliğini kullanarak açılır.
     Görünüm: Menü > Arayüz bölümünde Masaüstü ile Mobil arasında seçim yaparsın. Varsayılan olarak cihazına uygun olan kullanılır.
     Telefonlar ve tabletler: “Ordu” ve “Emirsiz” düğmeleri ile üç yerine altı birlik belleği solda iki sütunda yer alır. Emirleri, eylemleri ve grupları kaydıran oklar daha geniş, seçim paneli de tüm genişliği kaplayabilir.
+    Oda: iki sütunda daha büyük yerler, sekmelerde sohbetler ve daha büyük bir haritayla yeniden tasarlandı.
+    İzleyiciler: sekiz oyuncuya ek olarak en fazla iki kişi izleyebilir. Yerleri başka bir oyuncu veya YZ için boşalır; oyuna döndüklerinde kimse almadıysa yerlerini geri alırlar, aksi halde ilk boş yere geçerler.
+    Parmakla oynama: seçim paneli, başlangıç ekranı ve giriş ekranında düğmeler daha büyük, binalar parmakla sürüklenerek yerleştiriliyor ve “Gözetle” düğmesinin adı artık “Saldır”.
 
 v2026.12.26 beta
     Android: artık telefonundan veya tabletinden oynayabilirsin (Android 8 veya üzeri, 64 bit). Uygulama web sitesinden ya da GitHub'dan indirilir, dokunmatik ekran için kendi düğmeleri ve hareketleri vardır ve izninle kendini günceller.

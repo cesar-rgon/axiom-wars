@@ -8,6 +8,9 @@ v2026.12.27 beta
     Dettagli con Alt: si apre un solo dettaglio, quello di ciò che indichi; se non ne ha, quello della selezione, che sfrutta tutta la larghezza del pannello.
     Vista: in Menu > Interfaccia scegli tra Desktop e Mobile. Di norma si usa quella adatta al tuo dispositivo.
     Telefoni e tablet: i pulsanti «Esercito», «Senza ordini» e sei memorie di truppe, prima tre, stanno a sinistra in due colonne. Le frecce per scorrere ordini, azioni e gruppi sono più larghe, e il pannello di selezione può occupare tutta la larghezza.
+    Sala: ridisegnata, con posti più grandi in due colonne, le chat in schede e una mappa più ampia.
+    Spettatori: fino a due persone possono guardare oltre agli otto giocatori. Il loro posto resta libero per un altro giocatore o una IA e, se tornano a giocare, lo riprendono se nessuno lo ha occupato; altrimenti vanno al primo libero.
+    Giocare con il dito: il pannello di selezione, la schermata iniziale e quella di accesso hanno pulsanti più grandi, gli edifici si posizionano trascinandoli con il dito e il pulsante «Vigila» ora si chiama «Attacca».
 
 v2026.12.26 beta
     Android: ora puoi giocare da telefono o tablet (Android 8 o successivo, 64 bit). L'app si scarica dal sito o da GitHub, ha pulsanti e gesti propri per lo schermo tattile e si aggiorna da sola, con il tuo permesso.

@@ -8,6 +8,9 @@ v2026.12.27 beta
     Details mit Alt: Es öffnet sich nur ein Detail, nämlich zu dem, worauf du zeigst; gibt es dort keines, das der Auswahl, das die ganze Breite des Fensters nutzt.
     Ansicht: Unter Menü > Oberfläche wählst du zwischen Desktop und Mobil. Standardmäßig gilt die Ansicht, die zu deinem Gerät passt.
     Smartphones und Tablets: Die Schaltflächen „Armee“ und „Ohne Befehl“ und sechs statt drei Truppenspeicher stehen links in zwei Spalten. Die Pfeile zum Blättern durch Befehle, Aktionen und Gruppen sind breiter, und das Auswahlfenster kann die ganze Breite nutzen.
+    Raum: neu gestaltet, mit größeren Plätzen in zwei Spalten, den Chats in Reitern und einer größeren Karte.
+    Zuschauer: Zusätzlich zu den acht Spielern können bis zu zwei Personen zusehen. Ihr Platz wird für einen anderen Spieler oder eine KI frei. Spielen sie wieder mit, erhalten sie ihn zurück, wenn ihn niemand belegt hat, sonst den ersten freien.
+    Spielen mit dem Finger: Auswahlfenster, Startbildschirm und Anmeldung haben größere Schaltflächen, Gebäude platzierst du durch Ziehen mit dem Finger, und die Schaltfläche „Wache“ heißt jetzt „Angriff“.
 
 v2026.12.26 beta
     Android: Du kannst jetzt auf dem Smartphone oder Tablet spielen (Android 8 oder neuer, 64 Bit). Die App gibt es auf der Website oder bei GitHub, sie hat eigene Tasten und Gesten für den Touchscreen und aktualisiert sich mit deiner Erlaubnis selbst.
