@@ -202,10 +202,18 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.26 beta**.
+The latest version is **v2026.12.27 beta**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.27 beta
+
+- End turn: the minimap, the match buttons and “End turn”, now with the turn number, form a single panel at the top right.
+- Resources, players and FPS: they sit together at the top and one click moves them all to the other side. The players panel is always visible, so the J key is gone.
+- Selection panel: troops and buildings share the same layout and height, with the actions below the orders. With nothing selected it shows your troops and the buildings that produce them, and the map takes the full width.
+- Details with Alt: a single detail opens, that of whatever you point at; if it has none, that of the selection, which uses the panel's full width.
+- View: in Menu > Interface you choose between Desktop and Mobile. By default the game uses the one that suits your device.
 
 ### v2026.12.26 beta
 

@@ -1,6 +1,13 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.27 beta
+    Zug beenden: Minikarte, Partie-Schaltflächen und „Zug beenden“, jetzt mit der Zugnummer, bilden oben rechts ein einziges Fenster.
+    Ressourcen, Spieler und FPS: Sie stehen oben zusammen, und ein Klick bringt alle gemeinsam auf die andere Seite. Das Spielerfenster ist immer sichtbar, deshalb entfällt die Taste J.
+    Auswahlfenster: Truppen und Gebäude haben denselben Aufbau und dieselbe Höhe, die Aktionen stehen unter den Befehlen. Ohne Auswahl zeigt es deine Truppen und die Gebäude, die sie produzieren, und die Karte nutzt die ganze Breite.
+    Details mit Alt: Es öffnet sich nur ein Detail, nämlich zu dem, worauf du zeigst; gibt es dort keines, das der Auswahl, das die ganze Breite des Fensters nutzt.
+    Ansicht: Unter Menü > Oberfläche wählst du zwischen Desktop und Mobil. Standardmäßig gilt die Ansicht, die zu deinem Gerät passt.
+
 v2026.12.26 beta
     Android: Du kannst jetzt auf dem Smartphone oder Tablet spielen (Android 8 oder neuer, 64 Bit). Die App gibt es auf der Website oder bei GitHub, sie hat eigene Tasten und Gesten für den Touchscreen und aktualisiert sich mit deiner Erlaubnis selbst.
     Leistung: Die Karte und die Runden fortgeschrittener Partien laufen flüssiger, auch am Computer.

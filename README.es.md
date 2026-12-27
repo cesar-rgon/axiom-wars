@@ -202,10 +202,18 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.26 beta**.
+La última versión es **v2026.12.27 beta**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.27 beta
+
+- Fin de turno: el minimapa, los botones de la partida y «Fin de turno», ahora con el número del turno, forman un solo panel arriba a la derecha.
+- Recursos, jugadores y FPS: van juntos en la parte superior y un clic los lleva a la vez al otro lado. El panel de jugadores está siempre a la vista, así que la tecla J desaparece.
+- Panel de selección: tropas y edificios comparten distribución y altura, con las acciones debajo de las órdenes. Sin nada seleccionado muestra tus tropas y los edificios que las producen, y el mapa ocupa todo el ancho.
+- Detalles con Alt: se abre un solo detalle, el de lo que señalas; si no tiene, el de la selección, que aprovecha todo el ancho del panel.
+- Vista: en Menú > Interfaz eliges entre Escritorio y Móvil. De serie se usa la que corresponde a tu dispositivo.
 
 ### v2026.12.26 beta
 

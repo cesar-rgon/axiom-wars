@@ -1,6 +1,13 @@
 HISTÓRICO DE CAMBIOS DE AXIOM WARS
 (La versión es la fecha de la última modificación del servidor o del cliente.)
 
+v2026.12.27 beta
+    Fin de turno: el minimapa, los botones de la partida y «Fin de turno», ahora con el número del turno, forman un solo panel arriba a la derecha.
+    Recursos, jugadores y FPS: van juntos en la parte superior y un clic los lleva a la vez al otro lado. El panel de jugadores está siempre a la vista, así que la tecla J desaparece.
+    Panel de selección: tropas y edificios comparten distribución y altura, con las acciones debajo de las órdenes. Sin nada seleccionado muestra tus tropas y los edificios que las producen, y el mapa ocupa todo el ancho.
+    Detalles con Alt: se abre un solo detalle, el de lo que señalas; si no tiene, el de la selección, que aprovecha todo el ancho del panel.
+    Vista: en Menú > Interfaz eliges entre Escritorio y Móvil. De serie se usa la que corresponde a tu dispositivo.
+
 v2026.12.26 beta
     Android: ya puedes jugar desde el móvil o la tableta (Android 8 o posterior, 64 bits). La aplicación se descarga desde la web o GitHub, tiene botones y gestos propios para la pantalla táctil y se actualiza sola, con tu permiso.
     Rendimiento: el mapa y las rondas de las partidas avanzadas se mueven con más fluidez, también en el ordenador.

@@ -1,6 +1,13 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.27 beta
+    Turu bitir: mini harita, maç düğmeleri ve artık tur numarasını da gösteren “Turu bitir” sağ üstte tek bir panelde toplandı.
+    Kaynaklar, oyuncular ve FPS: üstte bir arada dururlar ve tek tıklamayla hepsi karşı tarafa geçer. Oyuncu paneli her zaman görünür, bu yüzden J tuşu kaldırıldı.
+    Seçim paneli: birlikler ve binalar aynı düzeni ve yüksekliği paylaşır, eylemler emirlerin altındadır. Hiçbir şey seçili değilken birliklerini ve onları üreten binaları gösterir, harita da tüm genişliği kaplar.
+    Alt ile ayrıntılar: yalnızca işaret ettiğin şeyin ayrıntısı açılır; ayrıntısı yoksa seçimin ayrıntısı panelin tüm genişliğini kullanarak açılır.
+    Görünüm: Menü > Arayüz bölümünde Masaüstü ile Mobil arasında seçim yaparsın. Varsayılan olarak cihazına uygun olan kullanılır.
+
 v2026.12.26 beta
     Android: artık telefonundan veya tabletinden oynayabilirsin (Android 8 veya üzeri, 64 bit). Uygulama web sitesinden ya da GitHub'dan indirilir, dokunmatik ekran için kendi düğmeleri ve hareketleri vardır ve izninle kendini günceller.
     Performans: ilerlemiş maçlarda harita ve turlar daha akıcı, bilgisayarda da.
