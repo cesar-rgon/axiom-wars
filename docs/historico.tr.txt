@@ -9,6 +9,8 @@ v2026.12.28 beta
     Oda: kayıtlı maçlar ve tekrarlarla aynı kenar boşluklarını kullanıyor.
     Bildirimler: artık biri maçı terk ettiğinde, üssünü kaybettiğinde, yerini yapay zekâya bıraktığında, geri döndüğünde ya da başka bir yeri aldığında haberin olur. Maç açıksa bildirim maçta görünür; değilse mesajlarına ve Telegram, Discord ya da e-postana gelir. “Maçtaki değişiklikler” kutusundan seçilir. Maçın bittiği artık o sırada orada olmayanlara da bildirilir.
     Telefonlar ve tabletler: saldırma, ekleme ve değiştirme düğmeleri her zaman solda, hafızaların yanındaki sütundadır ve birlik değiştirdiğinde yerinden oynamaz.
+    Oyun kolları: artık bilgisayarda ve Android'de Xbox, PlayStation ya da uyumlu bir oyun koluyla oynayabilirsin. Başlamak için herhangi bir düğmesine bas: sol çubuk imleci, sağ çubuk haritayı hareket ettirir ve ekran her düğmenin ne yaptığını gösterir. Menü > Kontroller penceresinde oyun kolunun düğmelerini ve klavyenin tuşlarını da değiştirebilirsin.
+    Oyun koluyla yazmak: bir metin alanı seçtiğinde, dilinin tuş düzenine sahip bir ekran klavyesi açılır.
 
 v2026.12.27 beta
     Turu bitir: mini harita, maç düğmeleri ve artık tur numarasını da gösteren “Turu bitir” sağ üstte tek bir panelde toplandı.

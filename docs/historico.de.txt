@@ -9,6 +9,8 @@ v2026.12.28 beta
     Raum: Er hat dieselben Ränder wie die gespeicherten Partien und die Wiederholungen.
     Benachrichtigungen: Du erfährst jetzt, wenn jemand die Partie aufgibt, die Basis verliert, den Platz der KI überlässt, zurückkehrt oder einen anderen Platz übernimmt. Ist die Partie geöffnet, siehst du es dort, sonst in deinen Nachrichten und per Telegram, Discord oder E-Mail. Einstellbar über das Kästchen „Änderungen in der Partie“. Das Ende der Partie wird jetzt auch Abwesenden gemeldet.
     Smartphones und Tablets: Die Schaltflächen zum Angreifen, Hinzufügen und Ersetzen stehen immer in einer Spalte links neben den Speicherplätzen und bleiben beim Truppenwechsel an Ort und Stelle.
+    Gamepads: Du kannst jetzt mit einem Gamepad von Xbox, PlayStation oder einem kompatiblen spielen, am Computer und auf Android. Drücke zum Start eine beliebige Taste darauf: Der linke Stick führt den Cursor, der rechte bewegt die Karte, und der Bildschirm zeigt, was jede Taste tut. Unter Menü > Steuerung änderst du die Tasten des Gamepads und auch die der Tastatur.
+    Schreiben mit dem Gamepad: Wählst du ein Textfeld aus, öffnet sich eine Bildschirmtastatur mit der Tastenbelegung deiner Sprache.
 
 v2026.12.27 beta
     Zug beenden: Minikarte, Partie-Schaltflächen und „Zug beenden“, jetzt mit der Zugnummer, bilden oben rechts ein einziges Fenster.

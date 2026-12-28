@@ -216,6 +216,8 @@ The latest version is **v2026.12.28 beta**.
 - Room: it keeps the same margins as saved matches and replays.
 - Notices: you now know when somebody abandons the match, loses their base, leaves their seat to the AI, comes back or takes another seat. It reaches you in the match if you have it open and, if not, in your messages and by Telegram, Discord or email. Choose it with the “Changes in the match” box. The end of the match is now also told to those who were away.
 - Phones and tablets: “Attack”, “Add” and “Replace” are always in a column on the left, beside the memories, and stay put when you change troops.
+- Gamepads: you can now play with an Xbox, PlayStation or compatible gamepad, on your computer and on Android. Press any of its buttons to start: the left stick moves the cursor, the right one moves the map, and the screen shows what each button does. In Menu > Controls you can change the gamepad's buttons and the keyboard's keys too.
+- Typing with the gamepad: choosing a text field opens an on-screen keyboard with the key layout of your language.
 
 ### v2026.12.27 beta
 

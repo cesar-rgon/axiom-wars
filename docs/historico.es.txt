@@ -9,6 +9,8 @@ v2026.12.28 beta
     Sala: respeta los mismos márgenes que las partidas guardadas y las repeticiones.
     Avisos: ahora sabes si alguien abandona la partida, pierde su base, cede su puesto a la IA, vuelve u ocupa otro puesto. Te llega a la partida si la tienes abierta y, si no, a tus mensajes y a Telegram, Discord o correo. Se elige en la casilla «Cambios en la partida». El aviso de final llega ya también a quien estaba ausente.
     Móviles y tabletas: «Atacar», «Sumar» y «Reemplazar» están siempre en una columna a la izquierda, junto a las memorias, y no se mueven al cambiar de tropa.
+    Mandos: ya puedes jugar con un mando de Xbox, de PlayStation o compatible, en el ordenador y en Android. Pulsa cualquiera de sus botones para empezar: el joystick izquierdo lleva el cursor, el derecho mueve el mapa y la pantalla muestra qué hace cada botón. En Menú > Controlador cambias los botones del mando y también las teclas del teclado.
+    Escribir con el mando: al elegir un campo de texto se abre un teclado en pantalla con la distribución de teclas de tu idioma.
 
 v2026.12.27 beta
     Fin de turno: el minimapa, los botones de la partida y «Fin de turno», ahora con el número del turno, forman un solo panel arriba a la derecha.

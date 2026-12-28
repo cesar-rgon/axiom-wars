@@ -9,6 +9,8 @@ v2026.12.28 beta
     Pokój: ma takie same marginesy jak zapisane mecze i powtórki.
     Powiadomienia: teraz wiesz, gdy ktoś porzuca mecz, traci bazę, oddaje miejsce SI, wraca lub zajmuje inne miejsce. Wiadomość pojawia się w meczu, jeśli masz go otwartego, a jeśli nie, trafia do twoich wiadomości oraz na Telegram, Discord lub e-mail. Wybierasz to polem „Zmiany w rozgrywce”. O końcu meczu dowiadują się teraz także nieobecni.
     Telefony i tablety: przyciski ataku, dodawania i zastępowania są zawsze w kolumnie po lewej, obok pamięci, i nie przesuwają się przy zmianie oddziału.
+    Gamepady: możesz teraz grać gamepadem Xbox, PlayStation lub zgodnym, na komputerze i na Androidzie. Aby zacząć, naciśnij dowolny jego przycisk: lewa gałka prowadzi kursor, prawa przesuwa mapę, a ekran pokazuje, co robi każdy przycisk. W Menu > Sterowanie zmienisz przyciski gamepada, a także klawisze klawiatury.
+    Pisanie gamepadem: po wybraniu pola tekstowego otwiera się klawiatura ekranowa z układem klawiszy twojego języka.
 
 v2026.12.27 beta
     Koniec tury: minimapa, przyciski partii i „Zakończ turę”, teraz z numerem tury, tworzą jeden panel w prawym górnym rogu.
