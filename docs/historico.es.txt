@@ -13,6 +13,7 @@ v2026.12.28 beta
     Escribir con el mando: al elegir un campo de texto se abre un teclado en pantalla con la distribución de teclas de tu idioma.
     Tutorial con mando: las lecciones y los avisos muestran los botones de tu mando y se completan enteros con él. Si vuelves al ratón, cambian al momento.
     Arreglos: con el mando, «Seleccionar» sobre un cofre ya no elige la tropa de al lado, y las lecciones de mejorar el Gobierno y de elegir dónde construir se pueden terminar siempre.
+    Idiomas: traducidos los textos que seguían en inglés, sobre todo de la Foránea, y unificados los nombres de edificios y unidades.
 
 v2026.12.27 beta
     Fin de turno: el minimapa, los botones de la partida y «Fin de turno», ahora con el número del turno, forman un solo panel arriba a la derecha.

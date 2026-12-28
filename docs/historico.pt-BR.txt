@@ -13,6 +13,7 @@ v2026.12.28 beta
     Escrever com o controle: ao escolher um campo de texto, abre-se um teclado na tela com a disposição das teclas do seu idioma.
     Tutorial com controle: as lições e as dicas mostram os botões do seu controle e podem ser concluídas inteiras com ele. Se você voltar ao mouse, elas mudam na hora.
     Correções: com o controle, selecionar um baú não escolhe mais a tropa ao lado, e as lições de melhorar o Governo e de escolher onde construir sempre podem ser concluídas.
+    Idiomas: traduzidos os textos que ainda estavam em inglês, principalmente os da Foranea, e unificados os nomes de edifícios e unidades.
 
 v2026.12.27 beta
     Encerrar turno: o minimapa, os botões da partida e “Encerrar turno”, agora com o número do turno, formam um único painel no canto superior direito.

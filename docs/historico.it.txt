@@ -13,6 +13,7 @@ v2026.12.28 beta
     Scrivere con il gamepad: quando scegli un campo di testo si apre una tastiera su schermo con la disposizione dei tasti della tua lingua.
     Tutorial con il gamepad: le lezioni e i suggerimenti mostrano i pulsanti del tuo gamepad e si completano per intero con quello. Se torni al mouse, cambiano subito.
     Correzioni: con il gamepad, selezionare un forziere non sceglie più la truppa accanto, e le lezioni su come migliorare il Governo e su dove costruire si possono sempre terminare.
+    Lingue: tradotti i testi rimasti in inglese, soprattutto quelli della Foranea, e uniformati i nomi di edifici e unità.
 
 v2026.12.27 beta
     Fine turno: la minimappa, i pulsanti della partita e «Fine turno», ora con il numero del turno, formano un unico pannello in alto a destra.

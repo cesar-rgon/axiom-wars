@@ -13,6 +13,7 @@ v2026.12.28 beta
     Pisanie gamepadem: po wybraniu pola tekstowego otwiera się klawiatura ekranowa z układem klawiszy twojego języka.
     Samouczek z gamepadem: lekcje i podpowiedzi pokazują przyciski twojego gamepada i można je nim ukończyć od początku do końca. Gdy wrócisz do myszy, od razu się zmienią.
     Poprawki: wybranie skrzyni gamepadem nie zaznacza już oddziału obok, a lekcje o ulepszaniu Rządu i o wyborze miejsca budowy zawsze można ukończyć.
+    Języki: przetłumaczono teksty, które pozostawały po angielsku, głównie Foranei, i ujednolicono nazwy budynków i jednostek.
 
 v2026.12.27 beta
     Koniec tury: minimapa, przyciski partii i „Zakończ turę”, teraz z numerem tury, tworzą jeden panel w prawym górnym rogu.

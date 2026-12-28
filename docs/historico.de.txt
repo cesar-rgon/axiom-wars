@@ -13,6 +13,7 @@ v2026.12.28 beta
     Schreiben mit dem Gamepad: Wählst du ein Textfeld aus, öffnet sich eine Bildschirmtastatur mit der Tastenbelegung deiner Sprache.
     Tutorial mit Gamepad: Die Lektionen und Hinweise zeigen die Tasten deines Gamepads und lassen sich vollständig damit abschließen. Greifst du wieder zur Maus, wechseln sie sofort.
     Korrekturen: Wählst du mit dem Gamepad eine Truhe aus, wird nicht mehr die Truppe daneben ausgewählt, und die Lektionen zum Ausbau der Regierung und zur Wahl des Bauplatzes lassen sich immer beenden.
+    Sprachen: Texte, die noch auf Englisch waren, vor allem die der Foranea, sind jetzt übersetzt, und die Namen von Gebäuden und Einheiten sind einheitlich.
 
 v2026.12.27 beta
     Zug beenden: Minikarte, Partie-Schaltflächen und „Zug beenden“, jetzt mit der Zugnummer, bilden oben rechts ein einziges Fenster.

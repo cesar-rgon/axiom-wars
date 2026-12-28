@@ -220,6 +220,7 @@ The latest version is **v2026.12.28 beta**.
 - Typing with the gamepad: choosing a text field opens an on-screen keyboard with the key layout of your language.
 - Tutorial with a gamepad: the lessons and the tips show your gamepad's buttons and can be completed with it from start to finish. Go back to the mouse and they change at once.
 - Fixes: with a gamepad, selecting a chest no longer picks the troop next to it, and the lessons on upgrading the Government and on choosing where to build can always be finished.
+- Languages: texts that were still in English, mostly the Foranea's, are now translated, and building and unit names are consistent.
 
 ### v2026.12.27 beta
 
