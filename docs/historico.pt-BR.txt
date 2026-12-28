@@ -11,6 +11,8 @@ v2026.12.28 beta
     Celulares e tablets: os botões de atacar, somar e substituir ficam sempre em uma coluna à esquerda, ao lado das memórias, e não mudam de lugar quando você troca de tropa.
     Controles: agora você pode jogar com um controle de Xbox, PlayStation ou compatível, no computador e no Android. Aperte qualquer botão dele para começar: o analógico esquerdo leva o cursor, o direito move o mapa e a tela mostra o que cada botão faz. Em Menu > Controles você muda os botões do controle e também as teclas do teclado.
     Escrever com o controle: ao escolher um campo de texto, abre-se um teclado na tela com a disposição das teclas do seu idioma.
+    Tutorial com controle: as lições e as dicas mostram os botões do seu controle e podem ser concluídas inteiras com ele. Se você voltar ao mouse, elas mudam na hora.
+    Correções: com o controle, selecionar um baú não escolhe mais a tropa ao lado, e as lições de melhorar o Governo e de escolher onde construir sempre podem ser concluídas.
 
 v2026.12.27 beta
     Encerrar turno: o minimapa, os botões da partida e “Encerrar turno”, agora com o número do turno, formam um único painel no canto superior direito.

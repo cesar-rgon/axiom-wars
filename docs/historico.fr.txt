@@ -11,6 +11,8 @@ v2026.12.28 beta
     Téléphones et tablettes : les boutons d'attaque, d'ajout et de remplacement sont toujours dans une colonne à gauche, à côté des mémoires, et ne bougent plus quand vous changez de troupe.
     Manettes : vous pouvez désormais jouer avec une manette Xbox, PlayStation ou compatible, sur ordinateur et sur Android. Appuyez sur l'un de ses boutons pour commencer : le stick gauche déplace le curseur, le droit déplace la carte, et l'écran indique ce que fait chaque bouton. Dans Menu > Commandes, vous changez les boutons de la manette et aussi les touches du clavier.
     Écrire à la manette : quand vous choisissez un champ de texte, un clavier s'ouvre à l'écran avec la disposition des touches de votre langue.
+    Tutoriel à la manette : les leçons et les conseils affichent les boutons de votre manette et se terminent entièrement avec elle. Si vous revenez à la souris, ils changent aussitôt.
+    Corrections : à la manette, sélectionner un coffre ne choisit plus la troupe d'à côté, et les leçons sur l'amélioration du Gouvernement et sur le choix de l'endroit où construire peuvent toujours être terminées.
 
 v2026.12.27 beta
     Fin du tour : la mini-carte, les boutons de la partie et « Fin du tour », désormais avec le numéro du tour, forment un seul panneau en haut à droite.

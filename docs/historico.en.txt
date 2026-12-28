@@ -11,6 +11,8 @@ v2026.12.28 beta
     Phones and tablets: “Attack”, “Add” and “Replace” are always in a column on the left, beside the memories, and stay put when you change troops.
     Gamepads: you can now play with an Xbox, PlayStation or compatible gamepad, on your computer and on Android. Press any of its buttons to start: the left stick moves the cursor, the right one moves the map, and the screen shows what each button does. In Menu > Controls you can change the gamepad's buttons and the keyboard's keys too.
     Typing with the gamepad: choosing a text field opens an on-screen keyboard with the key layout of your language.
+    Tutorial with a gamepad: the lessons and the tips show your gamepad's buttons and can be completed with it from start to finish. Go back to the mouse and they change at once.
+    Fixes: with a gamepad, selecting a chest no longer picks the troop next to it, and the lessons on upgrading the Government and on choosing where to build can always be finished.
 
 v2026.12.27 beta
     End turn: the minimap, the match buttons and “End turn”, now with the turn number, form a single panel at the top right.

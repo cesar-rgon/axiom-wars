@@ -11,6 +11,8 @@ v2026.12.28 beta
     Móviles y tabletas: «Atacar», «Sumar» y «Reemplazar» están siempre en una columna a la izquierda, junto a las memorias, y no se mueven al cambiar de tropa.
     Mandos: ya puedes jugar con un mando de Xbox, de PlayStation o compatible, en el ordenador y en Android. Pulsa cualquiera de sus botones para empezar: el joystick izquierdo lleva el cursor, el derecho mueve el mapa y la pantalla muestra qué hace cada botón. En Menú > Controlador cambias los botones del mando y también las teclas del teclado.
     Escribir con el mando: al elegir un campo de texto se abre un teclado en pantalla con la distribución de teclas de tu idioma.
+    Tutorial con mando: las lecciones y los avisos muestran los botones de tu mando y se completan enteros con él. Si vuelves al ratón, cambian al momento.
+    Arreglos: con el mando, «Seleccionar» sobre un cofre ya no elige la tropa de al lado, y las lecciones de mejorar el Gobierno y de elegir dónde construir se pueden terminar siempre.
 
 v2026.12.27 beta
     Fin de turno: el minimapa, los botones de la partida y «Fin de turno», ahora con el número del turno, forman un solo panel arriba a la derecha.

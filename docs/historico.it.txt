@@ -11,6 +11,8 @@ v2026.12.28 beta
     Telefoni e tablet: i pulsanti per attaccare, aggiungere e sostituire sono sempre in una colonna a sinistra, accanto alle memorie, e non si spostano quando cambi truppa.
     Gamepad: ora puoi giocare con un gamepad Xbox, PlayStation o compatibile, sul computer e su Android. Premi uno qualsiasi dei suoi pulsanti per iniziare: la levetta sinistra muove il cursore, la destra muove la mappa e lo schermo mostra che cosa fa ogni pulsante. In Menu > Comandi cambi i pulsanti del gamepad e anche i tasti della tastiera.
     Scrivere con il gamepad: quando scegli un campo di testo si apre una tastiera su schermo con la disposizione dei tasti della tua lingua.
+    Tutorial con il gamepad: le lezioni e i suggerimenti mostrano i pulsanti del tuo gamepad e si completano per intero con quello. Se torni al mouse, cambiano subito.
+    Correzioni: con il gamepad, selezionare un forziere non sceglie più la truppa accanto, e le lezioni su come migliorare il Governo e su dove costruire si possono sempre terminare.
 
 v2026.12.27 beta
     Fine turno: la minimappa, i pulsanti della partita e «Fine turno», ora con il numero del turno, formano un unico pannello in alto a destra.
