@@ -14,8 +14,11 @@ ffa21c240b2dbdf9b3e674d66bb9c6f20eb2aabb	1558104	assets/fonts/NotoSansTC-Subset.
 6ad449cbbebefd352ffccc7925c7a552d7d424c0	18400	assets/fonts/elianto.otf
 dd3e6d008f88c9745e4a75f0a351854db6561d59	510612	assets/fonts/ui.ttf
 ef2b2423f5ee9121f25f09314591813153a20859	399189	assets/intro/intro-axiom.mp3
+5336a264b4a4639efe640a4f1b97cd15e4a1ca9e	785624	assets/intro/planet-01-m.jpg
 4618c1a7795cd0aaa5ea5dc0e00f5293d3c83dfa	1543885	assets/intro/planet-01.jpg
+98d0924fb4e224c65bafd674c64f35829179ffac	1164518	assets/intro/planet-02-m.jpg
 1a06b53172d91c4950477ad428ac7dbd48ef18e1	2388150	assets/intro/planet-02.jpg
+ddcb1d2a14fdbd6c226de7dac34c99c7adc23625	1178341	assets/intro/planet-03-m.jpg
 1c69188fa3910e40dafc0ebc0a52653e28d56511	2371423	assets/intro/planet-03.jpg
 9382fda321e156e1ee22d8a61611bfd15cffdf7d	77349	assets/intro/pre-intro-axiom.mp3
 659e42922e00e147c03eb71f07b1de01b4cdb9c3	2120725	assets/intro/raptor-wreck.png
