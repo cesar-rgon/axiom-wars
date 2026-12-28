@@ -202,10 +202,18 @@ Abre el juego: la dirección del servidor ya viene rellena. Escribe tu nombre y 
 
 ## Histórico de cambios
 
-La última versión es **v2026.12.27 beta**.
+La última versión es **v2026.12.28 beta**.
 
 <details>
 <summary>Ver todas las versiones</summary>
+
+### v2026.12.28 beta
+
+- Conexión: si se corta en plena partida, el juego te avisa y vuelve a entrar solo, con la cámara y la selección donde las tenías.
+- Tu sesión: «Recordarme» funciona ya en varios dispositivos. Se juega en uno a la vez y, para seguir en otro, basta con pulsar «Entrar», sin contraseña.
+- Android: la cinemática inicial ya se ve en móviles y tabletas, las rondas arrancan sin tirones y la lluvia y la niebla van más fluidas. Al terminar una actualización, el botón «Abrir» te devuelve al juego.
+- Ventanas: lo que queda debajo de una ventana ya no se ilumina ni recibe tus toques, y el resumen de la ronda está siempre por encima.
+- Sala: respeta los mismos márgenes que las partidas guardadas y las repeticiones.
 
 ### v2026.12.27 beta
 

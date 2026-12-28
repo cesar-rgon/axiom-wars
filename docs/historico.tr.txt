@@ -1,6 +1,13 @@
 AXIOM WARS DEĞİŞİKLİK GEÇMİŞİ
 (Sürüm, sunucuda veya istemcide yapılan son değişikliğin tarihidir.)
 
+v2026.12.28 beta
+    Bağlantı: maçın ortasında koparsa oyun sana haber verir ve kendiliğinden geri döner; kamera ve seçim bıraktığın yerde kalır.
+    Oturumun: “Beni hatırla” artık birden fazla cihazda çalışıyor. Aynı anda tek cihazda oynanır; başka birinde devam etmek için şifresiz “Giriş” düğmesine basman yeterli.
+    Android: açılış sinematiği artık telefon ve tabletlerde de gösteriliyor, rauntlar takılmadan başlıyor, yağmur ve sis daha akıcı. Güncelleme bitince “Aç” düğmesi seni oyuna geri götürür.
+    Pencereler: bir pencerenin altında kalanlar artık yanmıyor ve dokunuşlarını almıyor; raunt özeti de her zaman en üstte.
+    Oda: kayıtlı maçlar ve tekrarlarla aynı kenar boşluklarını kullanıyor.
+
 v2026.12.27 beta
     Turu bitir: mini harita, maç düğmeleri ve artık tur numarasını da gösteren “Turu bitir” sağ üstte tek bir panelde toplandı.
     Kaynaklar, oyuncular ve FPS: üstte bir arada dururlar ve tek tıklamayla hepsi karşı tarafa geçer. Oyuncu paneli her zaman görünür, bu yüzden J tuşu kaldırıldı.

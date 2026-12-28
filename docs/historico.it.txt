@@ -1,6 +1,13 @@
 CRONOLOGIA DELLE MODIFICHE DI AXIOM WARS
 (La versione è la data dell'ultima modifica del server o del client.)
 
+v2026.12.28 beta
+    Connessione: se cade nel mezzo di una partita, il gioco ti avvisa e rientra da solo, con la visuale e la selezione dove le avevi.
+    La tua sessione: «Ricordami» ora funziona su più dispositivi. Si gioca su uno alla volta e, per continuare su un altro, basta premere «Entra», senza password.
+    Android: la cinematica iniziale ora si vede su telefoni e tablet, i round partono senza scatti e pioggia e nebbia sono più fluide. Al termine di un aggiornamento, il pulsante «Apri» ti riporta al gioco.
+    Finestre: ciò che sta sotto una finestra non si illumina più e non riceve i tuoi tocchi, e il riepilogo del round è sempre in primo piano.
+    Sala: mantiene gli stessi margini delle partite salvate e dei replay.
+
 v2026.12.27 beta
     Fine turno: la minimappa, i pulsanti della partita e «Fine turno», ora con il numero del turno, formano un unico pannello in alto a destra.
     Risorse, giocatori e FPS: stanno insieme in alto e un clic li sposta tutti dall'altro lato. Il pannello dei giocatori è sempre visibile, quindi il tasto J scompare.

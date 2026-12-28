@@ -1,6 +1,13 @@
 HISTORIQUE DES CHANGEMENTS D'AXIOM WARS
 (La version est la date de la dernière modification du serveur ou du client.)
 
+v2026.12.28 beta
+    Connexion : si elle se coupe en pleine partie, le jeu vous prévient et revient tout seul dans la partie, avec la caméra et la sélection là où vous les aviez.
+    Votre session : « Se souvenir de moi » fonctionne désormais sur plusieurs appareils. On joue sur un seul à la fois et, pour continuer sur un autre, il suffit d'appuyer sur « Se connecter », sans mot de passe.
+    Android : la cinématique d'ouverture s'affiche désormais sur téléphones et tablettes, les manches démarrent sans à-coups, et la pluie et le brouillard sont plus fluides. Après une mise à jour, le bouton « Ouvrir » vous ramène au jeu.
+    Fenêtres : ce qui se trouve sous une fenêtre ne s'allume plus et ne réagit plus à vos appuis, et le résumé de la manche est toujours au-dessus.
+    Salon : il garde les mêmes marges que les parties sauvegardées et les rediffusions.
+
 v2026.12.27 beta
     Fin du tour : la mini-carte, les boutons de la partie et « Fin du tour », désormais avec le numéro du tour, forment un seul panneau en haut à droite.
     Ressources, joueurs et FPS : ils sont réunis en haut et un clic les déplace ensemble de l'autre côté. Le panneau des joueurs est toujours visible, la touche J disparaît donc.

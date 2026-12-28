@@ -202,10 +202,18 @@ Open the game: the server address is already filled in. Type your name, then cre
 
 ## Change history
 
-The latest version is **v2026.12.27 beta**.
+The latest version is **v2026.12.28 beta**.
 
 <details>
 <summary>Show all versions</summary>
+
+### v2026.12.28 beta
+
+- Connection: if it drops in the middle of a match, the game tells you and rejoins by itself, with the camera and the selection where you had them.
+- Your session: “Remember me” now works on several devices. You play on one at a time and, to carry on with another, just press “Sign in”, no password needed.
+- Android: the opening cinematic now plays on phones and tablets, rounds start without stutters, and rain and fog run more smoothly. When an update finishes, the “Open” button takes you back to the game.
+- Windows: what lies under a window no longer lights up or takes your taps, and the round summary is always on top.
+- Room: it keeps the same margins as saved matches and replays.
 
 ### v2026.12.27 beta
 

@@ -1,6 +1,13 @@
 ÄNDERUNGSVERLAUF VON AXIOM WARS
 (Die Version ist das Datum der letzten Änderung am Server oder am Client.)
 
+v2026.12.28 beta
+    Verbindung: Bricht sie mitten in der Partie ab, meldet das Spiel es und kehrt von selbst zurück, mit Kamera und Auswahl dort, wo du sie hattest.
+    Deine Sitzung: „Angemeldet bleiben“ funktioniert jetzt auf mehreren Geräten. Gespielt wird immer nur auf einem, und um auf einem anderen weiterzumachen, genügt „Anmelden“, ohne Passwort.
+    Android: Die Eröffnungssequenz läuft jetzt auch auf Smartphones und Tablets, Runden starten ohne Ruckler, und Regen und Nebel laufen flüssiger. Nach einem Update bringt dich die Schaltfläche „Öffnen“ zurück ins Spiel.
+    Fenster: Was unter einem Fenster liegt, leuchtet nicht mehr auf und reagiert nicht mehr auf dein Tippen, und die Rundenübersicht liegt immer ganz oben.
+    Raum: Er hat dieselben Ränder wie die gespeicherten Partien und die Wiederholungen.
+
 v2026.12.27 beta
     Zug beenden: Minikarte, Partie-Schaltflächen und „Zug beenden“, jetzt mit der Zugnummer, bilden oben rechts ein einziges Fenster.
     Ressourcen, Spieler und FPS: Sie stehen oben zusammen, und ein Klick bringt alle gemeinsam auf die andere Seite. Das Spielerfenster ist immer sichtbar, deshalb entfällt die Taste J.
