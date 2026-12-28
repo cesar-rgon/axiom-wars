@@ -214,6 +214,8 @@ The latest version is **v2026.12.28 beta**.
 - Android: the opening cinematic now plays on phones and tablets, rounds start without stutters, and rain and fog run more smoothly. When an update finishes, the “Open” button takes you back to the game.
 - Windows: what lies under a window no longer lights up or takes your taps, and the round summary is always on top.
 - Room: it keeps the same margins as saved matches and replays.
+- Notices: you now know when somebody abandons the match, loses their base, leaves their seat to the AI, comes back or takes another seat. It reaches you in the match if you have it open and, if not, in your messages and by Telegram, Discord or email. Choose it with the “Changes in the match” box. The end of the match is now also told to those who were away.
+- Phones and tablets: “Attack”, “Add” and “Replace” are always in a column on the left, beside the memories, and stay put when you change troops.
 
 ### v2026.12.27 beta
 

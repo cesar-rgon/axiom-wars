@@ -7,6 +7,8 @@ v2026.12.28 beta
     Android : la cinématique d'ouverture s'affiche désormais sur téléphones et tablettes, les manches démarrent sans à-coups, et la pluie et le brouillard sont plus fluides. Après une mise à jour, le bouton « Ouvrir » vous ramène au jeu.
     Fenêtres : ce qui se trouve sous une fenêtre ne s'allume plus et ne réagit plus à vos appuis, et le résumé de la manche est toujours au-dessus.
     Salon : il garde les mêmes marges que les parties sauvegardées et les rediffusions.
+    Notifications : vous savez désormais si quelqu'un abandonne la partie, perd sa base, laisse sa place à l'IA, revient ou occupe une autre place. L'information arrive dans la partie si elle est ouverte et, sinon, dans vos messages et par Telegram, Discord ou e-mail. Cela se règle avec la case « Changements dans la partie ». La fin de la partie est désormais aussi annoncée aux absents.
+    Téléphones et tablettes : les boutons d'attaque, d'ajout et de remplacement sont toujours dans une colonne à gauche, à côté des mémoires, et ne bougent plus quand vous changez de troupe.
 
 v2026.12.27 beta
     Fin du tour : la mini-carte, les boutons de la partie et « Fin du tour », désormais avec le numéro du tour, forment un seul panneau en haut à droite.

@@ -7,6 +7,8 @@ v2026.12.28 beta
     Android: Die Eröffnungssequenz läuft jetzt auch auf Smartphones und Tablets, Runden starten ohne Ruckler, und Regen und Nebel laufen flüssiger. Nach einem Update bringt dich die Schaltfläche „Öffnen“ zurück ins Spiel.
     Fenster: Was unter einem Fenster liegt, leuchtet nicht mehr auf und reagiert nicht mehr auf dein Tippen, und die Rundenübersicht liegt immer ganz oben.
     Raum: Er hat dieselben Ränder wie die gespeicherten Partien und die Wiederholungen.
+    Benachrichtigungen: Du erfährst jetzt, wenn jemand die Partie aufgibt, die Basis verliert, den Platz der KI überlässt, zurückkehrt oder einen anderen Platz übernimmt. Ist die Partie geöffnet, siehst du es dort, sonst in deinen Nachrichten und per Telegram, Discord oder E-Mail. Einstellbar über das Kästchen „Änderungen in der Partie“. Das Ende der Partie wird jetzt auch Abwesenden gemeldet.
+    Smartphones und Tablets: Die Schaltflächen zum Angreifen, Hinzufügen und Ersetzen stehen immer in einer Spalte links neben den Speicherplätzen und bleiben beim Truppenwechsel an Ort und Stelle.
 
 v2026.12.27 beta
     Zug beenden: Minikarte, Partie-Schaltflächen und „Zug beenden“, jetzt mit der Zugnummer, bilden oben rechts ein einziges Fenster.

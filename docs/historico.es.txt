@@ -7,6 +7,8 @@ v2026.12.28 beta
     Android: la cinemática inicial ya se ve en móviles y tabletas, las rondas arrancan sin tirones y la lluvia y la niebla van más fluidas. Al terminar una actualización, el botón «Abrir» te devuelve al juego.
     Ventanas: lo que queda debajo de una ventana ya no se ilumina ni recibe tus toques, y el resumen de la ronda está siempre por encima.
     Sala: respeta los mismos márgenes que las partidas guardadas y las repeticiones.
+    Avisos: ahora sabes si alguien abandona la partida, pierde su base, cede su puesto a la IA, vuelve u ocupa otro puesto. Te llega a la partida si la tienes abierta y, si no, a tus mensajes y a Telegram, Discord o correo. Se elige en la casilla «Cambios en la partida». El aviso de final llega ya también a quien estaba ausente.
+    Móviles y tabletas: «Atacar», «Sumar» y «Reemplazar» están siempre en una columna a la izquierda, junto a las memorias, y no se mueven al cambiar de tropa.
 
 v2026.12.27 beta
     Fin de turno: el minimapa, los botones de la partida y «Fin de turno», ahora con el número del turno, forman un solo panel arriba a la derecha.

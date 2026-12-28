@@ -7,6 +7,8 @@ v2026.12.28 beta
     Android: açılış sinematiği artık telefon ve tabletlerde de gösteriliyor, rauntlar takılmadan başlıyor, yağmur ve sis daha akıcı. Güncelleme bitince “Aç” düğmesi seni oyuna geri götürür.
     Pencereler: bir pencerenin altında kalanlar artık yanmıyor ve dokunuşlarını almıyor; raunt özeti de her zaman en üstte.
     Oda: kayıtlı maçlar ve tekrarlarla aynı kenar boşluklarını kullanıyor.
+    Bildirimler: artık biri maçı terk ettiğinde, üssünü kaybettiğinde, yerini yapay zekâya bıraktığında, geri döndüğünde ya da başka bir yeri aldığında haberin olur. Maç açıksa bildirim maçta görünür; değilse mesajlarına ve Telegram, Discord ya da e-postana gelir. “Maçtaki değişiklikler” kutusundan seçilir. Maçın bittiği artık o sırada orada olmayanlara da bildirilir.
+    Telefonlar ve tabletler: saldırma, ekleme ve değiştirme düğmeleri her zaman solda, hafızaların yanındaki sütundadır ve birlik değiştirdiğinde yerinden oynamaz.
 
 v2026.12.27 beta
     Turu bitir: mini harita, maç düğmeleri ve artık tur numarasını da gösteren “Turu bitir” sağ üstte tek bir panelde toplandı.

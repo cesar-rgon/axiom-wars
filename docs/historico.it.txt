@@ -7,6 +7,8 @@ v2026.12.28 beta
     Android: la cinematica iniziale ora si vede su telefoni e tablet, i round partono senza scatti e pioggia e nebbia sono più fluide. Al termine di un aggiornamento, il pulsante «Apri» ti riporta al gioco.
     Finestre: ciò che sta sotto una finestra non si illumina più e non riceve i tuoi tocchi, e il riepilogo del round è sempre in primo piano.
     Sala: mantiene gli stessi margini delle partite salvate e dei replay.
+    Avvisi: ora sai se qualcuno abbandona la partita, perde la base, lascia il posto all'IA, torna o occupa un altro posto. Ti arriva nella partita se l'hai aperta e, altrimenti, nei messaggi e su Telegram, Discord o e-mail. Si sceglie con la casella «Cambiamenti nella partita». La fine della partita ora viene comunicata anche a chi era assente.
+    Telefoni e tablet: i pulsanti per attaccare, aggiungere e sostituire sono sempre in una colonna a sinistra, accanto alle memorie, e non si spostano quando cambi truppa.
 
 v2026.12.27 beta
     Fine turno: la minimappa, i pulsanti della partita e «Fine turno», ora con il numero del turno, formano un unico pannello in alto a destra.

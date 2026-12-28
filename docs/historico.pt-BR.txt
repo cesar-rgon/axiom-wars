@@ -7,6 +7,8 @@ v2026.12.28 beta
     Android: a cinemática de abertura agora aparece em celulares e tablets, as rodadas começam sem travadas, e a chuva e a névoa estão mais fluidas. Ao terminar uma atualização, o botão “Abrir” leva você de volta ao jogo.
     Janelas: o que fica embaixo de uma janela não acende mais nem recebe seus toques, e o resumo da rodada fica sempre por cima.
     Sala: mantém as mesmas margens das partidas salvas e dos replays.
+    Avisos: agora você sabe quando alguém abandona a partida, perde a base, cede o lugar à IA, volta ou ocupa outro lugar. O aviso aparece na partida, se ela estiver aberta, ou então nas suas mensagens e por Telegram, Discord ou e-mail. Escolha na caixa “Mudanças na partida”. O fim da partida agora também é avisado a quem estava ausente.
+    Celulares e tablets: os botões de atacar, somar e substituir ficam sempre em uma coluna à esquerda, ao lado das memórias, e não mudam de lugar quando você troca de tropa.
 
 v2026.12.27 beta
     Encerrar turno: o minimapa, os botões da partida e “Encerrar turno”, agora com o número do turno, formam um único painel no canto superior direito.
