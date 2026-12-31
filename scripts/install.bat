@@ -27,6 +27,13 @@ if not exist "%TMPD%\AxiomWars\AxiomWars.exe" (
   goto :fail
 )
 
+rem Packages since 2026-12 bring an empty assets folder: the game downloads the game files when it
+rem starts. Keep the ones already installed, so only what changed is downloaded again.
+if not exist "%USERPROFILE%\AxiomWars\assets\" goto :keptassets
+dir /a /b "%TMPD%\AxiomWars\assets" 2>nul | findstr "^" >nul && goto :keptassets
+rmdir "%TMPD%\AxiomWars\assets" 2>nul
+move "%USERPROFILE%\AxiomWars\assets" "%TMPD%\AxiomWars\assets" >nul
+:keptassets
 if exist "%USERPROFILE%\AxiomWars" rmdir /s /q "%USERPROFILE%\AxiomWars"
 move "%TMPD%\AxiomWars" "%USERPROFILE%\AxiomWars" >nul || goto :fail
 rmdir /s /q "%TMPD%"

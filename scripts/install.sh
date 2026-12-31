@@ -32,6 +32,12 @@ echo "Unpacking..."
 tar -xzf "$tmp/$asset" -C "$tmp"
 [ -f "$tmp/AxiomWars/AxiomWars" ] || { echo "The download does not contain AxiomWars/AxiomWars." >&2; exit 1; }
 
+# Packages since 2026-12 bring an empty assets folder: the game downloads the game files when it
+# starts. Keep the ones already installed, so only what changed is downloaded again.
+if [ -d "$HOME/AxiomWars/assets" ] && [ -z "$(ls -A "$tmp/AxiomWars/assets" 2>/dev/null)" ]; then
+  rm -rf "$tmp/AxiomWars/assets"
+  mv "$HOME/AxiomWars/assets" "$tmp/AxiomWars/assets"
+fi
 rm -rf "$HOME/AxiomWars"
 mv "$tmp/AxiomWars" "$HOME/AxiomWars"
 chmod +x "$HOME/AxiomWars/AxiomWars"
